@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { supabase, isSupabaseConfigured } from './lib/supabase';
-import { getCurriculum } from './data/curriculums';
+import { useCurriculum } from './hooks/useCurriculum';
 import { getDepartmentName, getFacultyName } from './data/faculties';
 import LoginPage from './components/LoginPage';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -119,11 +119,7 @@ function Dashboard() {
     });
   };
 
-  const CURRICULUM = userProfile?.department ? getCurriculum(userProfile.department) : null;
-
-  if (!userProfile?.department || !CURRICULUM || Object.keys(CURRICULUM).length === 0) {
-    return <Navigate to="/setup" replace />;
-  }
+  const { curriculum: CURRICULUM, loading: curriculumLoading } = useCurriculum(userProfile?.department);
 
   // If the user changes to a department with fewer semesters, reset to a valid semester.
   useEffect(() => {
@@ -135,7 +131,7 @@ function Dashboard() {
   }, [CURRICULUM, currentSemester]);
 
   const handleSelectAll = () => {
-    const courses = CURRICULUM[currentSemester] || [];
+    const courses = (CURRICULUM && CURRICULUM[currentSemester]) ? CURRICULUM[currentSemester] : [];
     setSelections((prev) => {
       const next = { ...prev };
       courses.forEach((c) => {
@@ -146,7 +142,7 @@ function Dashboard() {
   };
 
   const handleDeselectAll = () => {
-    const courses = CURRICULUM[currentSemester] || [];
+    const courses = (CURRICULUM && CURRICULUM[currentSemester]) ? CURRICULUM[currentSemester] : [];
     setSelections((prev) => {
       const next = { ...prev };
       courses.forEach((c) => {
@@ -155,6 +151,10 @@ function Dashboard() {
       return next;
     });
   };
+
+  if (!userProfile?.department || (!curriculumLoading && (!CURRICULUM || Object.keys(CURRICULUM).length === 0))) {
+    return <Navigate to="/setup" replace />;
+  }
 
   const handleReset = () => {
     if (confirm('Tüm seçimleri ve notları sıfırlamak istediğinize emin misiniz?')) {
@@ -170,36 +170,48 @@ function Dashboard() {
   return (
     <>
       <Header onReset={handleReset} />
-      <SemesterTabs
-        currentSemester={currentSemester}
-        onSemesterChange={setCurrentSemester}
-        curriculum={CURRICULUM}
-      />
-      <main className="app-main">
-        {Object.keys(CURRICULUM).length === 0 ? (
-          <div className="empty-state" style={{ textAlign: 'center', padding: '4rem 1rem', color: 'var(--text-secondary)' }}>
-            <h2>Bu bölümün ders programı henüz eklenmedi.</h2>
-            <p>Çok yakında eklenecektir!</p>
+      {curriculumLoading || !CURRICULUM ? (
+        <main className="app-main" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '50vh' }}>
+          <div className="empty-state" style={{ textAlign: 'center', color: 'var(--text-secondary)' }}>
+            <h2>Müfredat Yükleniyor...</h2>
+            <p>Lütfen bekleyin.</p>
           </div>
-        ) : (
-          <>
-            <CoursesGrid
-              currentSemester={currentSemester}
-              selections={selections}
-              onToggle={handleToggle}
-              onGradeChange={handleGradeChange}
-              onSelectAll={handleSelectAll}
-              onDeselectAll={handleDeselectAll}
-              curriculum={CURRICULUM}
-            />
-            <GPAResultCard
-              currentSemester={currentSemester}
-              selections={selections}
-              curriculum={CURRICULUM}
-            />
-          </>
-        )}
-      </main>
+        </main>
+      ) : (
+        <>
+          <SemesterTabs
+            currentSemester={currentSemester}
+            onSemesterChange={setCurrentSemester}
+            curriculum={CURRICULUM}
+          />
+          <main className="app-main">
+            {Object.keys(CURRICULUM).length === 0 ? (
+              <div className="empty-state" style={{ textAlign: 'center', padding: '4rem 1rem', color: 'var(--text-secondary)' }}>
+                <h2>Bu bölümün ders programı henüz eklenmedi.</h2>
+                <p>Çok yakında eklenecektir!</p>
+              </div>
+            ) : (
+              <>
+                <CoursesGrid
+                  currentSemester={currentSemester}
+                  selections={selections}
+                  onToggle={handleToggle}
+                  onGradeChange={handleGradeChange}
+                  onSelectAll={handleSelectAll}
+                  onDeselectAll={handleDeselectAll}
+                  curriculum={CURRICULUM}
+                />
+                <GPAResultCard
+                  currentSemester={currentSemester}
+                  selections={selections}
+                  curriculum={CURRICULUM}
+                />
+              </>
+            )}
+          </main>
+        </>
+      )}
+
       <footer className="app-footer">
         <p>
           {getFacultyName(userProfile.department ? userProfile.faculty : '')} · {getDepartmentName(userProfile.department)}
