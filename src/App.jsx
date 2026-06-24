@@ -119,11 +119,11 @@ function Dashboard() {
     });
   };
 
-  if (!userProfile?.department) {
+  const CURRICULUM = userProfile?.department ? getCurriculum(userProfile.department) : null;
+
+  if (!userProfile?.department || !CURRICULUM || Object.keys(CURRICULUM).length === 0) {
     return <Navigate to="/setup" replace />;
   }
-
-  const CURRICULUM = getCurriculum(userProfile.department);
 
   // If the user changes to a department with fewer semesters, reset to a valid semester.
   useEffect(() => {
