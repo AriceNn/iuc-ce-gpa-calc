@@ -9,6 +9,7 @@ import Header from './components/Header';
 import SemesterTabs from './components/SemesterTabs';
 import CoursesGrid from './components/CoursesGrid';
 import GPAResultCard from './components/GPAResultCard';
+import LandingPage from './components/LandingPage';
 
 function Dashboard() {
   const { user } = useAuth();
@@ -196,9 +197,10 @@ export default function App() {
     <BrowserRouter>
       <AuthProvider>
         <Routes>
+          <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<LoginPage />} />
           <Route
-            path="/"
+            path="/app"
             element={
               <ProtectedRoute>
                 <Dashboard />
