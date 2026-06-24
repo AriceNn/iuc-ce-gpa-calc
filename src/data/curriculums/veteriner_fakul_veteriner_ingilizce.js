@@ -1,9 +1,21 @@
 export const CURRICULUM = {
-  "0": [],
+  "0": [
+    {
+      "code": "0001",
+      "name": "HAZIRLIK SINIFI (İNGİLİZCE)1",
+      "type": "Hazırlık Dersi",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 0
+    }
+  ],
   "1": [
     {
-      "code": "YIVTIN1135",
-      "name": "ANATOM",
+      "code": "VTIN1135",
+      "name": "ANATOMY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -13,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "ONVTIN1201",
-      "name": "APPLICATIONSOFDIGITALTECHNOLOGIESANDARTIFICIALINTELLIGENCEINVETERINARYMEDICINEEDUCATI",
+      "code": "VTIN1201",
+      "name": "APPLICATIONS OF DIGITAL TECHNOLOGIES AND ARTIFICIAL INTELLIGENCE IN VETERINARY MEDICINE EDUCATION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -24,96 +36,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYVTIN1139",
-      "name": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION I ODAING01Ortak DersZorunlu200220 ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I ODAING01Ortak DersZorunlu200220 BIOMET",
-      "type": "Ders",
-      "required": true,
-      "T": 2,
-      "U": 0,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "RYVTIN1137",
-      "name": "CHEMIST",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 2,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "CSVTIN1140",
-      "name": "FINE ARTS IODSING01Ortak DersSeçmeli100121 GENETI",
-      "type": "Ders",
-      "required": true,
-      "T": 2,
-      "U": 0,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "ONVTIN1143",
-      "name": "HISTORY OF CIVILIZATI",
-      "type": "Ders",
-      "required": false,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 2
-    },
-    {
-      "code": "NEVTIN1151",
-      "name": "HISTORY OF VETERINARY MEDICI",
-      "type": "Ders",
-      "required": true,
-      "T": 2,
-      "U": 0,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "NTVTIN1200",
-      "name": "INFORMATION LITERACY AND DATA MANAGEME",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 2
-    },
-    {
-      "code": "GYVTIN1138",
-      "name": "MEDICAL BIOLO",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 2,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "CSVTIN1136",
-      "name": "MEDICAL PHYSI",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 2
-    },
-    {
-      "code": "SIVTIN1131",
-      "name": "TURKISHLANGUAGEFORFOREIGNSTUDENT",
+      "code": "AING01",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION I OD",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -123,8 +47,140 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN1141",
-      "name": "TURKISH LANGUAGE IODTING01Ortak DersZorunlu200220 VETERINARY MEDICINE TERMINOLO",
+      "code": "AING01",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I OD",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1139",
+      "name": "BIOMETRY",
+      "type": "Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1137",
+      "name": "CHEMISTRY",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "SING01",
+      "name": "FINE ARTS IOD",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1140",
+      "name": "GENETICS",
+      "type": "Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1143",
+      "name": "HISTORY OF CIVILIZATION",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1151",
+      "name": "HISTORY OF VETERINARY MEDICINE",
+      "type": "Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1200",
+      "name": "INFORMATION LITERACY AND DATA MANAGEMENT",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1138",
+      "name": "MEDICAL BIOLOGY",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1136",
+      "name": "MEDICAL PHYSICS",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1131",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS I",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "TING01",
+      "name": "TURKISH LANGUAGE IOD",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1141",
+      "name": "VETERINARY MEDICINE TERMINOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -136,8 +192,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIVTIN1144",
-      "name": "ANATOMY",
+      "code": "VTIN1144",
+      "name": "ANATOMY II",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -147,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "TSVTIN1134",
-      "name": "ANIMAL RIGH",
+      "code": "VTIN1134",
+      "name": "ANIMAL RIGHTS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -158,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTIN1132",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTS",
+      "code": "VTIN1132",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -169,8 +225,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIVTIN1147",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONIIODAING02OrtakDersZorunlu200220BIOCHEMISTR",
+      "code": "AING02",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION II OD",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1147",
+      "name": "BIOCHEMISTRY I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -180,8 +247,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGVTIN1152",
-      "name": "CAREER PLANNI",
+      "code": "VTIN1152",
+      "name": "CAREER PLANNING",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -191,8 +258,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN1149",
-      "name": "COMMUNICATION TECHNIQU",
+      "code": "VTIN1149",
+      "name": "COMMUNICATION TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -202,8 +269,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIVTIN1145",
-      "name": "FINEARTSIIOGSING02OrtakDersSeçmeli100122HISTOLOG",
+      "code": "SING02",
+      "name": "FINE ARTS IIOG",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "VTIN1145",
+      "name": "HISTOLOGY I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -213,8 +291,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "YIVTIN1146",
-      "name": "PHYSIOLOG",
+      "code": "VTIN1146",
+      "name": "PHYSIOLOGY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -224,8 +302,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ESVTIN1150",
-      "name": "SCIENTIFIC RESEARCH TECHNIQU",
+      "code": "VTIN1150",
+      "name": "SCIENTIFIC RESEARCH TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -235,8 +313,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTIN1133",
-      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS",
+      "code": "VTIN1133",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS II",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "TING02",
+      "name": "TURKISH LANGUAGE IIOD",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -248,8 +337,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "EIVTIN2171",
-      "name": "ANIMALSCIENC",
+      "code": "VTIN2171",
+      "name": "ANIMAL SCIENCE I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -259,8 +348,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIVTIN2018",
-      "name": "BIOCHEMISTRY",
+      "code": "VTIN2018",
+      "name": "BIOCHEMISTRY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -270,8 +359,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "GYVTIN2173",
-      "name": "EMBRYOLO",
+      "code": "VTIN2173",
+      "name": "EMBRYOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -281,8 +370,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MYVTIN3168",
-      "name": "EXOTIC ANIMAL ANATO",
+      "code": "VTIN3168",
+      "name": "EXOTIC ANIMAL ANATOMY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -292,8 +381,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "OLVTIN2131",
-      "name": "FEED LEGISLATION AND QUALITY CONTR",
+      "code": "VTIN2131",
+      "name": "FEED LEGISLATION AND QUALITY CONTROL",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -303,8 +392,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN2022",
-      "name": "FEED MATERIALS AND FEED TECHNOLO",
+      "code": "VTIN2022",
+      "name": "FEED MATERIALS AND FEED TECHNOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -314,8 +403,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYVTIN2015",
-      "name": "GENERAL MICROBIOLO",
+      "code": "VTIN2015",
+      "name": "GENERAL MICROBIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -325,8 +414,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ESVTIN2169",
-      "name": "GENOMICSANDMOLECULARDIAGNOSTICSOFHEREDITARYDISEAS",
+      "code": "VTIN2169",
+      "name": "GENOMICS AND MOLECULAR DIAGNOSTICS OF HEREDITARY DISEASES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -336,8 +425,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTIN2175",
-      "name": "Sayfa 1/5 24.06.2026 20:37:58 HISTOLOGY",
+      "code": "VTIN2175",
+      "name": "Sayfa 1/5 24.06.2026 20:37:58 HISTOLOGY II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -347,8 +436,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MYVTIN2135",
-      "name": "LABORATORY ANIMAL ANATO",
+      "code": "VTIN2135",
+      "name": "LABORATORY ANIMAL ANATOMY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -358,8 +447,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTIN2019",
-      "name": "PHYSIOLOGY",
+      "code": "VTIN2019",
+      "name": "PHYSIOLOGY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -371,8 +460,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "NKVTIN2181",
-      "name": "ANIMAL BLOOD BA",
+      "code": "VTIN2181",
+      "name": "ANIMAL BLOOD BANK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -382,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NGVTIN2179",
-      "name": "ANIMAL BREEDI",
+      "code": "VTIN2179",
+      "name": "ANIMAL BREEDING",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -393,8 +482,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN2177",
-      "name": "ANIMAL NUTRITION AND NUTRITIONAL DISEAS",
+      "code": "VTIN2177",
+      "name": "ANIMAL NUTRITION AND NUTRITIONAL DISEASES",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -404,8 +493,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIVTIN2176",
-      "name": "ANIMAL SCIENCE",
+      "code": "VTIN2176",
+      "name": "ANIMAL SCIENCE II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -415,8 +504,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "REVTIN2099",
-      "name": "ANIMAL WELFA",
+      "code": "VTIN2099",
+      "name": "ANIMAL WELFARE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -426,8 +515,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN2180",
-      "name": "EPIZOOTIOLO",
+      "code": "VTIN2180",
+      "name": "EPIZOOTIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -437,8 +526,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN2065",
-      "name": "ETHOLO",
+      "code": "VTIN2065",
+      "name": "ETHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -448,8 +537,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN2021",
-      "name": "GENERAL PARASITOLOGYVTIN2101DersZorunlu1101.520 IMMUNOLOGY-SEROLO",
+      "code": "VTIN2021",
+      "name": "GENERAL PARASITOLOGYVTIN2101DersZorunlu1101.520 IMMUNOLOGY-SEROLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -459,8 +548,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONVTIN2139",
-      "name": "LABORATORY ANIMAL SCIENCE AND BASIC PRACTICES VTIN2178DersZorunlu2102.530 LABORATORY ANIMALS NUTRITI",
+      "code": "VTIN2139",
+      "name": "LABORATORY ANIMAL SCIENCE AND BASIC PRACTICES VTIN2178DersZorunlu2102.530 LABORATORY ANIMALS NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -470,8 +559,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONVTIN2137",
-      "name": "ORGANIC ANIMAL NUTRITI",
+      "code": "VTIN2137",
+      "name": "ORGANIC ANIMAL NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -481,8 +570,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NGVTIN2182",
-      "name": "PET ANIMALS BREEDI",
+      "code": "VTIN2182",
+      "name": "PET ANIMALS BREEDING",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -494,8 +583,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "GYVTIN3175",
-      "name": "BACTERIOLOGY AND MICOLO",
+      "code": "VTIN3175",
+      "name": "BACTERIOLOGY AND MICOLOGY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -505,8 +594,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MYVTIN3179",
-      "name": "CLINIC ANATO",
+      "code": "VTIN3179",
+      "name": "CLINIC ANATOMY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -527,8 +616,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONVTIN3151",
-      "name": "ENTOMOLOGYVTIN3103DersZorunlu1101.520 EXOTIC ANIMAL NUTRITI",
+      "code": "VTIN3151",
+      "name": "ENTOMOLOGYVTIN3103DersZorunlu1101.520 EXOTIC ANIMAL NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -538,8 +627,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3167",
-      "name": "EXOTIC ANIMAL PHYSIOLO",
+      "code": "VTIN3167",
+      "name": "EXOTIC ANIMAL PHYSIOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -549,8 +638,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3181",
-      "name": "FISH ANATOMY AND PHYSIOLO",
+      "code": "VTIN3181",
+      "name": "FISH ANATOMY AND PHYSIOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -560,8 +649,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NEVTIN3105",
-      "name": "FOOD HYGIE",
+      "code": "VTIN3105",
+      "name": "FOOD HYGIENE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -571,8 +660,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TYVTIN3176",
-      "name": "FOOD SAFE",
+      "code": "VTIN3176",
+      "name": "FOOD SAFETY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -582,8 +671,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3104",
-      "name": "HELMINTHOLO",
+      "code": "VTIN3104",
+      "name": "HELMINTHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -593,8 +682,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ESVTIN3024",
-      "name": "HONEYBEE DISEAS",
+      "code": "VTIN3024",
+      "name": "HONEYBEE DISEASES",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -604,8 +693,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "DSVTIN3177",
-      "name": "INTERNAL CLINICAL EXAMINATION METHO",
+      "code": "VTIN3177",
+      "name": "INTERNAL CLINICAL EXAMINATION METHODS",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -615,8 +704,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ALVTIN3149",
-      "name": "PARASITIC DISEASE OF LABORATORY ANIM",
+      "code": "VTIN3149",
+      "name": "PARASITIC DISEASE OF LABORATORY ANIMAL",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -626,8 +715,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "DSVTIN3178",
-      "name": "SURGERY CLINICAL EXAMINATION METHO",
+      "code": "VTIN3178",
+      "name": "SURGERY CLINICAL EXAMINATION METHODS",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -637,8 +726,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "OLVTIN3145",
-      "name": "VECTOR CONTR",
+      "code": "VTIN3145",
+      "name": "VECTOR CONTROL",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -648,8 +737,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN3148",
-      "name": "VIRAL VACCINE PREPARATION TECHNIQU",
+      "code": "VTIN3148",
+      "name": "VIRAL VACCINE PREPARATION TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -659,8 +748,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3039",
-      "name": "VIROLO",
+      "code": "VTIN3039",
+      "name": "VIROLOGY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -672,8 +761,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ONVTIN3184",
-      "name": "ANESTHESIA AND REANIMATI",
+      "code": "VTIN3184",
+      "name": "ANESTHESIA AND REANIMATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -683,8 +772,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ISVTIN3165",
-      "name": "CLINICAL BACTERIOLOGICAL DIAGNOS",
+      "code": "VTIN3165",
+      "name": "CLINICAL BACTERIOLOGICAL DIAGNOSIS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -705,8 +794,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN3156",
-      "name": "EXOTIC ANIMAL PARASIT",
+      "code": "VTIN3156",
+      "name": "EXOTIC ANIMAL PARASITES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -716,8 +805,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN3186",
-      "name": "FISH DISEAS",
+      "code": "VTIN3186",
+      "name": "FISH DISEASES",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -727,8 +816,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3185",
-      "name": "FOOD APPLICATIONS IVTIN3188DersZorunlu0301.520 GENERAL PATHOLO",
+      "code": "VTIN3185",
+      "name": "FOOD APPLICATIONS IVTIN3188DersZorunlu0301.520 GENERAL PATHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -738,8 +827,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYVTIN3182",
-      "name": "MEAT AND MEAT PRODUCT TECHNOLO",
+      "code": "VTIN3182",
+      "name": "MEAT AND MEAT PRODUCT TECHNOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -749,8 +838,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN3183",
-      "name": "MILK AND MILK PRODUCT TECHNOLO",
+      "code": "VTIN3183",
+      "name": "MILK AND MILK PRODUCT TECHNOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -760,8 +849,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NGVTIN3157",
-      "name": "NUTRITION IN CULTURAL FISHI",
+      "code": "VTIN3157",
+      "name": "NUTRITION IN CULTURAL FISHING",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -771,8 +860,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIVTIN3028",
-      "name": "PHARMACOLOG",
+      "code": "VTIN3028",
+      "name": "PHARMACOLOGY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -782,8 +871,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYVTIN3110",
-      "name": "PROTOZOOLO",
+      "code": "VTIN3110",
+      "name": "PROTOZOOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -793,8 +882,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYVTIN3032",
-      "name": "RADIOLO",
+      "code": "VTIN3032",
+      "name": "RADIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -806,8 +895,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "NEVTIN4236",
-      "name": "ADVANCEDIMAGINGTECHNICSININTERNALMEDICI",
+      "code": "VTIN4236",
+      "name": "ADVANCED IMAGING TECHNICS IN INTERNAL MEDICINE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -817,8 +906,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYVTIN3160",
-      "name": "AVIAN BIOCHEMIST",
+      "code": "VTIN3160",
+      "name": "AVIAN BIOCHEMISTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -839,8 +928,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CSVTIN4181",
-      "name": "CLINICAL BIOCHEMISTRYVTIN4222DersZorunlu1101.520 CLINICAL PHARMACOKINETI",
+      "code": "VTIN4181",
+      "name": "CLINICAL BIOCHEMISTRYVTIN4222DersZorunlu1101.520 CLINICAL PHARMACOKINETICS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -850,8 +939,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LSVTIN4233",
-      "name": "EMERGENCYANDCRITICALCAREINFARMANIMA",
+      "code": "VTIN4233",
+      "name": "EMERGENCY AND CRITICAL CARE IN FARM ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -861,8 +950,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN4189",
-      "name": "EXOTIC ANIMAL VIRAL DISEAS",
+      "code": "VTIN4189",
+      "name": "EXOTIC ANIMAL VIRAL DISEASES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -883,8 +972,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RYVTIN3170",
-      "name": "FOOD CHEMIST",
+      "code": "VTIN3170",
+      "name": "FOOD CHEMISTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -894,8 +983,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONVTIN4113",
-      "name": "GENERAL SURGERY AND OPERATION INFORMATI",
+      "code": "VTIN4113",
+      "name": "GENERAL SURGERY AND OPERATION INFORMATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -905,8 +994,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SSVTIN3153",
-      "name": "HYGIENE CONTROLS IN FOOD BUSINE",
+      "code": "VTIN3153",
+      "name": "HYGIENE CONTROLS IN FOOD BUSINESS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -927,8 +1016,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CEVTIN3107",
-      "name": "Sayfa 2/5 24.06.2026 20:37:58 MEAT SCIEN",
+      "code": "VTIN3107",
+      "name": "Sayfa 2/5 24.06.2026 20:37:58 MEAT SCIENCE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -938,8 +1027,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LOVTIN4168",
-      "name": "NUTRITION OF BUFFA",
+      "code": "VTIN4168",
+      "name": "NUTRITION OF BUFFALO",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -949,8 +1038,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIVTIN4227",
-      "name": "OBSTETRICSANDGYNECOLOG",
+      "code": "VTIN4227",
+      "name": "OBSTETRICS AND GYNECOLOGY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -960,8 +1049,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIVTIN3036",
-      "name": "PHARMACOLOGY",
+      "code": "VTIN3036",
+      "name": "PHARMACOLOGY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -971,8 +1060,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYVTIN4232",
-      "name": "POULTRY ANATOMY AND PHYSIOLO",
+      "code": "VTIN4232",
+      "name": "POULTRY ANATOMY AND PHYSIOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -982,8 +1071,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN4235",
-      "name": "POULTRY BREEDING TECHNIQU",
+      "code": "VTIN4235",
+      "name": "POULTRY BREEDING TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -993,8 +1082,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CTVTIN4230",
-      "name": "SHELTER FEASIBILITY AND PROJE",
+      "code": "VTIN4230",
+      "name": "SHELTER FEASIBILITY AND PROJECT",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1004,8 +1093,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "REVTIN4231",
-      "name": "SMALL ANIMAL EMERGENCY AND CRITICAL CA",
+      "code": "VTIN4231",
+      "name": "SMALL ANIMAL EMERGENCY AND CRITICAL CARE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1015,8 +1104,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN4234",
-      "name": "SMALL ANIMAL OPTHALMIC DISEAS",
+      "code": "VTIN4234",
+      "name": "SMALL ANIMAL OPTHALMIC DISEASES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1037,8 +1126,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ESVTIN4179",
-      "name": "ZOONOTIC PARASIT",
+      "code": "VTIN4179",
+      "name": "ZOONOTIC PARASITES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1050,8 +1139,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "GSVTIN4175",
-      "name": "ANTINEOPLASTIC DRU",
+      "code": "VTIN4175",
+      "name": "ANTINEOPLASTIC DRUGS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1061,8 +1150,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN4249",
-      "name": "ASSISTEDREPRODUCTIVETECHNOLOGIESINFARMANIMA",
+      "code": "VTIN4249",
+      "name": "ASSISTED REPRODUCTIVE TECHNOLOGIES IN FARM ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1072,8 +1161,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN4192",
-      "name": "BEHAVIORAL DISORDERS OF ANIMA",
+      "code": "VTIN4192",
+      "name": "BEHAVIORAL DISORDERS OF ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1094,8 +1183,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYVTIN4195",
-      "name": "CLINICAL PARASITOLO",
+      "code": "VTIN4195",
+      "name": "CLINICAL PARASITOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1105,8 +1194,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN4248",
-      "name": "CLINICALPROBEMSANDTREATMENTOFWILDANIMA",
+      "code": "VTIN4248",
+      "name": "CLINICAL PROBEMS AND TREATMENT OF WILD ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1116,8 +1205,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "TSVTIN4242",
-      "name": "CLINICALPROBLEMSANDTREATMENTOFRABBITSANDRODEN",
+      "code": "VTIN4242",
+      "name": "CLINICAL PROBLEMS AND TREATMENT OF RABBITS AND RODENTS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1127,8 +1216,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESVTIN4184",
-      "name": "EXOTICANIMALBACTERIALANDMIKOTICDISEAS",
+      "code": "VTIN4184",
+      "name": "EXOTIC ANIMAL BACTERIAL AND MIKOTIC DISEASES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1138,8 +1227,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ESVTIN3144",
-      "name": "FOODPROCESSINGANDPRESERVATIONTECHNIQU",
+      "code": "VTIN3144",
+      "name": "FOOD PROCESSING AND PRESERVATION TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1149,8 +1238,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN4246",
-      "name": "GERIATRIC DISEASES OF SMALL ANIMA",
+      "code": "VTIN4246",
+      "name": "GERIATRIC DISEASES OF SMALL ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1160,8 +1249,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "NTVTIN4185",
-      "name": "HERD HEALTH AND MANAGEME",
+      "code": "VTIN4185",
+      "name": "HERD HEALTH AND MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1171,8 +1260,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "GYVTIN4243",
-      "name": "INDUSTRIAL FOOD TECHNOLO",
+      "code": "VTIN4243",
+      "name": "INDUSTRIAL FOOD TECHNOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1193,8 +1282,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIVTIN4240",
-      "name": "OBSTETRIC AND GYNEACOLOGY",
+      "code": "VTIN4240",
+      "name": "OBSTETRIC AND GYNEACOLOGY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1204,8 +1293,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RYVTIN4247",
-      "name": "PARASITIC DISEASE OF POULT",
+      "code": "VTIN4247",
+      "name": "PARASITIC DISEASE OF POULTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1215,8 +1304,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "DSVTIN5212",
-      "name": "PHYSICAL TREATMENT METHO",
+      "code": "VTIN5212",
+      "name": "PHYSICAL TREATMENT METHODS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1226,8 +1315,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ONVTIN4176",
-      "name": "POULTRY NUTRITI",
+      "code": "VTIN4176",
+      "name": "POULTRY NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1237,8 +1326,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "IPVTIN4224",
-      "name": "PRACTICAL ENTREPRENEURSH",
+      "code": "VTIN4224",
+      "name": "PRACTICAL ENTREPRENEURSHIP",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1248,8 +1337,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NIVTIN4059",
-      "name": "REPRODUCTIONANDARTIFICIALINSEMINATIO",
+      "code": "VTIN4059",
+      "name": "REPRODUCTION AND ARTIFICIAL INSEMINATION I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1259,8 +1348,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN4244",
-      "name": "SMALL ANIMAL ONCOLO",
+      "code": "VTIN4244",
+      "name": "SMALL ANIMAL ONCOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1270,8 +1359,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "CSVTIN4239",
-      "name": "SMALL ANIMAL ORTHOPEADI",
+      "code": "VTIN4239",
+      "name": "SMALL ANIMAL ORTHOPEADICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1292,8 +1381,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RYVTIN4119",
-      "name": "SPECIAL SURGE",
+      "code": "VTIN4119",
+      "name": "SPECIAL SURGERY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1303,8 +1392,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ELVTIN5000",
-      "name": "THERABBIT:LIVESTOCKANIMAL,PETANDEXPERIMENTALMOD",
+      "code": "VTIN5000",
+      "name": "THE RABBIT : LIVESTOCK ANIMAL, PET AND EXPERIMENTAL MODEL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1316,8 +1405,8 @@ export const CURRICULUM = {
   ],
   "9": [
     {
-      "code": "ESVTIN5216",
-      "name": "ADVANCED IMAGING TECHNIQU",
+      "code": "VTIN5216",
+      "name": "ADVANCED IMAGING TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1327,8 +1416,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "GYVTIN5230",
-      "name": "AQUA AND AQUATIC FOOD PRODUCTS TECHNOLO",
+      "code": "VTIN5230",
+      "name": "AQUA AND AQUATIC FOOD PRODUCTS TECHNOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1338,8 +1427,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RYVTIN5209",
-      "name": "ASSISTED BREEDING TECNIQUES IN POULT",
+      "code": "VTIN5209",
+      "name": "ASSISTED BREEDING TECNIQUES IN POULTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1349,8 +1438,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "LSVTIN5229",
-      "name": "ASSISTEDREPRODUCTIONTECHNIQUESINSMALLANIMA",
+      "code": "VTIN5229",
+      "name": "ASSISTED REPRODUCTION TECHNIQUES IN SMALL ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1360,8 +1449,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "SHVTIN5231",
-      "name": "ASSISTEDREPRODUCTIVETECHNIQUESINBEESANDFI",
+      "code": "VTIN5231",
+      "name": "ASSISTED REPRODUCTIVE TECHNIQUES IN BEES AND FISH",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1371,8 +1460,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "GYVTIN4193",
-      "name": "AVIAN PATHOLO",
+      "code": "VTIN4193",
+      "name": "AVIAN PATHOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1382,8 +1471,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "GYVTIN5217",
-      "name": "CLINICAL ENDOCRINOLO",
+      "code": "VTIN5217",
+      "name": "CLINICAL ENDOCRINOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1404,8 +1493,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "LEVTIN5235",
-      "name": "CLINICALPROBLEMSANDTREATMENTOFREPTI",
+      "code": "VTIN5235",
+      "name": "CLINICAL PROBLEMS AND TREATMENT OF REPTILE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1415,8 +1504,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN4187",
-      "name": "DRUGUSEFORHONEYBEE,FISHANDEXOTICANIMA",
+      "code": "VTIN4187",
+      "name": "DRUG USE FOR HONEY BEE, FISH AND EXOTIC ANIMALS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1426,8 +1515,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "GYVTIN4167",
-      "name": "EXOTIC ANIMAL PATHOLO",
+      "code": "VTIN4167",
+      "name": "EXOTIC ANIMAL PATHOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1437,8 +1526,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ONVTIN3158",
-      "name": "FOOD LEGISLATI",
+      "code": "VTIN3158",
+      "name": "FOOD LEGISLATION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1459,8 +1548,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HYVTIN5232",
-      "name": "INTERVENTIONAL RADIOGRAP",
+      "code": "VTIN5232",
+      "name": "INTERVENTIONAL RADIOGRAPHY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1470,8 +1559,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "NGVTIN5054",
-      "name": "MANAGERIAL ECONOMICS OF ANIMAL BREEDI",
+      "code": "VTIN5054",
+      "name": "MANAGERIAL ECONOMICS OF ANIMAL BREEDING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1481,8 +1570,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYVTIN5213",
-      "name": "NEUROCHIRUR",
+      "code": "VTIN5213",
+      "name": "NEUROCHIRURGY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1492,8 +1581,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "LSVTIN5225",
-      "name": "ORTHOPEDICS IN FARM ANIMA",
+      "code": "VTIN5225",
+      "name": "ORTHOPEDICS IN FARM ANIMALS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1503,8 +1592,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONVTIN5233",
-      "name": "PET NUTRITI",
+      "code": "VTIN5233",
+      "name": "PET NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1514,8 +1603,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ONVTIN5124",
-      "name": "POULTRYDISEASESVTIN5056DersZorunlu2102.530PROFESSIONALETHICSANDVETERINARYMEDICINELEGISLATI",
+      "code": "VTIN5124",
+      "name": "POULTRY DISEASESVTIN5056DersZorunlu2102.530 PROFESSIONAL ETHICS AND VETERINARY MEDICINE LEGISLATION",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1525,8 +1614,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NTVTIN5251",
-      "name": "PROFESSIONALSTRESSMANAGEMENTANDPERSONALDEVELOPME",
+      "code": "VTIN5251",
+      "name": "PROFESSIONAL STRESS MANAGEMENT AND PERSONAL DEVELOPMENT",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1536,8 +1625,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "NSVTIN4196",
-      "name": "REANIMATION AND NEONATOLOGY IN NEWBOR",
+      "code": "VTIN4196",
+      "name": "REANIMATION AND NEONATOLOGY IN NEWBORNS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1547,8 +1636,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "IIVTIN5060",
-      "name": "Sayfa3/524.06.202620:37:58REPRODUCTIONANDARTIFICIALINSEMINATION",
+      "code": "VTIN5060",
+      "name": "Sayfa 3/5 24.06.2026 20:37:58 REPRODUCTION AND ARTIFICIAL INSEMINATION II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1558,8 +1647,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HYVTIN4183",
-      "name": "REPRODUCTIVE ULTRASONOGRAP",
+      "code": "VTIN4183",
+      "name": "REPRODUCTIVE ULTRASONOGRAPHY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1569,8 +1658,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ESVTIN5220",
-      "name": "SMALL ANIMAL DENTAL DISEAS",
+      "code": "VTIN5220",
+      "name": "SMALL ANIMAL DENTAL DISEASES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1580,8 +1669,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "GYVTIN5058",
-      "name": "TOXICOLO",
+      "code": "VTIN5058",
+      "name": "TOXICOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1591,8 +1680,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MSVTIN5215",
-      "name": "UDDER HEALTH AND CONTROL PROGRA",
+      "code": "VTIN5215",
+      "name": "UDDER HEALTH AND CONTROL PROGRAMS",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1602,8 +1691,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ONVTIN5250",
-      "name": "VETERINARY CLINIC ADMINISTRATI",
+      "code": "VTIN5250",
+      "name": "VETERINARY CLINIC ADMINISTRATION",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1613,8 +1702,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ESVTIN5227",
-      "name": "VETERINARY FORENSIC SCIENC",
+      "code": "VTIN5227",
+      "name": "VETERINARY FORENSIC SCIENCES",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1624,8 +1713,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "THVTIN5226",
-      "name": "VETERINARY PUBLIC HEAL",
+      "code": "VTIN5226",
+      "name": "VETERINARY PUBLIC HEALTH",
       "type": "Ders",
       "required": true,
       "T": 1,

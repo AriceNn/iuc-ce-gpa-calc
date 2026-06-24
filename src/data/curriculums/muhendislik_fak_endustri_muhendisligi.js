@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞENMU1920",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "ENMU1920",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İŞENMU1003",
-      "name": "ENDÜSTRİ MÜHENDİSLİĞİNE GİR",
+      "code": "ENMU1003",
+      "name": "ENDÜSTRİ MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KIENMU1900",
-      "name": "FİZİ",
+      "code": "ENMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAENMU1906",
-      "name": "GENEL KİM",
+      "code": "ENMU1906",
+      "name": "GENEL KİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "KIENMU1902",
-      "name": "MATEMATİ",
+      "code": "ENMU1902",
+      "name": "MATEMATİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "HIENMU1065",
-      "name": "TECHNICALENGLIS",
+      "code": "ENMU1065",
+      "name": "TECHNICAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIENMU901",
-      "name": "FİZİK",
+      "code": "ENMU901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIENMU1903",
-      "name": "MATEMATİK",
+      "code": "ENMU1903",
+      "name": "MATEMATİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIENMU1066",
-      "name": "TECHNICAL ENGLISH",
+      "code": "ENMU1066",
+      "name": "TECHNICAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TEKNİK RESİMENMU1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TEKNİK RESİMENMU1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİENMU1067",
-      "name": "ÜRETİM YÖNTEMLERİ VE TEKNOLOJİLE",
+      "code": "ENMU1067",
+      "name": "ÜRETİM YÖNTEMLERİ VE TEKNOLOJİLERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -238,8 +238,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "MAENMU2052",
-      "name": "BİLGİSAYAR PROGRAMLA",
+      "code": "ENMU2052",
+      "name": "BİLGİSAYAR PROGRAMLAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MİENMU2051",
-      "name": "EKONO",
+      "code": "ENMU2051",
+      "name": "EKONOMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "BEENMU2007",
-      "name": "ENDÜSTRİ MÜHENDİSLİĞİ İÇİN MUHASE",
+      "code": "ENMU2007",
+      "name": "ENDÜSTRİ MÜHENDİSLİĞİ İÇİN MUHASEBE",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RIENMU2053",
-      "name": "İMALATTAENDÜSTRİMÜHENDİSLİĞİUYGULAMALA",
+      "code": "ENMU2053",
+      "name": "İMALATTA ENDÜSTRİ MÜHENDİSLİĞİ UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİENMU3022",
-      "name": "MALZEME BİLİ",
+      "code": "ENMU3022",
+      "name": "MALZEME BİLİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NSENMU2050",
-      "name": "MULTIVARIATE FUNCTIONS AND APPLICATIO",
+      "code": "ENMU2050",
+      "name": "MULTIVARIATE FUNCTIONS AND APPLICATIONS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "ĞİENMU2008",
-      "name": "MÜHENDİSLİK MEKANİ",
+      "code": "ENMU2008",
+      "name": "MÜHENDİSLİK MEKANİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -315,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İŞENMU2006",
-      "name": "OLASILIK TEORİSİ VE İSTATİSTİĞE GİR",
+      "code": "ENMU2006",
+      "name": "OLASILIK TEORİSİ VE İSTATİSTİĞE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -326,8 +326,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İKENMU2009",
-      "name": "TERMODİNAM",
+      "code": "ENMU2009",
+      "name": "TERMODİNAMİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -339,8 +339,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "MSENMU2055",
-      "name": "DATABASE MANAGEMENT SYSTE",
+      "code": "ENMU2055",
+      "name": "DATABASE MANAGEMENT SYSTEMS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NSENMU2048",
-      "name": "DIFFERENTIAL EQUATIO",
+      "code": "ENMU2048",
+      "name": "DIFFERENTIAL EQUATIONS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ISENMU2045",
-      "name": "INTRODUCTION TO SYSTEM ANALYS",
+      "code": "ENMU2045",
+      "name": "INTRODUCTION TO SYSTEM ANALYSIS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKENMU2043",
-      "name": "İSTATİST",
+      "code": "ENMU2043",
+      "name": "İSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -394,8 +394,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RAENMU2049",
-      "name": "LINEAR ALGEB",
+      "code": "ENMU2049",
+      "name": "LINEAR ALGEBRA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -405,8 +405,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONENMU2044",
-      "name": "Sayfa 1/3 24.06.2026 20:35:27 MANAGEMENT AND ORGANIZATI",
+      "code": "ENMU2044",
+      "name": "Sayfa 1/3 24.06.2026 20:35:27 MANAGEMENT AND ORGANIZATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -418,8 +418,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "MAENMU3067",
-      "name": "ELEKTRONİK TİCARET VE PAZARLA",
+      "code": "ENMU3067",
+      "name": "ELEKTRONİK TİCARET VE PAZARLAMA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -429,8 +429,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NGENMU3064",
-      "name": "FACILITIES PLANNI",
+      "code": "ENMU3064",
+      "name": "FACILITIES PLANNING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -440,8 +440,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SIENMU3017",
-      "name": "İŞLETME FİNAN",
+      "code": "ENMU3017",
+      "name": "İŞLETME FİNANSI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -451,8 +451,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIENMU3066",
-      "name": "KALİTE YÖNETİMİ ARAÇLA",
+      "code": "ENMU3066",
+      "name": "KALİTE YÖNETİMİ ARAÇLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -462,8 +462,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONENMU3073",
-      "name": "LEAN PRODUCTI",
+      "code": "ENMU3073",
+      "name": "LEAN PRODUCTION",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -473,8 +473,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HIENMU3055",
-      "name": "OPERATIONSRESEARC",
+      "code": "ENMU3055",
+      "name": "OPERATIONS RESEARCH I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -484,8 +484,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "NGENMU3065",
-      "name": "QUALITY ENGINEERI",
+      "code": "ENMU3065",
+      "name": "QUALITY ENGINEERING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -495,8 +495,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NTENMU3059",
-      "name": "TECHNOLOGY AND R&D MANAGEME",
+      "code": "ENMU3059",
+      "name": "TECHNOLOGY AND R&D MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -506,8 +506,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "FİENMU4058",
-      "name": "VERİ MADENCİLİĞİ VE BİLGİ KEŞ",
+      "code": "ENMU4058",
+      "name": "VERİ MADENCİLİĞİ VE BİLGİ KEŞFİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -519,8 +519,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "RIENMU3071",
-      "name": "ENDÜSTRİMÜHENDİSLİĞİNDESEÇİLMİŞKONULA",
+      "code": "ENMU3071",
+      "name": "ENDÜSTRİ MÜHENDİSLİĞİNDE SEÇİLMİŞ KONULAR I",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -530,8 +530,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİENMU3038",
-      "name": "ENDÜSTRİYEL SOSYOLOJİ VE PSİKOLO",
+      "code": "ENMU3038",
+      "name": "ENDÜSTRİYEL SOSYOLOJİ VE PSİKOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -541,8 +541,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSENMU3061",
-      "name": "ENGINEERING ECONOMI",
+      "code": "ENMU3061",
+      "name": "ENGINEERING ECONOMICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -552,8 +552,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIENMU3056",
-      "name": "OPERATIONS RESEARCH",
+      "code": "ENMU3056",
+      "name": "OPERATIONS RESEARCH II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -563,8 +563,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "NTENMU3072",
-      "name": "PROJECT MANAGEME",
+      "code": "ENMU3072",
+      "name": "PROJECT MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -574,8 +574,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİENMU3068",
-      "name": "TEDARİK ZİNCİRİ YÖNETİ",
+      "code": "ENMU3068",
+      "name": "TEDARİK ZİNCİRİ YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -585,8 +585,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AJIENM3069",
-      "name": "ÜRETİM VE ENDÜSTRİ ST",
+      "code": "IENM3069",
+      "name": "ÜRETİM VE ENDÜSTRİ STAJ",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -596,8 +596,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGENMU3070",
-      "name": "WORKFORCE PLANNI",
+      "code": "ENMU3070",
+      "name": "WORKFORCE PLANNING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -607,8 +607,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İŞENMU4036",
-      "name": "YAPAY ZEKAYA GİR",
+      "code": "ENMU4036",
+      "name": "YAPAY ZEKAYA GİRİŞ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -618,8 +618,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ZİENMU3054",
-      "name": "ZAMAN SERİLERİNİN ANALİ",
+      "code": "ENMU3054",
+      "name": "ZAMAN SERİLERİNİN ANALİZİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -631,8 +631,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "İIENMU4029",
-      "name": "BİTİRMEPROJES",
+      "code": "ENMU4029",
+      "name": "BİTİRME PROJESİ I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -642,8 +642,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ÜMENMU4069",
-      "name": "ENDÜSTRİ 4.0 VE DİJİTAL DÖNÜŞ",
+      "code": "ENMU4069",
+      "name": "ENDÜSTRİ 4.0 VE DİJİTAL DÖNÜŞÜM",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -653,8 +653,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ISENMU4067",
-      "name": "MANUFACTURINGSYSTEMSMODELINGANDANALYS",
+      "code": "ENMU4067",
+      "name": "MANUFACTURING SYSTEMS MODELING AND ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -664,8 +664,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NGENMU4064",
-      "name": "PROBABILITY MODELI",
+      "code": "ENMU4064",
+      "name": "PROBABILITY MODELING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -675,8 +675,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "OLENMU4063",
-      "name": "PRODUCTION PLANNING AND CONTR",
+      "code": "ENMU4063",
+      "name": "PRODUCTION PLANNING AND CONTROL",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -686,8 +686,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ONENMU4035",
-      "name": "SEZGİSEL OPTİMİZASY",
+      "code": "ENMU4035",
+      "name": "SEZGİSEL OPTİMİZASYON",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -697,8 +697,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONENMU4065",
-      "name": "SYSTEMS SIMULATI",
+      "code": "ENMU4065",
+      "name": "SYSTEMS SIMULATION",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -708,8 +708,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İŞENMU4055",
-      "name": "TÜMEVARIM YÖNTEMLERİNE GİR",
+      "code": "ENMU4055",
+      "name": "TÜMEVARIM YÖNTEMLERİNE GİRİŞ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -719,8 +719,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MEENMU4068",
-      "name": "VERİYE DAYALI KARAR VER",
+      "code": "ENMU4068",
+      "name": "VERİYE DAYALI KARAR VERME",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -732,8 +732,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "MİENMU4062",
-      "name": "AR-GE VE İNOVASYON PROJELERİNİN YÖNETİ",
+      "code": "ENMU4062",
+      "name": "AR-GE VE İNOVASYON PROJELERİNİN YÖNETİMİ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -743,8 +743,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "MIENMU4056",
-      "name": "BİTİRME PROJESİ IIENMU4030Dönem ProjesiZorunlu040280 DENEY TASARI",
+      "code": "ENMU4056",
+      "name": "BİTİRME PROJESİ IIENMU4030Dönem ProjesiZorunlu040280 DENEY TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -754,8 +754,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIENMU4070",
-      "name": "ENDÜSTRİMÜHENDİSLİĞİNDESEÇİLMİŞKONULAR",
+      "code": "ENMU4070",
+      "name": "ENDÜSTRİ MÜHENDİSLİĞİNDE SEÇİLMİŞ KONULAR II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -765,8 +765,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİENMU4060",
-      "name": "HİZMET SİSTEMLERİ YÖNETİ",
+      "code": "ENMU4060",
+      "name": "HİZMET SİSTEMLERİ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -776,8 +776,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JIENMU4071",
-      "name": "HİZMET VE YÖNETİM STA",
+      "code": "ENMU4071",
+      "name": "HİZMET VE YÖNETİM STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -787,8 +787,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KUENMU4924",
-      "name": "İŞ HUKU",
+      "code": "ENMU4924",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -798,8 +798,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİENMU4904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "ENMU4904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -809,8 +809,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİENMU4052",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 MODERN ÜRETİM SİSTEMLE",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "ENMU4052",
+      "name": "MODERN ÜRETİM SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -820,8 +831,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERENMU4059",
-      "name": "PARAMETRİK OLMAYAN İSTATİSTİK YÖNTEML",
+      "code": "ENMU4059",
+      "name": "PARAMETRİK OLMAYAN İSTATİSTİK YÖNTEMLER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -831,8 +842,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİENMU4072",
-      "name": "SÜREÇ YÖNETİ",
+      "code": "ENMU4072",
+      "name": "SÜREÇ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -842,8 +853,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,

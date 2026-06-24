@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -12,8 +12,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RICTFT1009",
-      "name": "CERRAHİROBOTİKSİSTEMLERVETIPTAUYGULAMALA",
+      "code": "CTFT1009",
+      "name": "CERRAHİ ROBOTİK SİSTEMLER VE TIPTA UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -23,8 +23,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -34,8 +34,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İICTFT1002",
-      "name": "HÜCREDOKUVEORGANSİSTEMLER",
+      "code": "CTFT1002",
+      "name": "HÜCRE DOKU VE ORGAN SİSTEMLERİ I",
       "type": "Ders",
       "required": true,
       "T": 9,
@@ -45,8 +45,8 @@ export const CURRICULUM = {
       "AKTS": 13
     },
     {
-      "code": "LODBSK001",
-      "name": "ŞEHİR VE KÜLTÜR-İSTANBU",
+      "code": "ODBSK001",
+      "name": "ŞEHİR VE KÜLTÜR-İSTANBUL",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -56,8 +56,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİCTFT1005",
-      "name": "TIBBİ TERMİNOLO",
+      "code": "CTFT1005",
+      "name": "TIBBİ TERMİNOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -67,8 +67,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞCTFT1001",
-      "name": "TIP BİLİMLERİNE GİR",
+      "code": "CTFT1001",
+      "name": "TIP BİLİMLERİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 9,
@@ -78,8 +78,8 @@ export const CURRICULUM = {
       "AKTS": 13
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -89,8 +89,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -100,8 +100,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İICTFT1211",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "CTFT1211",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -111,8 +111,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İICTFT1213",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "CTFT1213",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -135,8 +135,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -146,8 +146,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IICTFT1003",
-      "name": "HÜCRE DOKU VE ORGAN SİSTEMLERİ",
+      "code": "CTFT1003",
+      "name": "HÜCRE DOKU VE ORGAN SİSTEMLERİ II",
       "type": "Ders",
       "required": true,
       "T": 9,
@@ -168,8 +168,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞCTFT1004",
-      "name": "KLİNİK BİLİMLERE GİR",
+      "code": "CTFT1004",
+      "name": "KLİNİK BİLİMLERE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 9,
@@ -179,8 +179,8 @@ export const CURRICULUM = {
       "AKTS": 13
     },
     {
-      "code": "İMCTFT1006",
-      "name": "MEDİKAL RES",
+      "code": "CTFT1006",
+      "name": "MEDİKAL RESİM",
       "type": "Ders",
       "required": false,
       "T": 0,
@@ -190,8 +190,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -201,8 +201,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -212,8 +212,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IICTFT1212",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "CTFT1212",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -223,8 +223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IICTFT1214",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "CTFT1214",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -234,8 +234,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KACTFT1007",
-      "name": "YAPAY ZE",
+      "code": "CTFT1007",
+      "name": "YAPAY ZEKA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -247,8 +247,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "EMCTFT2005",
-      "name": "KALP VE DAMAR SİSTEMİCTFT2006DersZorunlu108014140 LOKOMOTOR SİST",
+      "code": "CTFT2005",
+      "name": "KALP VE DAMAR SİSTEMİCTFT2006DersZorunlu108014140 LOKOMOTOR SİSTEM",
       "type": "Ders",
       "required": true,
       "T": 6,
@@ -258,8 +258,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "MİCTFT2007",
-      "name": "SOLUNUM SİSTE",
+      "code": "CTFT2007",
+      "name": "SOLUNUM SİSTEMİ",
       "type": "Ders",
       "required": true,
       "T": 6,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "JİCTFT2013",
-      "name": "ADLİ ANTROPOLO",
+      "code": "CTFT2013",
+      "name": "ADLİ ANTROPOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LUCTFT2012",
-      "name": "GASTROİNTESTİNAL SİSTEMCTFT2009DersZorunlu108014140 HEMATOPOETİK SİSTEM, İMMÜNOLOJİ, MİKROBİYOLOJİ CTFT2008DersZorunlu128016160 İSTANBUL OKU",
+      "code": "CTFT2012",
+      "name": "GASTROİNTESTİNAL SİSTEMCTFT2009DersZorunlu108014140 HEMATOPOETİK SİSTEM, İMMÜNOLOJİ, MİKROBİYOLOJİ CTFT2008DersZorunlu128016160 İSTANBUL OKULU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MACTFT2011",
-      "name": "KARİYER PLANLA",
+      "code": "CTFT2011",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ERCTFT2010",
-      "name": "MOLEKÜLER TIPTA GELİŞMEL",
+      "code": "CTFT2010",
+      "name": "MOLEKÜLER TIPTA GELİŞMELER",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -317,8 +317,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "RİCTFT3021",
-      "name": "ANKET TEKNİĞİ VE DEĞERLENDİRME YÖNTEMLE",
+      "code": "CTFT3021",
+      "name": "ANKET TEKNİĞİ VE DEĞERLENDİRME YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -328,8 +328,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İKCTFT3022",
-      "name": "BİYONFORMAT",
+      "code": "CTFT3022",
+      "name": "BİYONFORMATİK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -339,8 +339,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞCTFT3015",
-      "name": "DAHİLİ TIP PRATİĞİNE GİR",
+      "code": "CTFT3015",
+      "name": "DAHİLİ TIP PRATİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "EMCTFT3011",
-      "name": "GENİTOÜRİNER SİST",
+      "code": "CTFT3011",
+      "name": "GENİTOÜRİNER SİSTEM",
       "type": "Ders",
       "required": true,
       "T": 9,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 13
     },
     {
-      "code": "SİCTFT3018",
-      "name": "SAĞLIK SOSYOLOJİ",
+      "code": "CTFT3018",
+      "name": "SAĞLIK SOSYOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RICTFT3019",
-      "name": "SİNİR SİSTEMİ VE DUYU ORGANLARICTFT3010DersZorunlu912015150 Sayfa 1/4 24.06.2026 20:33:15 TIBBİ MESLEKİ BECERİ UYGULAMALA",
+      "code": "CTFT3019",
+      "name": "SİNİR SİSTEMİ VE DUYU ORGANLARICTFT3010DersZorunlu912015150 Sayfa 1/4 24.06.2026 20:33:15 TIBBİ MESLEKİ BECERİ UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -385,8 +385,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "IRCTFT3017",
-      "name": "BİLİMSELPROJENASILTASARLANIRNASILYAPIL",
+      "code": "CTFT3017",
+      "name": "BİLİMSEL PROJE NASIL TASARLANIR NASIL YAPILIR",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -396,8 +396,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MACTFT3023",
-      "name": "BİYOETİK VE SİNE",
+      "code": "CTFT3023",
+      "name": "BİYOETİK VE SİNEMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -407,8 +407,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MACTFT3013",
-      "name": "ENDOKRİN SİSTEM VE METABOLİZ",
+      "code": "CTFT3013",
+      "name": "ENDOKRİN SİSTEM VE METABOLİZMA",
       "type": "Ders",
       "required": true,
       "T": 8,
@@ -418,8 +418,8 @@ export const CURRICULUM = {
       "AKTS": 12
     },
     {
-      "code": "LUCTFT3016",
-      "name": "KANITA DAYALI TIP OKU",
+      "code": "CTFT3016",
+      "name": "KANITA DAYALI TIP OKULU",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -429,8 +429,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RICTFT3014",
-      "name": "KLİNİKMİKROBİYOLOJİVEENFEKSİYONHASTALIKLA",
+      "code": "CTFT3014",
+      "name": "KLİNİK MİKROBİYOLOJİ VE ENFEKSİYON HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 7,
@@ -440,8 +440,8 @@ export const CURRICULUM = {
       "AKTS": 10
     },
     {
-      "code": "İKCTFT3024",
-      "name": "SAĞLIKTALİDERLİKİNOVASYONVEGİRİŞİMCİL",
+      "code": "CTFT3024",
+      "name": "SAĞLIKTA LİDERLİK İNOVASYON VE GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -451,8 +451,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİCTFT3020",
-      "name": "TIPTADİSİPLİNLERARASIARAŞTIRMAVETEKNOLOJİTRANSFE",
+      "code": "CTFT3020",
+      "name": "TIPTA DİSİPLİNLERARASI ARAŞTIRMA VE TEKNOLOJİ TRANSFERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -462,8 +462,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "JİCTFT3012",
-      "name": "TOPOGRAFİKANATOMİ-BİYOİSTATİSTİK-DEONTOLO",
+      "code": "CTFT3012",
+      "name": "TOPOGRAFİK ANATOMİ-BİYOİSTATİSTİK- DEONTOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 5,
@@ -475,8 +475,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "URCTFT4065",
-      "name": "AKUPUNKT",
+      "code": "CTFT4065",
+      "name": "AKUPUNKTUR",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -486,8 +486,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ONCTFT4059",
-      "name": "ANESTEZİYOLOJİ VE REANİMASY",
+      "code": "CTFT4059",
+      "name": "ANESTEZİYOLOJİ VE REANİMASYON",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -497,8 +497,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "HİCTFT4060",
-      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARICTFT4016StajZorunlu1010015150 GENEL CERRA",
+      "code": "CTFT4060",
+      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARICTFT4016StajZorunlu1010015150 GENEL CERRAHİ",
       "type": "Staj",
       "required": true,
       "T": 7,
@@ -508,8 +508,8 @@ export const CURRICULUM = {
       "AKTS": 10
     },
     {
-      "code": "IMCTFT4066",
-      "name": "GENOMİKTIPVENADİRHASTALIKLARAYAKLAŞ",
+      "code": "CTFT4066",
+      "name": "GENOMİK TIP VE NADİR HASTALIKLARA YAKLAŞIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -519,8 +519,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RICTFT4067",
-      "name": "HASTALIKLARINEPİGENETİKTEMELLERİVEKİŞİSELLEŞTİRİLMİŞTIPUYGULAMALA",
+      "code": "CTFT4067",
+      "name": "HASTALIKLARIN EPİGENETİK TEMELLERİ VE KİŞİSELLEŞTİRİLMİŞ TIP UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -530,8 +530,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "UMCTFT4061",
-      "name": "İÇ HASTALIKLARICTFT4015StajZorunlu1010015150 KADIN HASTALIKLARI VE DOĞ",
+      "code": "CTFT4061",
+      "name": "İÇ HASTALIKLARICTFT4015StajZorunlu1010015150 KADIN HASTALIKLARI VE DOĞUM",
       "type": "Staj",
       "required": true,
       "T": 7,
@@ -541,8 +541,8 @@ export const CURRICULUM = {
       "AKTS": 10
     },
     {
-      "code": "IMCTFT4068",
-      "name": "KANSERSİTOGENETİĞİVEOLGUTEMELLİYAKLAŞ",
+      "code": "CTFT4068",
+      "name": "KANSER SİTOGENETİĞİ VE OLGU TEMELLİ YAKLAŞIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -552,8 +552,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKCTFT4062",
-      "name": "RADYODİAGNOST",
+      "code": "CTFT4062",
+      "name": "RADYODİAGNOSTİK",
       "type": "Staj",
       "required": true,
       "T": 1,
@@ -563,8 +563,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİCTFT4063",
-      "name": "ÜROLO",
+      "code": "CTFT4063",
+      "name": "ÜROLOJİ",
       "type": "Staj",
       "required": true,
       "T": 3,
@@ -576,8 +576,8 @@ export const CURRICULUM = {
   ],
   "9": [
     {
-      "code": "IPCTFT5082",
-      "name": "ACİL T",
+      "code": "CTFT5082",
+      "name": "ACİL TIP",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -587,8 +587,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IPCTFT5066",
-      "name": "ADLİ T",
+      "code": "CTFT5066",
+      "name": "ADLİ TIP",
       "type": "Staj",
       "required": true,
       "T": 3,
@@ -598,8 +598,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞİCTFT5080",
-      "name": "AİLE HEKİMLİ",
+      "code": "CTFT5080",
+      "name": "AİLE HEKİMLİĞİ",
       "type": "Staj",
       "required": false,
       "T": 1,
@@ -609,8 +609,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "SİCTFT5067",
-      "name": "ÇOCUK CERRAHİ",
+      "code": "CTFT5067",
+      "name": "ÇOCUK CERRAHİSİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -620,8 +620,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİCTFT5079",
-      "name": "ÇOCUK PSİKİYATRİ",
+      "code": "CTFT5079",
+      "name": "ÇOCUK PSİKİYATRİSİ",
       "type": "Staj",
       "required": true,
       "T": 1,
@@ -631,8 +631,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "JİCTFT5068",
-      "name": "DERMATOLO",
+      "code": "CTFT5068",
+      "name": "DERMATOLOJİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -642,8 +642,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RICTFT5069",
-      "name": "ENFEKSİYON HASTALIKLA",
+      "code": "CTFT5069",
+      "name": "ENFEKSİYON HASTALIKLARI",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -653,8 +653,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONCTFT5027",
-      "name": "FİZİKSEL TIP VE REHABİLİTASY",
+      "code": "CTFT5027",
+      "name": "FİZİKSEL TIP VE REHABİLİTASYON",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -664,8 +664,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİCTFT5070",
-      "name": "GÖĞÜS CERRAHİ",
+      "code": "CTFT5070",
+      "name": "GÖĞÜS CERRAHİSİ",
       "type": "Staj",
       "required": true,
       "T": 1,
@@ -675,8 +675,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RICTFT5033",
-      "name": "GÖĞÜS HASTALIKLA",
+      "code": "CTFT5033",
+      "name": "GÖĞÜS HASTALIKLARI",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -686,8 +686,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RICTFT5031",
-      "name": "GÖZ HASTALIKLA",
+      "code": "CTFT5031",
+      "name": "GÖZ HASTALIKLARI",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -697,8 +697,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞICTFT5071",
-      "name": "HALK SAĞLI",
+      "code": "CTFT5071",
+      "name": "HALK SAĞLIĞI",
       "type": "Staj",
       "required": true,
       "T": 1,
@@ -708,8 +708,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİCTFT5072",
-      "name": "KALP DAMAR CERRAHİ",
+      "code": "CTFT5072",
+      "name": "KALP DAMAR CERRAHİSİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -719,8 +719,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİCTFT5073",
-      "name": "KARDİYOLO",
+      "code": "CTFT5073",
+      "name": "KARDİYOLOJİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -730,8 +730,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MICTFT5081",
-      "name": "KLİNİKBİYOKİMYADAAKILCILABORATUVARKULLANI",
+      "code": "CTFT5081",
+      "name": "KLİNİK BİYOKİMYADA AKILCI LABORATUVAR KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -741,8 +741,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RICTFT5032",
-      "name": "KULAK BURUN BOĞAZ HASTALIKLA",
+      "code": "CTFT5032",
+      "name": "KULAK BURUN BOĞAZ HASTALIKLARI",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -752,8 +752,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT5028",
-      "name": "NÖROLO",
+      "code": "CTFT5028",
+      "name": "NÖROLOJİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -763,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT5029",
-      "name": "NÖROŞİRUR",
+      "code": "CTFT5029",
+      "name": "NÖROŞİRURJİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -774,8 +774,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IPCTFT5074",
-      "name": "NÜKLEER T",
+      "code": "CTFT5074",
+      "name": "NÜKLEER TIP",
       "type": "Staj",
       "required": false,
       "T": 1,
@@ -785,8 +785,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "JİCTFT5026",
-      "name": "ORTOPEDİ VE TRAVMATOLO",
+      "code": "CTFT5026",
+      "name": "ORTOPEDİ VE TRAVMATOLOJİ",
       "type": "Staj",
       "required": true,
       "T": 3,
@@ -796,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HİCTFT5075",
-      "name": "PLASTİK CERRA",
+      "code": "CTFT5075",
+      "name": "PLASTİK CERRAHİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİCTFT5030",
-      "name": "PSİKİYAT",
+      "code": "CTFT5030",
+      "name": "PSİKİYATRİ",
       "type": "Staj",
       "required": true,
       "T": 2,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİCTFT5076",
-      "name": "RADYASYON ONKOLOJİ",
+      "code": "CTFT5076",
+      "name": "RADYASYON ONKOLOJİSİ",
       "type": "Staj",
       "required": false,
       "T": 1,
@@ -829,8 +829,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İKCTFT5078",
-      "name": "TIBBİ GENET",
+      "code": "CTFT5078",
+      "name": "TIBBİ GENETİK",
       "type": "Staj",
       "required": false,
       "T": 1,
@@ -842,8 +842,8 @@ export const CURRICULUM = {
   ],
   "11": [
     {
-      "code": "IPCTFT6001",
-      "name": "ACİL T",
+      "code": "CTFT6001",
+      "name": "ACİL TIP",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -853,8 +853,8 @@ export const CURRICULUM = {
       "AKTS": 9
     },
     {
-      "code": "ĞİCTFT6047",
-      "name": "AİLE HEKİMLİ",
+      "code": "CTFT6047",
+      "name": "AİLE HEKİMLİĞİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -864,8 +864,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONCTFT6025",
-      "name": "ANESTEZİYOLOJİ VE REANİMASY",
+      "code": "CTFT6025",
+      "name": "ANESTEZİYOLOJİ VE REANİMASYON",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -875,8 +875,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİCTFT6041",
-      "name": "ÇOCUK CERRAHİ",
+      "code": "CTFT6041",
+      "name": "ÇOCUK CERRAHİSİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -886,8 +886,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİCTFT6051",
-      "name": "Sayfa 2/4 24.06.2026 20:33:15 ÇOCUK PSİKİYATRİ",
+      "code": "CTFT6051",
+      "name": "Sayfa 2/4 24.06.2026 20:33:15 ÇOCUK PSİKİYATRİSİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -897,8 +897,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RICTFT6003",
-      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLA",
+      "code": "CTFT6003",
+      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARI",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -908,8 +908,8 @@ export const CURRICULUM = {
       "AKTS": 9
     },
     {
-      "code": "JİCTFT6005",
-      "name": "DERMATOLO",
+      "code": "CTFT6005",
+      "name": "DERMATOLOJİ",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -919,8 +919,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RICTFT6045",
-      "name": "ENFEKSİYON HASTALIKLA",
+      "code": "CTFT6045",
+      "name": "ENFEKSİYON HASTALIKLARI",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -930,8 +930,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONCTFT6043",
-      "name": "FİZİKSEL TIP VE REHABİLİTASY",
+      "code": "CTFT6043",
+      "name": "FİZİKSEL TIP VE REHABİLİTASYON",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -941,8 +941,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HİCTFT6007",
-      "name": "GENEL CERRA",
+      "code": "CTFT6007",
+      "name": "GENEL CERRAHİ",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -952,8 +952,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "SİCTFT6035",
-      "name": "GÖĞÜS CERRAHİ",
+      "code": "CTFT6035",
+      "name": "GÖĞÜS CERRAHİSİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -963,8 +963,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RICTFT6023",
-      "name": "GÖĞÜS HASTALIKLA",
+      "code": "CTFT6023",
+      "name": "GÖĞÜS HASTALIKLARI",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -974,8 +974,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RICTFT6009",
-      "name": "İÇ HASTALIKLA",
+      "code": "CTFT6009",
+      "name": "İÇ HASTALIKLARI",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -985,8 +985,8 @@ export const CURRICULUM = {
       "AKTS": 9
     },
     {
-      "code": "UMCTFT6011",
-      "name": "KADIN HASTALIKLARI VE DOĞ",
+      "code": "CTFT6011",
+      "name": "KADIN HASTALIKLARI VE DOĞUM",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -996,8 +996,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİCTFT6033",
-      "name": "KALP DAMAR CERRAHİ",
+      "code": "CTFT6033",
+      "name": "KALP DAMAR CERRAHİSİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1007,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT6021",
-      "name": "KARDİYOLO",
+      "code": "CTFT6021",
+      "name": "KARDİYOLOJİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1018,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RICTFT6031",
-      "name": "KULAK BURUN BOĞAZ HASTALIKLA",
+      "code": "CTFT6031",
+      "name": "KULAK BURUN BOĞAZ HASTALIKLARI",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1029,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT6013",
-      "name": "NÖROLO",
+      "code": "CTFT6013",
+      "name": "NÖROLOJİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1040,8 +1040,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT6027",
-      "name": "ORTOPEDİ VE TRAVMATOLO",
+      "code": "CTFT6027",
+      "name": "ORTOPEDİ VE TRAVMATOLOJİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1051,8 +1051,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HİCTFT6037",
-      "name": "PLASTİK CERRA",
+      "code": "CTFT6037",
+      "name": "PLASTİK CERRAHİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1062,8 +1062,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİCTFT6015",
-      "name": "PSİKİYAT",
+      "code": "CTFT6015",
+      "name": "PSİKİYATRİ",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -1073,8 +1073,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "LİCTFT6017",
-      "name": "SEÇME",
+      "code": "CTFT6017",
+      "name": "SEÇMELİ",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -1084,8 +1084,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İKCTFT6053",
-      "name": "TIBBİ GENET",
+      "code": "CTFT6053",
+      "name": "TIBBİ GENETİK",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,
@@ -1095,8 +1095,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞİCTFT6019",
-      "name": "TOPLUM HEKİMLİ",
+      "code": "CTFT6019",
+      "name": "TOPLUM HEKİMLİĞİ",
       "type": "Mesleki Eğitim",
       "required": true,
       "T": 0,
@@ -1106,8 +1106,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİCTFT6039",
-      "name": "ÜROLO",
+      "code": "CTFT6039",
+      "name": "ÜROLOJİ",
       "type": "Mesleki Eğitim",
       "required": false,
       "T": 0,

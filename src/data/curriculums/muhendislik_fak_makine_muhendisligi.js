@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESTAJI419",
-      "name": "ATÖLY",
+      "code": "STAJI419",
+      "name": "ATÖLYE",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "KIMKMU1900",
-      "name": "FİZİ",
+      "code": "MKMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAMKMU1906",
-      "name": "GENEL KİM",
+      "code": "MKMU1906",
+      "name": "GENEL KİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NGMKMU1077",
-      "name": "INTRODUCTION TO MECHANICAL ENGINEERI",
+      "code": "MKMU1077",
+      "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGMKMU1921",
-      "name": "INTRODUCTIONTOSELECTEDRESEARCHTOPICSINMECHANICALENGINEERI",
+      "code": "MKMU1921",
+      "name": "INTRODUCTION TO SELECTED RESEARCH TOPICS IN MECHANICAL ENGINEERING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İRMKMU1001",
-      "name": "LİNEER CEB",
+      "code": "MKMU1001",
+      "name": "LİNEER CEBİR",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "KIMKMU1902",
-      "name": "MATEMATİ",
+      "code": "MKMU1902",
+      "name": "MATEMATİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -135,8 +135,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMKMU1901",
-      "name": "FİZİK",
+      "code": "MKMU1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ZİMKMU1922",
-      "name": "İSTATİSTİK VE DENEYSEL VERİ ANALİ",
+      "code": "MKMU1922",
+      "name": "İSTATİSTİK VE DENEYSEL VERİ ANALİZİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMKMU1903",
-      "name": "MATEMATİK",
+      "code": "MKMU1903",
+      "name": "MATEMATİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODTD0002",
-      "name": "STATİKMKMU1003Uygulamalı DersZorunlu3103.560 TEKNİK RESİMMKMU1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "STATİKMKMU1003Uygulamalı DersZorunlu3103.560 TEKNİK RESİMMKMU1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -238,8 +238,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "İŞMKMU2920",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "MKMU2920",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İIMKMU2925",
-      "name": "BİLİMVETEKNOLOJİTARİH",
+      "code": "MKMU2925",
+      "name": "BİLİM VE TEKNOLOJİ TARİHİ I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CSMKMU2081",
-      "name": "DYNAMI",
+      "code": "MKMU2081",
+      "name": "DYNAMICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "TSTAJI420",
-      "name": "İMALA",
+      "code": "STAJI420",
+      "name": "İMALAT",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİMKMU2924",
-      "name": "MAKİNE VE MEDENİYET FELSEFE",
+      "code": "MKMU2924",
+      "name": "MAKİNE VE MEDENİYET FELSEFESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -315,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMKMU2004",
-      "name": "MATEMATİK I",
+      "code": "MKMU2004",
+      "name": "MATEMATİK III",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -326,8 +326,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "CEMKMU2080",
-      "name": "MATERIALS SCIEN",
+      "code": "MKMU2080",
+      "name": "MATERIALS SCIENCE",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -359,8 +359,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSMKMU2079",
-      "name": "TEKNİK RESİM UYGULAMALARIMKMU2008Uygulamalı DersZorunlu1101.520 THERMODYNAMI",
+      "code": "MKMU2079",
+      "name": "TEKNİK RESİM UYGULAMALARIMKMU2008Uygulamalı DersZorunlu1101.520 THERMODYNAMICS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "CSMKMU2092",
-      "name": "APPLIED THERMODYNAMI",
+      "code": "MKMU2092",
+      "name": "APPLIED THERMODYNAMICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERMKMU2922",
-      "name": "Sayfa 1/4 24.06.2026 20:37:09 DİFERANSİYEL DENKLEML",
+      "code": "MKMU2922",
+      "name": "Sayfa 1/4 24.06.2026 20:37:09 DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -405,8 +405,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "LSMKMU2094",
-      "name": "ELEKTRİK MÜHENDİSLİĞİNE GİRİŞMKMU2012Uygulamalı DersZorunlu4104.550 ENGINEERING MATERIA",
+      "code": "MKMU2094",
+      "name": "ELEKTRİK MÜHENDİSLİĞİNE GİRİŞMKMU2012Uygulamalı DersZorunlu4104.550 ENGINEERING MATERIALS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -416,8 +416,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -427,8 +427,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSMKMU2095",
-      "name": "MATERIALS APPLICATIO",
+      "code": "MKMU2095",
+      "name": "MATERIALS APPLICATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -471,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSMKMU2923",
-      "name": "RIGID BODY DYNAMI",
+      "code": "MKMU2923",
+      "name": "RIGID BODY DYNAMICS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -493,8 +493,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RYMKMU2093",
-      "name": "STRENGTH OF MATERIALSMKMU2091Uygulamalı DersZorunlu3103.560 THERMIC TURBOMACHINE",
+      "code": "MKMU2093",
+      "name": "STRENGTH OF MATERIALSMKMU2091Uygulamalı DersZorunlu3103.560 THERMIC TURBOMACHINERY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -506,8 +506,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "ĞİMKMU3013",
-      "name": "AKIŞKANLAR MEKANİ",
+      "code": "MKMU3013",
+      "name": "AKIŞKANLAR MEKANİĞİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -517,8 +517,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIMKMU3926",
-      "name": "BİLİM VE TEKNOLOJİ TARİHİ",
+      "code": "MKMU3926",
+      "name": "BİLİM VE TEKNOLOJİ TARİHİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -528,8 +528,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MSMKMU3084",
-      "name": "DYNAMICS OF MACHINERY AND MECHANIS",
+      "code": "MKMU3084",
+      "name": "DYNAMICS OF MACHINERY AND MECHANISMS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -539,8 +539,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "KUMKMU3924",
-      "name": "İŞ HUKU",
+      "code": "MKMU3924",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -550,8 +550,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİMKMU3904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "MKMU3904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -561,8 +561,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSTAJI421",
-      "name": "İŞLETME-ORGANİZASYO",
+      "code": "STAJI421",
+      "name": "İŞLETME-ORGANİZASYON",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -572,8 +572,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİMKMU3017",
-      "name": "MAKİNA ELEMANLARI IMKMU3016Uygulamalı DersZorunlu3103.550 MAKİNE LABORATUVARI IMKMU3025Uygulamalı DersZorunlu1032.540 NUMERICAL ANALYSISMKMU3083Uygulamalı DersZorunlu3103.540 ÜRETİM TEKNİKLE",
+      "code": "MKMU3017",
+      "name": "MAKİNA ELEMANLARI IMKMU3016Uygulamalı DersZorunlu3103.550 MAKİNE LABORATUVARI IMKMU3025Uygulamalı DersZorunlu1032.540 NUMERICAL ANALYSISMKMU3083Uygulamalı DersZorunlu3103.540 ÜRETİM TEKNİKLERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -585,8 +585,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "İZMKMU3097",
-      "name": "BİLGİSAYAR DESTEKLİ MEKANİK ANAL",
+      "code": "MKMU3097",
+      "name": "BİLGİSAYAR DESTEKLİ MEKANİK ANALİZ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -596,8 +596,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ARMKMU3066",
-      "name": "HİDROLİK MAKİNAL",
+      "code": "MKMU3066",
+      "name": "HİDROLİK MAKİNALAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -607,8 +607,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİMKMU3022",
-      "name": "ISI TRANSFE",
+      "code": "MKMU3022",
+      "name": "ISI TRANSFERİ",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -618,8 +618,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İŞMKMU3099",
-      "name": "MAKİNA ELEMANLARI IIMKMU3023Uygulamalı DersZorunlu3103.560 MAKİNA LABORATUAR IIMKMU3027Uygulamalı DersZorunlu1032.550 MAKİNE ÖĞRENMESİNE GİR",
+      "code": "MKMU3099",
+      "name": "MAKİNA ELEMANLARI IIMKMU3023Uygulamalı DersZorunlu3103.560 MAKİNA LABORATUAR IIMKMU3027Uygulamalı DersZorunlu1032.550 MAKİNE ÖĞRENMESİNE GİRİŞ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -640,8 +640,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIMKMU3067",
-      "name": "MÜHENDİSLİKTE ŞEKİLLENDİRME KALIPLA",
+      "code": "MKMU3067",
+      "name": "MÜHENDİSLİKTE ŞEKİLLENDİRME KALIPLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -651,8 +651,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "OLMKMU3096",
-      "name": "SYSTEM DYNAMICS AND CONTR",
+      "code": "MKMU3096",
+      "name": "SYSTEM DYNAMICS AND CONTROL",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -662,8 +662,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ĞİMKMU3021",
-      "name": "UYGULAMALI AKIŞKANLAR MEKANİ",
+      "code": "MKMU3021",
+      "name": "UYGULAMALI AKIŞKANLAR MEKANİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -675,8 +675,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "CSMKMU4084",
-      "name": "ANALYTICAL MECHANI",
+      "code": "MKMU4084",
+      "name": "ANALYTICAL MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -686,8 +686,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ATMKMU4093",
-      "name": "BİLGİSAYAR DESTEKLİ İMAL",
+      "code": "MKMU4093",
+      "name": "BİLGİSAYAR DESTEKLİ İMALAT",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -697,8 +697,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İIMKMU4029",
-      "name": "BİTİRMEPROJES",
+      "code": "MKMU4029",
+      "name": "BİTİRME PROJESİ I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -708,8 +708,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RSMKMU4095",
-      "name": "C/C++PROGRAMMINGFORMECHANICALENGINEE",
+      "code": "MKMU4095",
+      "name": "C/C++ PROGRAMMING FOR MECHANICAL ENGINEERS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -719,8 +719,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GNMKMU4112",
-      "name": "COMPUTER AIDED DESI",
+      "code": "MKMU4112",
+      "name": "COMPUTER AIDED DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -730,8 +730,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NIMKMU4063",
-      "name": "ENDÜSTRİYELKONTROLVEOTOMASYO",
+      "code": "MKMU4063",
+      "name": "ENDÜSTRİYEL KONTROL VE OTOMASYON I",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -741,8 +741,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ARMKMU4095",
-      "name": "ENDÜSTRİYELPROBLEMLERVEMÜHENDİSLİKYAKLAŞIML",
+      "code": "MKMU4095",
+      "name": "ENDÜSTRİYEL PROBLEMLER VE MÜHENDİSLİK YAKLAŞIMLAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -752,8 +752,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "MIMKMU4092",
-      "name": "FABRİKA TASARI",
+      "code": "MKMU4092",
+      "name": "FABRİKA TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -763,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ĞİMKMU4111",
-      "name": "GAZ DİNAMİ",
+      "code": "MKMU4111",
+      "name": "GAZ DİNAMİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -774,8 +774,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "CSMKMU4090",
-      "name": "INTRODUCTION TO ROBOTI",
+      "code": "MKMU4090",
+      "name": "INTRODUCTION TO ROBOTICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -785,8 +785,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "LSMKMU4089",
-      "name": "INTRODUCTION TO SMART MATERIA",
+      "code": "MKMU4089",
+      "name": "INTRODUCTION TO SMART MATERIALS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -796,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİMKMU4055",
-      "name": "ISITMA SİSTEMLE",
+      "code": "MKMU4055",
+      "name": "ISITMA SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İKMKMU4034",
-      "name": "İSTATİST",
+      "code": "MKMU4034",
+      "name": "İSTATİSTİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "TIMKMU4091",
-      "name": "KAYNAK TASARIMI VE İMALA",
+      "code": "MKMU4091",
+      "name": "KAYNAK TASARIMI VE İMALATI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -840,8 +840,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "MEMKMU4075",
-      "name": "MAKİNE MÜHENDİSLİĞİNDE İŞARET İŞLE",
+      "code": "MKMU4075",
+      "name": "MAKİNE MÜHENDİSLİĞİNDE İŞARET İŞLEME",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -851,8 +851,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMKMU4115",
-      "name": "MEKANİK SİSTEM TASARIM PROJE",
+      "code": "MKMU4115",
+      "name": "MEKANİK SİSTEM TASARIM PROJESİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -862,8 +862,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "EMMKMU4085",
-      "name": "MODELLINGANDSIMULATIONOFDYNAMICSYST",
+      "code": "MKMU4085",
+      "name": "MODELLING AND SIMULATION OF DYNAMIC SYSTEM",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -873,8 +873,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ARMKMU4073",
-      "name": "MOTORL",
+      "code": "MKMU4073",
+      "name": "MOTORLAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -884,8 +884,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ISMKMU4086",
-      "name": "TENSOR ANALYS",
+      "code": "MKMU4086",
+      "name": "TENSOR ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -895,8 +895,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞİMKMU4094",
-      "name": "TRANSPORT TEKNİ",
+      "code": "MKMU4094",
+      "name": "TRANSPORT TEKNİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -906,8 +906,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "MSMKMU4088",
-      "name": "VENTILATION SYSTE",
+      "code": "MKMU4088",
+      "name": "VENTILATION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -917,8 +917,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIMKMU4032",
-      "name": "YENİLENEBİLİR ENERJİ KAYNAKLA",
+      "code": "MKMU4032",
+      "name": "YENİLENEBİLİR ENERJİ KAYNAKLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -930,8 +930,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "İKMKMU4108",
-      "name": "AERODİNAM",
+      "code": "MKMU4108",
+      "name": "AERODİNAMİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -941,8 +941,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "UEMKMU4100",
-      "name": "AIR CONDITIONING TECHNIQ",
+      "code": "MKMU4100",
+      "name": "AIR CONDITIONING TECHNIQUE",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -952,8 +952,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İKMKMU4070",
-      "name": "Sayfa 2/4 24.06.2026 20:37:09 AKUST",
+      "code": "MKMU4070",
+      "name": "Sayfa 2/4 24.06.2026 20:37:09 AKUSTİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -963,8 +963,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "IIMKMU4038",
-      "name": "BİTİRME PROJESİ",
+      "code": "MKMU4038",
+      "name": "BİTİRME PROJESİ II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -974,8 +974,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGMKMU4109",
-      "name": "COMPUTER AIDED ENGINEERI",
+      "code": "MKMU4109",
+      "name": "COMPUTER AIDED ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -985,8 +985,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "MSMKMU4102",
-      "name": "CONTROL OF MECHANICAL SYSTE",
+      "code": "MKMU4102",
+      "name": "CONTROL OF MECHANICAL SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -996,8 +996,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "IIMKMU4065",
-      "name": "ENDÜSTRİYEL KONTROL VE OTOMASYON",
+      "code": "MKMU4065",
+      "name": "ENDÜSTRİYEL KONTROL VE OTOMASYON II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1007,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ISMKMU4098",
-      "name": "FINITE ELEMENT ANALYS",
+      "code": "MKMU4098",
+      "name": "FINITE ELEMENT ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1018,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMKMU4076",
-      "name": "HİDROJEN ENERJİSİ VE EKONOMİ",
+      "code": "MKMU4076",
+      "name": "HİDROJEN ENERJİSİ VE EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1029,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "LSMKMU4103",
-      "name": "INTRODUCTION TO COMPOSITE MATERIA",
+      "code": "MKMU4103",
+      "name": "INTRODUCTION TO COMPOSITE MATERIALS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1040,8 +1040,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "CSMKMU4114",
-      "name": "INTRODUCTION TO FRACTURE MECHANI",
+      "code": "MKMU4114",
+      "name": "INTRODUCTION TO FRACTURE MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1051,8 +1051,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "GNMKMU7071",
-      "name": "INTRODUCTION TO MECHATRONIC SYSTEM DESI",
+      "code": "MKMU7071",
+      "name": "INTRODUCTION TO MECHATRONIC SYSTEM DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1062,8 +1062,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMKMU4042",
-      "name": "ISI DEĞİŞTİRİCİLE",
+      "code": "MKMU4042",
+      "name": "ISI DEĞİŞTİRİCİLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1073,8 +1073,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMKMU4116",
-      "name": "ISIL SİSTEM TASARIM PROJE",
+      "code": "MKMU4116",
+      "name": "ISIL SİSTEM TASARIM PROJESİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1084,8 +1084,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERMKMU4048",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 MAKİNA MÜH. KISMİ DİFERANSİYEL DENKLEML",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "MKMU4048",
+      "name": "MAKİNA MÜH. KISMİ DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1095,8 +1106,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RIMKMU4044",
-      "name": "MAKİNEMÜHENDİSLİĞİNDEİMALATUYGULAMALA",
+      "code": "MKMU4044",
+      "name": "MAKİNE MÜHENDİSLİĞİNDE İMALAT UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1106,8 +1117,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "NSMKMU4099",
-      "name": "MECHANICAL VIBRATIO",
+      "code": "MKMU4099",
+      "name": "MECHANICAL VIBRATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1117,8 +1128,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMKMU4059",
-      "name": "MİKRO VE NANO AKIŞKAN SİSTEMLE",
+      "code": "MKMU4059",
+      "name": "MİKRO VE NANO AKIŞKAN SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1128,8 +1139,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMKMU4113",
-      "name": "MÜHENDİSLİK EKONOMİ",
+      "code": "MKMU4113",
+      "name": "MÜHENDİSLİK EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1139,8 +1150,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "TEMKMU4049",
-      "name": "MÜHENDİSLİKTE KALİ",
+      "code": "MKMU4049",
+      "name": "MÜHENDİSLİKTE KALİTE",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1150,8 +1161,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "NGMKMU4101",
-      "name": "OBJECTORIENTEDPROGRAMMINGINMECHANICALENGINEERI",
+      "code": "MKMU4101",
+      "name": "OBJECT ORIENTED PROGRAMMING IN MECHANICAL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1161,8 +1172,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ĞİMKMU4047",
-      "name": "ÖLÇME TEKNİ",
+      "code": "MKMU4047",
+      "name": "ÖLÇME TEKNİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1172,8 +1183,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMKMU4056",
-      "name": "RÜZGAR ENERJİ",
+      "code": "MKMU4056",
+      "name": "RÜZGAR ENERJİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1183,8 +1194,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMKMU4045",
-      "name": "SOĞUTMA İLKELE",
+      "code": "MKMU4045",
+      "name": "SOĞUTMA İLKELERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1194,8 +1205,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMKMU4046",
-      "name": "TAHRİBATSIZ MUAYENE YÖNTEMLE",
+      "code": "MKMU4046",
+      "name": "TAHRİBATSIZ MUAYENE YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1205,8 +1216,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,

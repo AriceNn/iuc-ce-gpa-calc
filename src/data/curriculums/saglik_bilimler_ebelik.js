@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "1": [
     {
-      "code": "MİEBEK1001",
-      "name": "ANATO",
+      "code": "EBEK1001",
+      "name": "ANATOMİ",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -12,8 +12,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -23,8 +23,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YAEBEK1004",
-      "name": "BİYOKİM",
+      "code": "EBEK1004",
+      "name": "BİYOKİMYA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -34,8 +34,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞIEBEK1018",
-      "name": "DEZAVANTAJLI GRUPLARDA ÜREME SAĞLI",
+      "code": "EBEK1018",
+      "name": "DEZAVANTAJLI GRUPLARDA ÜREME SAĞLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -45,8 +45,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AREBEK1003",
-      "name": "EBELİK FELSEFESİ VE TEMEL KAVRAML",
+      "code": "EBEK1003",
+      "name": "EBELİK FELSEFESİ VE TEMEL KAVRAMLAR",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -56,8 +56,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MİEBEK1019",
-      "name": "EBELİKTE YENİLİK YÖNETİ",
+      "code": "EBEK1019",
+      "name": "EBELİKTE YENİLİK YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -67,8 +67,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CİEBEK1012",
-      "name": "ELEŞTİREL DÜŞÜNME SÜRE",
+      "code": "EBEK1012",
+      "name": "ELEŞTİREL DÜŞÜNME SÜRECİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -78,8 +78,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİEBEK1005",
-      "name": "FİZYOLO",
+      "code": "EBEK1005",
+      "name": "FİZYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -89,8 +89,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİEBEK1006",
-      "name": "HİSTOLOJİ-EMBRİYOLO",
+      "code": "EBEK1006",
+      "name": "HİSTOLOJİ-EMBRİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -100,8 +100,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞIEBEK1011",
-      "name": "SAĞLIK OKUR-YAZARLI",
+      "code": "EBEK1011",
+      "name": "SAĞLIK OKUR-YAZARLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -111,8 +111,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AODBYZ001",
-      "name": "TEMEL YAPAY ZEK",
+      "code": "DBYZ001",
+      "name": "TEMEL YAPAY ZEKAO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -122,8 +122,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -133,8 +133,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LEEBEK1172",
-      "name": "TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADE",
+      "code": "EBEK1172",
+      "name": "TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADELE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -144,8 +144,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -155,8 +155,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -166,8 +166,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "ODTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -179,8 +179,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -190,8 +190,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AREBEK1007",
-      "name": "EBELİKTE TEMEL UYGULAMAL",
+      "code": "EBEK1007",
+      "name": "EBELİKTE TEMEL UYGULAMALAR",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -201,8 +201,8 @@ export const CURRICULUM = {
       "AKTS": 14
     },
     {
-      "code": "JİEBEK1015",
-      "name": "GENEL PSİKOLO",
+      "code": "EBEK1015",
+      "name": "GENEL PSİKOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -212,8 +212,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİEBEK1016",
-      "name": "HASTA GÜVENLİ",
+      "code": "EBEK1016",
+      "name": "HASTA GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -223,8 +223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİEBEK1008",
-      "name": "İNSAN DAVRANIŞLARI VE İLETİŞİM BECERİLE",
+      "code": "EBEK1008",
+      "name": "İNSAN DAVRANIŞLARI VE İLETİŞİM BECERİLERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -234,8 +234,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "UKEBEK1013",
-      "name": "İNSAN HAKLARI-KADIN VE HUK",
+      "code": "EBEK1013",
+      "name": "İNSAN HAKLARI-KADIN VE HUKUK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -245,8 +245,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİEBEK1009",
-      "name": "MİKROBİYOLOJİ-PARAZİTOLO",
+      "code": "EBEK1009",
+      "name": "MİKROBİYOLOJİ-PARAZİTOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -256,8 +256,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MEEBEK1014",
-      "name": "SAĞLIĞI KORUMA VE GELİŞTİR",
+      "code": "EBEK1014",
+      "name": "SAĞLIĞI KORUMA VE GELİŞTİRME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -267,8 +267,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKEBEK1017",
-      "name": "TRANSKÜLTÜREL EBEL",
+      "code": "EBEK1017",
+      "name": "TRANSKÜLTÜREL EBELİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -278,8 +278,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -289,8 +289,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -300,8 +300,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "ODAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -311,8 +311,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -324,8 +324,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "RİEBEK2168",
-      "name": "AİLE PLANLAMASI YÖNTEMLE",
+      "code": "EBEK2168",
+      "name": "AİLE PLANLAMASI YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -335,8 +335,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AREBEK2040",
-      "name": "CERRAHİ HASTALIKL",
+      "code": "EBEK2040",
+      "name": "CERRAHİ HASTALIKLAR",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -346,8 +346,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "EMEBEK2169",
-      "name": "DOĞUM ÖNCESİ DÖN",
+      "code": "EBEK2169",
+      "name": "DOĞUM ÖNCESİ DÖNEM",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -379,8 +379,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "JİEBEK2014",
-      "name": "FARMAKOLO",
+      "code": "EBEK2014",
+      "name": "FARMAKOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -390,8 +390,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "TEEBEK2043",
-      "name": "GEBELİKTE FİZİKSEL AKTİVİ",
+      "code": "EBEK2043",
+      "name": "GEBELİKTE FİZİKSEL AKTİVİTE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -401,8 +401,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -412,8 +412,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İMEBEK2044",
-      "name": "HASTA İLE İLETİŞ",
+      "code": "EBEK2044",
+      "name": "HASTA İLE İLETİŞİM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -423,8 +423,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIEBEK2039",
-      "name": "İÇ HASTALIKLA",
+      "code": "EBEK2039",
+      "name": "İÇ HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -434,8 +434,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAEBEK2053",
-      "name": "KADIN VE MED",
+      "code": "EBEK2053",
+      "name": "KADIN VE MEDYA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -445,8 +445,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "UKEBEK2051",
-      "name": "MEDYA VE ÇOC",
+      "code": "EBEK2051",
+      "name": "MEDYA VE ÇOCUK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -456,8 +456,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "EIEBEK2170",
-      "name": "MESLEKİİNGİLİZC",
+      "code": "EBEK2170",
+      "name": "MESLEKİ İNGİLİZCE I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -489,8 +489,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "JİEBEK2015",
-      "name": "PATOLO",
+      "code": "EBEK2015",
+      "name": "PATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -500,8 +500,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAEBEK2045",
-      "name": "SAĞLIĞI TANILA",
+      "code": "EBEK2045",
+      "name": "SAĞLIĞI TANILAMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -511,8 +511,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİEBEK2042",
-      "name": "TIBBİ TERMİNOLO",
+      "code": "EBEK2042",
+      "name": "TIBBİ TERMİNOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -524,8 +524,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "MIEBEK2048",
-      "name": "AKILCI İLAÇ KULLANI",
+      "code": "EBEK2048",
+      "name": "AKILCI İLAÇ KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -535,8 +535,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİEBEK2047",
-      "name": "ANTROPOLO",
+      "code": "EBEK2047",
+      "name": "ANTROPOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -546,8 +546,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİEBEK2052",
-      "name": "BESLENME İLKELE",
+      "code": "EBEK2052",
+      "name": "BESLENME İLKELERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -557,8 +557,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AREBEK2018",
-      "name": "BULAŞICI HASTALIKL",
+      "code": "EBEK2018",
+      "name": "BULAŞICI HASTALIKLAR",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -568,8 +568,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKEBEK2016",
-      "name": "EBELİK TARİHİ VE ET",
+      "code": "EBEK2016",
+      "name": "EBELİK TARİHİ VE ETİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -590,8 +590,8 @@ export const CURRICULUM = {
       "AKTS": 42
     },
     {
-      "code": "JİEBEK2017",
-      "name": "EPİDEMİYOLO",
+      "code": "EBEK2017",
+      "name": "EPİDEMİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -601,8 +601,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAEBEK2054",
-      "name": "ETİK FİLM İZLEME VE TARTIŞ",
+      "code": "EBEK2054",
+      "name": "ETİK FİLM İZLEME VE TARTIŞMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -612,8 +612,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -623,8 +623,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IMEBEK2020",
-      "name": "İLKYARD",
+      "code": "EBEK2020",
+      "name": "İLKYARDIM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -634,8 +634,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAEBEK2167",
-      "name": "KARİYER PLANLA",
+      "code": "EBEK2167",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -645,8 +645,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIEBEK2171",
-      "name": "MESLEKİ İNGİLİZCE",
+      "code": "EBEK2171",
+      "name": "MESLEKİ İNGİLİZCE II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -689,8 +689,8 @@ export const CURRICULUM = {
       "AKTS": 42
     },
     {
-      "code": "EREBEK2049",
-      "name": "RİSKLİ GEBELİKL",
+      "code": "EBEK2049",
+      "name": "RİSKLİ GEBELİKLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -700,8 +700,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "SİEBEK2019",
-      "name": "SAĞLIK SOSYOLOJİ",
+      "code": "EBEK2019",
+      "name": "SAĞLIK SOSYOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -735,8 +735,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "IMEBEK3149",
-      "name": "ACİL OBSTETRİK BAK",
+      "code": "EBEK3149",
+      "name": "ACİL OBSTETRİK BAKIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -746,8 +746,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ĞIEBEK3146",
-      "name": "ADOLESAN SAĞLI",
+      "code": "EBEK3146",
+      "name": "ADOLESAN SAĞLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -757,8 +757,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "İKEBEK3023",
-      "name": "BİOİSTATİST",
+      "code": "EBEK3023",
+      "name": "BİOİSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -768,8 +768,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞIEBEK3148",
-      "name": "ÇEVRE SAĞLI",
+      "code": "EBEK3148",
+      "name": "ÇEVRE SAĞLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -779,8 +779,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "EMEBEK3154",
-      "name": "DOĞUM VE DOĞUM SONU DÖN",
+      "code": "EBEK3154",
+      "name": "DOĞUM VE DOĞUM SONU DÖNEM",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -790,8 +790,8 @@ export const CURRICULUM = {
       "AKTS": 12
     },
     {
-      "code": "İMEBEK3157",
-      "name": "EBELİKTE ÖĞRET",
+      "code": "EBEK3157",
+      "name": "EBELİKTE ÖĞRETİM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -801,8 +801,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "İKEBEK3025",
-      "name": "GENET",
+      "code": "EBEK3025",
+      "name": "GENETİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -812,8 +812,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIEBEK3161",
-      "name": "KADIN SAĞLIĞI VE HASTALIKLA",
+      "code": "EBEK3161",
+      "name": "KADIN SAĞLIĞI VE HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -823,8 +823,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AREBEK3147",
-      "name": "KANITA DAYALI UYGULAMAL",
+      "code": "EBEK3147",
+      "name": "KANITA DAYALI UYGULAMALAR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -834,8 +834,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MIEBEK3143",
-      "name": "TERAPÖTİK İLİŞKİLERDE SANATIN KULLANI",
+      "code": "EBEK3143",
+      "name": "TERAPÖTİK İLİŞKİLERDE SANATIN KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -847,8 +847,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "RİEBEK3159",
-      "name": "ARAŞTIRMA YÖNTEMLE",
+      "code": "EBEK3159",
+      "name": "ARAŞTIRMA YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -858,8 +858,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MIEBEK3144",
-      "name": "BİLGİSAYAR KULLANI",
+      "code": "EBEK3144",
+      "name": "BİLGİSAYAR KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -869,8 +869,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "IKEBEK3031",
-      "name": "CİNSEL SAĞL",
+      "code": "EBEK3031",
+      "name": "CİNSEL SAĞLIK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -880,8 +880,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MİEBEK3158",
-      "name": "DOĞUM AĞRISI VE YÖNETİ",
+      "code": "EBEK3158",
+      "name": "DOĞUM AĞRISI VE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -891,8 +891,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MAEBEK3151",
-      "name": "KANSERLERDE FARKINDALIK YARAT",
+      "code": "EBEK3151",
+      "name": "KANSERLERDE FARKINDALIK YARATMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -902,8 +902,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ĞIEBEK3152",
-      "name": "LAKTASYON VE EMZİRME DANIŞMANLI",
+      "code": "EBEK3152",
+      "name": "LAKTASYON VE EMZİRME DANIŞMANLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -913,8 +913,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "EMEBEK3160",
-      "name": "RİSKLİ DOĞUM VE DOĞUM SONU DÖN",
+      "code": "EBEK3160",
+      "name": "RİSKLİ DOĞUM VE DOĞUM SONU DÖNEM",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -924,8 +924,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GIEBEK3029",
-      "name": "RUH SAĞLI",
+      "code": "EBEK3029",
+      "name": "RUH SAĞLIGI",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -935,8 +935,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ETEBEK3150",
-      "name": "TOPLUMSAL CİNSİY",
+      "code": "EBEK3150",
+      "name": "TOPLUMSAL CİNSİYET",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -946,8 +946,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ĞIEBEK3156",
-      "name": "YENİDOĞAN VE ÇOCUK SAĞLI",
+      "code": "EBEK3156",
+      "name": "YENİDOĞAN VE ÇOCUK SAĞLIĞI",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -970,8 +970,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "İKEBEK4035",
-      "name": "ADLİ EBEL",
+      "code": "EBEK4035",
+      "name": "ADLİ EBELİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -981,8 +981,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MEEBEK4138",
-      "name": "BÜYÜME VE GELİŞ",
+      "code": "EBEK4138",
+      "name": "BÜYÜME VE GELİŞME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -992,8 +992,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "FİEBEK4146",
-      "name": "EBELİKTE TEMEL ULTRASONOGRA",
+      "code": "EBEK4146",
+      "name": "EBELİKTE TEMEL ULTRASONOGRAFİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1003,8 +1003,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "İMEBEK4134",
-      "name": "EBELİKTE YÖNET",
+      "code": "EBEK4134",
+      "name": "EBELİKTE YÖNETİM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1014,8 +1014,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİEBEK4144",
-      "name": "EVDE BAKIM HİZMETLE",
+      "code": "EBEK4144",
+      "name": "EVDE BAKIM HİZMETLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1025,8 +1025,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİEBEK4142",
-      "name": "HALK SAĞLIĞI HİZMETLE",
+      "code": "EBEK4142",
+      "name": "HALK SAĞLIĞI HİZMETLERİ",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -1036,8 +1036,8 @@ export const CURRICULUM = {
       "AKTS": 12
     },
     {
-      "code": "IIEBEK4135",
-      "name": "İNTERNLİKPROGRAM",
+      "code": "EBEK4135",
+      "name": "İNTERNLİK PROGRAMI I",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1047,8 +1047,8 @@ export const CURRICULUM = {
       "AKTS": 12
     },
     {
-      "code": "RIEBEK4139",
-      "name": "KADINSAĞLIĞINDATAMAMLAYICITIPUYGULAMALA",
+      "code": "EBEK4139",
+      "name": "KADIN SAĞLIĞINDA TAMAMLAYICI TIP UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1058,8 +1058,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MEEBEK4137",
-      "name": "MAKALE DEĞERLENDİR",
+      "code": "EBEK4137",
+      "name": "MAKALE DEĞERLENDİRME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1069,8 +1069,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MİEBEK4136",
-      "name": "ŞİDDET VE YÖNETİ",
+      "code": "EBEK4136",
+      "name": "ŞİDDET VE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1080,8 +1080,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "İKEBEK4145",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "EBEK4145",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1093,8 +1093,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "ĞİEBEK4037",
-      "name": "HALK MÜZİ",
+      "code": "EBEK4037",
+      "name": "HALK MÜZİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1104,8 +1104,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "LİODID0001",
-      "name": "İNTERNLİK PROGRAMI IIEBEK4141DersZorunlu232018260 İŞARET Dİ",
+      "code": "ODID0001",
+      "name": "İNTERNLİK PROGRAMI IIEBEK4141DersZorunlu232018260 İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1115,8 +1115,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "IMEBEK4140",
-      "name": "Sayfa 2/3 24.06.2026 20:38:21 KRONİK HASTALIKLAR VE BAK",
+      "code": "EBEK4140",
+      "name": "Sayfa 2/3 24.06.2026 20:38:21 KRONİK HASTALIKLAR VE BAKIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1126,8 +1126,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ONEBEK4143",
-      "name": "SAĞLIK VE İNOVASY",
+      "code": "EBEK4143",
+      "name": "SAĞLIK VE İNOVASYON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1137,8 +1137,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİEBEK4038",
-      "name": "TOPLUMUTANIMAVEDEĞERLENDİRMETEKNİKLE",
+      "code": "EBEK4038",
+      "name": "TOPLUMU TANIMA VE DEĞERLENDİRME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,

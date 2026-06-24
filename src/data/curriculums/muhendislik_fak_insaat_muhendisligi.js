@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞINMU1920",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "INMU1920",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KIINMU1900",
-      "name": "FİZİ",
+      "code": "INMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAINMU1906",
-      "name": "GENEL KİM",
+      "code": "INMU1906",
+      "name": "GENEL KİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞINMU1107",
-      "name": "İNŞAAT MÜHENDİSLİĞİNE GİR",
+      "code": "INMU1107",
+      "name": "İNŞAAT MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "KIINMU1902",
-      "name": "MATEMATİ",
+      "code": "INMU1902",
+      "name": "MATEMATİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İMINMU1070",
-      "name": "BİLGİSAYAR DESTEKLİ TEKNİK RES",
+      "code": "INMU1070",
+      "name": "BİLGİSAYAR DESTEKLİ TEKNİK RESİM",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIINMU1901",
-      "name": "FİZİK",
+      "code": "INMU1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIINMU1903",
-      "name": "MATEMATİK",
+      "code": "INMU1903",
+      "name": "MATEMATİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODTD0002",
-      "name": "STATICSINMU1071Uygulamalı DersZorunlu4104.570 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "STATICSINMU1071Uygulamalı DersZorunlu4104.570 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0001",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -216,8 +216,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "NGINMU2078",
-      "name": "CASESTUDIESOFDISASTERSANDFAILURESINCIVILENGINEEERI",
+      "code": "INMU2078",
+      "name": "CASE STUDIES OF DISASTERS AND FAILURES IN CIVIL ENGINEEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İKINMU2110",
-      "name": "İNŞAAT MÜHENDİSLİĞİNDE DİNAMİKINMU2109Uygulamalı DersZorunlu2102.550 İNŞAAT MÜHENDİSLİĞİNDE İSTATİST",
+      "code": "INMU2110",
+      "name": "İNŞAAT MÜHENDİSLİĞİNDE DİNAMİKINMU2109Uygulamalı DersZorunlu2102.550 İNŞAAT MÜHENDİSLİĞİNDE İSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MİINMU2073",
-      "name": "LİNEER CEBİRINMU2072Uygulamalı DersZorunlu2102.540 MALZEME BİLİ",
+      "code": "INMU2073",
+      "name": "LİNEER CEBİRINMU2072Uygulamalı DersZorunlu2102.540 MALZEME BİLİMİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "TIINMU2108",
-      "name": "MUKAVEME",
+      "code": "INMU2108",
+      "name": "MUKAVEMET I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGINMU2075",
-      "name": "PROFESSIONALPRACTICEANDETHICSINENGINEERI",
+      "code": "INMU2075",
+      "name": "PROFESSIONAL PRACTICE AND ETHICS IN ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -315,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SHINMU2074",
-      "name": "TECHNICAL WRITING IN ENGLI",
+      "code": "INMU2074",
+      "name": "TECHNICAL WRITING IN ENGLISH",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -328,8 +328,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "MAINMU2116",
-      "name": "ALGORİTMA VE PROGRAMLA",
+      "code": "INMU2116",
+      "name": "ALGORİTMA VE PROGRAMLAMA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -339,8 +339,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERINMU2922",
-      "name": "DİFERANSİYEL DENKLEML",
+      "code": "INMU2922",
+      "name": "DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "FLUID MECHANICSINMU2076Uygulamalı DersZorunlu3103.550 Sayfa 1/4 24.06.2026 20:35:44 KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "FLUID MECHANICSINMU2076Uygulamalı DersZorunlu3103.550 Sayfa 1/4 24.06.2026 20:35:44 KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIINMU2113",
-      "name": "MUKAVEMET",
+      "code": "INMU2113",
+      "name": "MUKAVEMET II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİINMU2115",
-      "name": "MÜHENDİSLİK JEOLOJİ",
+      "code": "INMU2115",
+      "name": "MÜHENDİSLİK JEOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -394,8 +394,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERINMU2114",
-      "name": "NÜMERİK YÖNTEML",
+      "code": "INMU2114",
+      "name": "NÜMERİK YÖNTEMLER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -449,8 +449,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIINMU2077",
-      "name": "SOILMECHANIC",
+      "code": "INMU2077",
+      "name": "SOIL MECHANICS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -460,8 +460,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "AJINMU2923",
-      "name": "ST",
+      "code": "INMU2923",
+      "name": "STAJ",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -471,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YAINMU2112",
-      "name": "TOPOĞRAF",
+      "code": "INMU2112",
+      "name": "TOPOĞRAFYA",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -482,8 +482,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİINMU2111",
-      "name": "YAPI MALZEME",
+      "code": "INMU2111",
+      "name": "YAPI MALZEMESİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -495,8 +495,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "GNINMU3079",
-      "name": "CONCRETE MIX DESI",
+      "code": "INMU3079",
+      "name": "CONCRETE MIX DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -506,8 +506,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSINMU3151",
-      "name": "EXPERIMENTAL HYDRAULI",
+      "code": "INMU3151",
+      "name": "EXPERIMENTAL HYDRAULICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -517,8 +517,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSINMU3078",
-      "name": "EXPERIMENTAL SOIL MECHANI",
+      "code": "INMU3078",
+      "name": "EXPERIMENTAL SOIL MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -528,8 +528,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİINMU3156",
-      "name": "HYDRAULICSINMU3082UygulamalıDersZorunlu3103.550İNŞAATMÜHENDİSLİĞİNDEBİNABİLGİMODELLEMETEKNİKLE",
+      "code": "INMU3156",
+      "name": "HYDRAULICSINMU3082Uygulamalı DersZorunlu3103.550 İNŞAAT MÜHENDİSLİĞİNDE BİNA BİLGİ MODELLEME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -539,8 +539,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MSINMU3150",
-      "name": "MODELLINGANDSIMULATIONOFMECHANICALSYSTE",
+      "code": "INMU3150",
+      "name": "MODELLING AND SIMULATION OF MECHANICAL SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -550,8 +550,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİINMU3119",
-      "name": "PROJE YÖNETİ",
+      "code": "INMU3119",
+      "name": "PROJE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -561,8 +561,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SIINMU3081",
-      "name": "STRUCTURALANALYSI",
+      "code": "INMU3081",
+      "name": "STRUCTURAL ANALYSIS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -572,8 +572,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "RİINMU3157",
-      "name": "SÜRDÜRÜLEBİLİR YAPI MALZEMELE",
+      "code": "INMU3157",
+      "name": "SÜRDÜRÜLEBİLİR YAPI MALZEMELERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -583,8 +583,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİINMU3116",
-      "name": "TAŞKIN YÖNETİ",
+      "code": "INMU3116",
+      "name": "TAŞKIN YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -594,8 +594,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİINMU3118",
-      "name": "TRANSPORTATION SYSTEMS AND RAILWAY ENGINEERING INMU3155Uygulamalı DersZorunlu3103.550 YAPI ELEMANLARI VE YAPIM TEKNOLOJİLE",
+      "code": "INMU3118",
+      "name": "TRANSPORTATION SYSTEMS AND RAILWAY ENGINEERING INMU3155Uygulamalı DersZorunlu3103.550 YAPI ELEMANLARI VE YAPIM TEKNOLOJİLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -605,8 +605,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİINMU4126",
-      "name": "YAPI MALZEMELERİNDE DURABİLİTE ETKİ",
+      "code": "INMU4126",
+      "name": "YAPI MALZEMELERİNDE DURABİLİTE ETKİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -616,8 +616,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIINMU3117",
-      "name": "ZEMİN MEKANİĞİ",
+      "code": "INMU3117",
+      "name": "ZEMİN MEKANİĞİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -629,8 +629,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "CSINMU3089",
-      "name": "ADVANCED SOIL MECHANI",
+      "code": "INMU3089",
+      "name": "ADVANCED SOIL MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -640,8 +640,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GIINMU3084",
-      "name": "BETONARMEIINMU3120UygulamalıDersZorunlu3103.550ÇELİKYAPILARIINMU3121-İUygulamalıDersZorunlu3103.550FOUNDATIONENGINEERIN",
+      "code": "INMU3084",
+      "name": "BETONARME IINMU3120Uygulamalı DersZorunlu3103.550 ÇELİK YAPILAR IINMU3121-İUygulamalı DersZorunlu3103.550 FOUNDATION ENGINEERING I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -651,8 +651,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYINMU3086",
-      "name": "HYDROLO",
+      "code": "INMU3086",
+      "name": "HYDROLOGY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -662,8 +662,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NGINMU3154",
-      "name": "INTRODUCTIONTOTRAFFICTHEORYANDROADWAYENGINEERI",
+      "code": "INMU3154",
+      "name": "INTRODUCTION TO TRAFFIC THEORY AND ROADWAY ENGINEERING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -673,8 +673,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "OLINMU3062",
-      "name": "İSTATİSTİKSEL SÜREÇ KONTR",
+      "code": "INMU3062",
+      "name": "İSTATİSTİKSEL SÜREÇ KONTROL",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -684,8 +684,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİINMU3149",
-      "name": "MÜHENDİSLİK EKONOMİ",
+      "code": "INMU3149",
+      "name": "MÜHENDİSLİK EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -695,8 +695,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "AJINMU3059",
-      "name": "ST",
+      "code": "INMU3059",
+      "name": "STAJ",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -706,8 +706,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIINMU3088",
-      "name": "STRUCTURAL ANALYSIS",
+      "code": "INMU3088",
+      "name": "STRUCTURAL ANALYSIS II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -717,8 +717,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSINMU3087",
-      "name": "STRUCTURAL MECHANI",
+      "code": "INMU3087",
+      "name": "STRUCTURAL MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -728,8 +728,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ZİINMU3025",
-      "name": "SU KAYNAKLARI MÜHENDİSLİĞİINMU4050-İDersSeçmeli300347 YAPI MALİYET ANALİ",
+      "code": "INMU3025",
+      "name": "SU KAYNAKLARI MÜHENDİSLİĞİINMU4050-İDersSeçmeli300347 YAPI MALİYET ANALİZİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -739,8 +739,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİINMU3152",
-      "name": "YAPI TAŞIYICI SİSTEMLE",
+      "code": "INMU3152",
+      "name": "YAPI TAŞIYICI SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -752,8 +752,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "ARINMU4031",
-      "name": "AHŞAP YAPIL",
+      "code": "INMU4031",
+      "name": "AHŞAP YAPILAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -763,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIINMU4163",
-      "name": "BETONARME",
+      "code": "INMU4163",
+      "name": "BETONARME II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -774,8 +774,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JEINMU4144",
-      "name": "BİLGİSAYAR DESTEKLİ BETONARME PRO",
+      "code": "INMU4144",
+      "name": "BİLGİSAYAR DESTEKLİ BETONARME PROJE",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -785,8 +785,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İIINMU4044",
-      "name": "BİTİRMEPROJES",
+      "code": "INMU4044",
+      "name": "BİTİRME PROJESİ I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -796,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "GIINMU4159",
-      "name": "COMPUTERPROGRAMMIN",
+      "code": "INMU4159",
+      "name": "COMPUTER PROGRAMMING I",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "İŞINMU4158",
-      "name": "ÇOK KATLI YAPILARA GİR",
+      "code": "INMU4158",
+      "name": "ÇOK KATLI YAPILARA GİRİŞ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSINMU4068",
-      "name": "DESIGNING WITH GEOSYNTHETI",
+      "code": "INMU4068",
+      "name": "DESIGNING WITH GEOSYNTHETICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -829,8 +829,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "NGINMU4151",
-      "name": "FLOOD MODELI",
+      "code": "INMU4151",
+      "name": "FLOOD MODELING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -840,8 +840,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "IIINMU4095",
-      "name": "FOUNDATION ENGINEERING",
+      "code": "INMU4095",
+      "name": "FOUNDATION ENGINEERING II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -851,8 +851,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "ESINMU4091",
-      "name": "IMPACT AND BLAST EFFECTS ON STRUCTUR",
+      "code": "INMU4091",
+      "name": "IMPACT AND BLAST EFFECTS ON STRUCTURES",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -862,8 +862,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "RIINMU4160",
-      "name": "İNŞAATMÜHENDİSLİĞİNDEOPTİMİZASYONUYGULAMALA",
+      "code": "INMU4160",
+      "name": "İNŞAAT MÜHENDİSLİĞİNDE OPTİMİZASYON UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -873,8 +873,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİINMU4157",
-      "name": "İNŞAAT YÖNETİ",
+      "code": "INMU4157",
+      "name": "İNŞAAT YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -884,8 +884,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ISINMU4093",
-      "name": "MATRIX METHODS IN STRUCTURAL ANALYS",
+      "code": "INMU4093",
+      "name": "MATRIX METHODS IN STRUCTURAL ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -895,8 +895,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "NGINMU4161",
-      "name": "PREFABRICATION IN CIVIL ENGINEERI",
+      "code": "INMU4161",
+      "name": "PREFABRICATION IN CIVIL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -906,8 +906,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "GNINMU4097",
-      "name": "REINFORCED CONCRETE DESI",
+      "code": "INMU4097",
+      "name": "REINFORCED CONCRETE DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -917,8 +917,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "IIINMU4094",
-      "name": "STEEL STRUCTURES",
+      "code": "INMU4094",
+      "name": "STEEL STRUCTURES II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -928,8 +928,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "CSINMU4092",
-      "name": "STRUCTURAL DYNAMI",
+      "code": "INMU4092",
+      "name": "STRUCTURAL DYNAMICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -939,8 +939,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "ĞIINMU4030",
-      "name": "SU TEMİNİ VE ÇEVRE SAĞLI",
+      "code": "INMU4030",
+      "name": "SU TEMİNİ VE ÇEVRE SAĞLIĞI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -950,8 +950,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİINMU4147",
-      "name": "ŞANTİYE YÖNETİ",
+      "code": "INMU4147",
+      "name": "ŞANTİYE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -961,8 +961,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GNINMU4150",
-      "name": "TRANSPORTATION ENGINEERING DESI",
+      "code": "INMU4150",
+      "name": "TRANSPORTATION ENGINEERING DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -972,8 +972,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SİINMU4101",
-      "name": "Sayfa2/424.06.202620:35:44YAPILARINPERFORMANSESASLITASARIMIVEDEĞERLENDİRİLME",
+      "code": "INMU4101",
+      "name": "Sayfa 2/4 24.06.2026 20:35:44 YAPILARIN PERFORMANS ESASLI TASARIMI VE DEĞERLENDİRİLMESİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -985,8 +985,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "MIINMU4100",
-      "name": "BARAJ TASARI",
+      "code": "INMU4100",
+      "name": "BARAJ TASARIMI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -996,8 +996,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MIINMU4162",
-      "name": "BETONARME YAPILARIN ANALİZ VE TASARI",
+      "code": "INMU4162",
+      "name": "BETONARME YAPILARIN ANALİZ VE TASARIMI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1007,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ISINMU4101",
-      "name": "BİTİRMEPROJESİIIINMU4045-İUygulamalıDersZorunlu040260COMPUTATIONALMETHODSINSTRUCTURALSYSTEMANALYS",
+      "code": "INMU4101",
+      "name": "BİTİRME PROJESİ IIINMU4045-İUygulamalı DersZorunlu040260 COMPUTATIONAL METHODS IN STRUCTURAL SYSTEM ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1018,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "NSINMU4099",
-      "name": "COMPUTERAIDEDPROJECTMANAGEMENTAPPLICATIO",
+      "code": "INMU4099",
+      "name": "COMPUTER AIDED PROJECT MANAGEMENT APPLICATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1029,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "IIINMU4156",
-      "name": "COMPUTER PROGRAMMING",
+      "code": "INMU4156",
+      "name": "COMPUTER PROGRAMMING II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1040,8 +1040,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "MIINMU4104",
-      "name": "ÇELİK YAPI TASARI",
+      "code": "INMU4104",
+      "name": "ÇELİK YAPI TASARIMI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1051,8 +1051,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RIINMU4166",
-      "name": "ENDÜSTRİYEL ZEMİN BETONLA",
+      "code": "INMU4166",
+      "name": "ENDÜSTRİYEL ZEMİN BETONLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1062,8 +1062,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "IMINMU4102",
-      "name": "GEOTEKNİK MÜHENDİSLİĞİNDE TASAR",
+      "code": "INMU4102",
+      "name": "GEOTEKNİK MÜHENDİSLİĞİNDE TASARIM",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1073,8 +1073,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "CSINMU4167",
-      "name": "INTRODUCTION TO COMPUTATIONAL MECHANI",
+      "code": "INMU4167",
+      "name": "INTRODUCTION TO COMPUTATIONAL MECHANICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1084,8 +1084,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "NGINMU4164",
-      "name": "INTRODUCTION TO EARHQUAKE ENGINEERI",
+      "code": "INMU4164",
+      "name": "INTRODUCTION TO EARHQUAKE ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1095,8 +1095,19 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "RIINMU4128",
-      "name": "INTRODUCTIONTOSTRUCTURALCONTROLSYSTEMSINMU90190DersSeçmeli3003614İNŞAATMÜHENDİSLİĞİ'NDEİŞHUKUKUKAVRAMLARIVEUYGULAMALA",
+      "code": "0190",
+      "name": "INTRODUCTION TO STRUCTURAL CONTROL SYSTEMS INMU9",
+      "type": "Ders",
+      "required": false,
+      "T": 3,
+      "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 61
+    },
+    {
+      "code": "INMU4128",
+      "name": "İNŞAAT MÜHENDİSLİĞİ'NDE İŞ HUKUKU KAVRAMLARI VE UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1106,8 +1117,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞİINMU4154",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "INMU4154",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1117,8 +1128,19 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MIINMU4105",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 ÖNGERMELİ BETON KÖPRÜLERİN TASARI",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "INMU4105",
+      "name": "ÖNGERMELİ BETON KÖPRÜLERİN TASARIMI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1128,8 +1150,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONINMU4106",
-      "name": "SLOPESTABILITYANALYSISANDSTABILIZATI",
+      "code": "INMU4106",
+      "name": "SLOPE STABILITY ANALYSIS AND STABILIZATION",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1139,8 +1161,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "MİINMU4148",
-      "name": "SÜRDÜRÜLEBİLİR HAVZA YÖNETİ",
+      "code": "INMU4148",
+      "name": "SÜRDÜRÜLEBİLİR HAVZA YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1150,8 +1172,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1161,8 +1183,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERINMU4057",
-      "name": "YAPI STATİĞİNDE İLERİ YÖNTEML",
+      "code": "INMU4057",
+      "name": "YAPI STATİĞİNDE İLERİ YÖNTEMLER",
       "type": "Ders",
       "required": false,
       "T": 3,

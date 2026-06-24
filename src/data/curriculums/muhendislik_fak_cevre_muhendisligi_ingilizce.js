@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "0": [
     {
-      "code": "AMPREP0004",
-      "name": "ENGLISH PREPARATORY PROGR",
+      "code": "PREP0004",
+      "name": "ENGLISH PREPARATORY PROGRAM",
       "type": "Hazırlık Dersi",
       "required": true,
       "T": 0,
@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "SICEMI1001",
-      "name": "CALCULU",
+      "code": "CEMI1001",
+      "name": "CALCULUS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NGCEMI1005",
-      "name": "COMPUTER PROGRAMMI",
+      "code": "CEMI1005",
+      "name": "COMPUTER PROGRAMMING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SICEMI1011",
-      "name": "FINEART",
+      "code": "CEMI1011",
+      "name": "FINE ARTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "YICEMI1023",
-      "name": "GENERALCHEMISTR",
+      "code": "CEMI1023",
+      "name": "GENERAL CHEMISTRY I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "CSCEMI1022",
-      "name": "INTRODUCTIONTOENVIRONMENTALENGINEERINGANDETHI",
+      "code": "CEMI1022",
+      "name": "INTRODUCTION TO ENVIRONMENTAL ENGINEERING AND ETHICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SICEMI1002",
-      "name": "PHYSIC",
+      "code": "CEMI1002",
+      "name": "PHYSICS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NGCEMI1024",
-      "name": "PRINCIPLES OF RESEARCH AND WRITI",
+      "code": "CEMI1024",
+      "name": "PRINCIPLES OF RESEARCH AND WRITING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HICEMI1010",
-      "name": "TECHNICALENGLIS",
+      "code": "CEMI1010",
+      "name": "TECHNICAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -104,8 +104,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IICEMI1012",
-      "name": "CALCULUS",
+      "code": "CEMI1012",
+      "name": "CALCULUS II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -115,8 +115,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "GYCEMU1015",
-      "name": "ECOLO",
+      "code": "CEMU1015",
+      "name": "ECOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGCEMI1025",
-      "name": "ENTREPRENEURSHIP AND CAREER PLANNI",
+      "code": "CEMI1025",
+      "name": "ENTREPRENEURSHIP AND CAREER PLANNING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IICEMI2021",
-      "name": "FINE ARTS",
+      "code": "CEMI2021",
+      "name": "FINE ARTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IICEMI1013",
-      "name": "PHYSICS",
+      "code": "CEMI1013",
+      "name": "PHYSICS II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IICEMI1021",
-      "name": "STATIC AND STRENGTHCEMI1016Uygulamalı DersZorunlu2102.530 STATISTICS AND PROBABILITYCEMI1014Uygulamalı DersZorunlu2102.550 TECHNICAL ENGLISH",
+      "code": "CEMI1021",
+      "name": "STATIC AND STRENGTHCEMI1016Uygulamalı DersZorunlu2102.530 STATISTICS AND PROBABILITYCEMI1014Uygulamalı DersZorunlu2102.550 TECHNICAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -172,8 +172,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "ESCEMI2024",
-      "name": "CLEAN ENERGY TECHNOLOGI",
+      "code": "CEMI2024",
+      "name": "CLEAN ENERGY TECHNOLOGIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -183,8 +183,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI2006",
-      "name": "CURRENTCOMPUTERAPPLICATIONSINENVIRONMENTALENGINEERI",
+      "code": "CEMI2006",
+      "name": "CURRENT COMPUTER APPLICATIONS IN ENVIRONMENTAL ENGINEERING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -194,8 +194,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NSCEMI2002",
-      "name": "DIFFERENTIAL EQUATIO",
+      "code": "CEMI2002",
+      "name": "DIFFERENTIAL EQUATIONS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -205,8 +205,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IICEMI2026",
-      "name": "FLUID MECHANICSCEMI2003Uygulamalı DersZorunlu2102.530 GENERAL CHEMISTRY",
+      "code": "CEMI2026",
+      "name": "FLUID MECHANICSCEMI2003Uygulamalı DersZorunlu2102.530 GENERAL CHEMISTRY II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -216,8 +216,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "MSCEMI2029",
-      "name": "GEOGRAPHIC INFORMATION SYSTE",
+      "code": "CEMI2029",
+      "name": "GEOGRAPHIC INFORMATION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -227,8 +227,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYCEMI2031",
-      "name": "MICROBIOLO",
+      "code": "CEMI2031",
+      "name": "MICROBIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -238,8 +238,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NTCEMI2010",
-      "name": "PUBLIC HEALTH AND ENVIRONME",
+      "code": "CEMI2010",
+      "name": "PUBLIC HEALTH AND ENVIRONMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONCEMI3009",
-      "name": "SUSTAINABILITY AND GREEN PRODUCTI",
+      "code": "CEMI3009",
+      "name": "SUSTAINABILITY AND GREEN PRODUCTION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MSCEMI2008",
-      "name": "THERMODYNAMICSCEMI2005Uygulamalı DersSeçmeli2102.533 URBANIZATION AND ENVIRONMENTAL PROBLE",
+      "code": "CEMI2008",
+      "name": "THERMODYNAMICSCEMI2005Uygulamalı DersSeçmeli2102.533 URBANIZATION AND ENVIRONMENTAL PROBLEMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -273,8 +273,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "TSCEMI2023",
-      "name": "CLIMATECHANGEANDITSENVIRONMENTALEFFEC",
+      "code": "CEMI2023",
+      "name": "CLIMATE CHANGE AND ITS ENVIRONMENTAL EFFECTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -284,8 +284,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI2018",
-      "name": "COMPUTER AIDED TECHNICAL DRAWI",
+      "code": "CEMI2018",
+      "name": "COMPUTER AIDED TECHNICAL DRAWING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -295,8 +295,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSCEMI2028",
-      "name": "ENGINEERING MATHEMATI",
+      "code": "CEMI2028",
+      "name": "ENGINEERING MATHEMATICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -306,8 +306,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RYCEMI2027",
-      "name": "ENVIRONMENTAL CHEMIST",
+      "code": "CEMI2027",
+      "name": "ENVIRONMENTAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -317,8 +317,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYCEMI2021",
-      "name": "ENVIRONMENTAL TOXICOLO",
+      "code": "CEMI2021",
+      "name": "ENVIRONMENTAL TOXICOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -328,8 +328,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IPCEMI2025",
-      "name": "HYDRAULICSCEMI2015Uygulamalı DersZorunlu2102.530 HYDROLOGYCEMI2016Uygulamalı DersZorunlu2102.530 LABORATORY INTERNSH",
+      "code": "CEMI2025",
+      "name": "HYDRAULICSCEMI2015Uygulamalı DersZorunlu2102.530 HYDROLOGYCEMI2016Uygulamalı DersZorunlu2102.530 LABORATORY INTERNSHIP",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -339,8 +339,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESCEMI2022",
-      "name": "MARINE AND LAKE SCIENC",
+      "code": "CEMI2022",
+      "name": "MARINE AND LAKE SCIENCES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CECEMI2017",
-      "name": "MATERIAL SCIEN",
+      "code": "CEMI2017",
+      "name": "MATERIAL SCIENCE",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYCEMI2030",
-      "name": "Sayfa 1/3 24.06.2026 20:34:46 RADIOACTIVITY AND NUCLEAR ENER",
+      "code": "CEMI2030",
+      "name": "Sayfa 1/3 24.06.2026 20:34:46 RADIOACTIVITY AND NUCLEAR ENERGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI2014",
-      "name": "TRANSPORTPROCESSESINENVIRONMENTALENGINEERI",
+      "code": "CEMI2014",
+      "name": "TRANSPORT PROCESSES IN ENVIRONMENTAL ENGINEERING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -385,8 +385,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "ONCEMI3007",
-      "name": "ATMOSPHERIC CHEMISTRYCEMI3004Uygulamalı DersZorunlu2102.520 BIODIVERSITY AND NATURE CONSERVATI",
+      "code": "CEMI3007",
+      "name": "ATMOSPHERIC CHEMISTRYCEMI3004Uygulamalı DersZorunlu2102.520 BIODIVERSITY AND NATURE CONSERVATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -396,8 +396,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONCEMI2012",
-      "name": "CHEMICALPROCESSESCEMI3002UygulamalıDersZorunlu2102.540ENVIRONMENTALPOLICYANDAPPLICATIONSINEUROPEANUNI",
+      "code": "CEMI2012",
+      "name": "CHEMICAL PROCESSESCEMI3002Uygulamalı DersZorunlu2102.540 ENVIRONMENTAL POLICY AND APPLICATIONS IN EUROPEAN UNION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -407,8 +407,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI3006",
-      "name": "ENVIRONMENTAL RESOURCES MANAGEME",
+      "code": "CEMI3006",
+      "name": "ENVIRONMENTAL RESOURCES MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -418,8 +418,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ISCEMI3021",
-      "name": "ENVIRONMENTAL SAMPLING AND ANALYS",
+      "code": "CEMI3021",
+      "name": "ENVIRONMENTAL SAMPLING AND ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -429,8 +429,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI4014",
-      "name": "MOLECULERTECHNIQUESINENVIRONMENTALENGINEERI",
+      "code": "CEMI4014",
+      "name": "MOLECULER TECHNIQUES IN ENVIRONMENTAL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -440,8 +440,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "OLCEMI2020",
-      "name": "NOISE CONTR",
+      "code": "CEMI2020",
+      "name": "NOISE CONTROL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -451,8 +451,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI3003",
-      "name": "SOLID WASTE MANAGEME",
+      "code": "CEMI3003",
+      "name": "SOLID WASTE MANAGEMENT",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -462,8 +462,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESCEMI3027",
-      "name": "SOLID WASTE RECYCLING TECHNIQU",
+      "code": "CEMI3027",
+      "name": "SOLID WASTE RECYCLING TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -473,8 +473,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI3010",
-      "name": "TOTAL QUALITY MANAGEME",
+      "code": "CEMI3010",
+      "name": "TOTAL QUALITY MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -484,8 +484,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SICEMI1007",
-      "name": "TURKISHLANGUAGEFORFOREIGNSTUDENT",
+      "code": "CEMI1007",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -495,8 +495,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "EICEMI1006",
-      "name": "TURKISHLANGUAG",
+      "code": "CEMI1006",
+      "name": "TURKISH LANGUAGE I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -506,8 +506,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSCEMI3001",
-      "name": "UNIT OPERATIO",
+      "code": "CEMI3001",
+      "name": "UNIT OPERATIONS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -519,8 +519,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ESCEMI3029",
-      "name": "AIR POLLUTION AND CONTROLCEMI3015Uygulamalı DersZorunlu2102.530 AIR POLLUTION MEASUREMENT TECHNIQU",
+      "code": "CEMI3029",
+      "name": "AIR POLLUTION AND CONTROLCEMI3015Uygulamalı DersZorunlu2102.530 AIR POLLUTION MEASUREMENT TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -530,8 +530,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI3022",
-      "name": "ANAEROBIC TREATME",
+      "code": "CEMI3022",
+      "name": "ANAEROBIC TREATMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -541,8 +541,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IPCEMI3028",
-      "name": "BIOLOGICAL PROCESSESCEMI3017Uygulamalı DersZorunlu2102.530 BUSINESS INTERNSH",
+      "code": "CEMI3028",
+      "name": "BIOLOGICAL PROCESSESCEMI3017Uygulamalı DersZorunlu2102.530 BUSINESS INTERNSHIP",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -552,8 +552,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NTCEMI3023",
-      "name": "ENERGY AND ENVIRONME",
+      "code": "CEMI3023",
+      "name": "ENERGY AND ENVIRONMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -563,8 +563,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESCEMI4008",
-      "name": "HAZARDOUS AND SPECIAL WAST",
+      "code": "CEMI4008",
+      "name": "HAZARDOUS AND SPECIAL WASTES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -574,8 +574,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI3024",
-      "name": "INDUSTRIAL WASTE MANAGEME",
+      "code": "CEMI3024",
+      "name": "INDUSTRIAL WASTE MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -585,8 +585,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ISCEMI3008",
-      "name": "INSTRUMENTAL ANALYS",
+      "code": "CEMI3008",
+      "name": "INSTRUMENTAL ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -596,8 +596,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI4024",
-      "name": "PROJECTMANAGEMENTINENVIRONMENTALENGINEERI",
+      "code": "CEMI4024",
+      "name": "PROJECT MANAGEMENT IN ENVIRONMENTAL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -607,8 +607,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSCEMI3025",
-      "name": "TREATMENT PLANT HYDRAULI",
+      "code": "CEMI3025",
+      "name": "TREATMENT PLANT HYDRAULICS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -618,8 +618,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IICEMI1018",
-      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS",
+      "code": "CEMI1018",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -629,8 +629,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IICEMI1017",
-      "name": "TURKISH LANGUAGE",
+      "code": "CEMI1017",
+      "name": "TURKISH LANGUAGE II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -640,8 +640,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ALCEMI3018",
-      "name": "WASTEWATER DISPOS",
+      "code": "CEMI3018",
+      "name": "WASTEWATER DISPOSAL",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -651,8 +651,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "OLCEMI3016",
-      "name": "WATER QUALITY CONTR",
+      "code": "CEMI3016",
+      "name": "WATER QUALITY CONTROL",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -664,8 +664,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "SICEMI4010",
-      "name": "ADVANCEDWATERTREATMENTTECHNOLOGIE",
+      "code": "CEMI4010",
+      "name": "ADVANCED WATER TREATMENT TECHNOLOGIES I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -675,8 +675,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI4009",
-      "name": "AIR POLLUTION MODELI",
+      "code": "CEMI4009",
+      "name": "AIR POLLUTION MODELING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -686,8 +686,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SICEMI1009",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENT",
+      "code": "CEMI1009",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -697,8 +697,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NICEMI1008",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIO",
+      "code": "CEMI1008",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -708,8 +708,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TSCEMI4007",
-      "name": "CONSTRUCTIONTECHNOLOGIESINTREATMENTPLAN",
+      "code": "CEMI4007",
+      "name": "CONSTRUCTION TECHNOLOGIES IN TREATMENT PLANTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -719,8 +719,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI4006",
-      "name": "ENVIRONMENTAL ECONOMICSCEMI4004Uygulamalı DersZorunlu2102.530 ENVIRONMENTAL IMPACT ASSESSME",
+      "code": "CEMI4006",
+      "name": "ENVIRONMENTAL ECONOMICSCEMI4004Uygulamalı DersZorunlu2102.530 ENVIRONMENTAL IMPACT ASSESSMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -730,8 +730,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AWCEMI4003",
-      "name": "ENVIRONMENTAL L",
+      "code": "CEMI4003",
+      "name": "ENVIRONMENTAL LAW",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -741,8 +741,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ISCEMI4011",
-      "name": "FUNDAMENTALS OF LIFE CYCLE ANALYS",
+      "code": "CEMI4011",
+      "name": "FUNDAMENTALS OF LIFE CYCLE ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -752,8 +752,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "TICEMI4005",
-      "name": "GRADUATIONPROJEC",
+      "code": "CEMI4005",
+      "name": "GRADUATION PROJECT I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -763,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "TSCEMI4013",
-      "name": "HEAVYMETALREMOVALFROMCONTAMINATEDENVIRONMEN",
+      "code": "CEMI4013",
+      "name": "HEAVY METAL REMOVAL FROM CONTAMINATED ENVIRONMENTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -774,8 +774,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "LSCEMI3012",
-      "name": "MARINE WASTEWATER OUTFAL",
+      "code": "CEMI3012",
+      "name": "MARINE WASTEWATER OUTFALLS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -785,8 +785,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONCEMI4002",
-      "name": "SOIL AND GROUNDWATER REMEDIATI",
+      "code": "CEMI4002",
+      "name": "SOIL AND GROUNDWATER REMEDIATION",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -796,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NTCEMI4015",
-      "name": "TREATMENT/STORAGE/DISPOSALAPPROACHESINWASTEMANAGEME",
+      "code": "CEMI4015",
+      "name": "TREATMENT/STORAGE/DISPOSAL APPROACHES IN WASTE MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI4001",
-      "name": "WASTEWATER TREATME",
+      "code": "CEMI4001",
+      "name": "WASTEWATER TREATMENT",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -820,8 +820,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "GYCEMI4026",
-      "name": "ACTIVATED SLUDGE MICROBIOLO",
+      "code": "CEMI4026",
+      "name": "ACTIVATED SLUDGE MICROBIOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -831,8 +831,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IICEMI4022",
-      "name": "ADVANCED WATER TREATMENT TECHNOLOGIES",
+      "code": "CEMI4022",
+      "name": "ADVANCED WATER TREATMENT TECHNOLOGIES II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -842,8 +842,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IICEMI1020",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTS",
+      "code": "CEMI1020",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -853,8 +853,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IICEMI1019",
-      "name": "Sayfa2/324.06.202620:34:46ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTION",
+      "code": "CEMI1019",
+      "name": "Sayfa 2/3 24.06.2026 20:34:46 ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -864,8 +864,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GNCEMI4032",
-      "name": "COMPLEX ENGINEERING DESI",
+      "code": "CEMI4032",
+      "name": "COMPLEX ENGINEERING DESIGN",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -875,8 +875,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TYCEMI4028",
-      "name": "GRADUATION PROJECT IICEMI4019Dönem ProjesiZorunlu040230 INDUSTRIAL WASTEWATER CONTROLCEMI4018DersZorunlu2102.540 OCCUPATIONAL HEALTH AND SAFE",
+      "code": "CEMI4028",
+      "name": "GRADUATION PROJECT IICEMI4019Dönem ProjesiZorunlu040230 INDUSTRIAL WASTEWATER CONTROLCEMI4018DersZorunlu2102.540 OCCUPATIONAL HEALTH AND SAFETY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -886,8 +886,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "TSCEMI4023",
-      "name": "OPERATION OF TREATMENT PLAN",
+      "code": "CEMI4023",
+      "name": "OPERATION OF TREATMENT PLANTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -897,8 +897,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERCEMI4021",
-      "name": "RECYCLING AND REUSE OF WASTEWAT",
+      "code": "CEMI4021",
+      "name": "RECYCLING AND REUSE OF WASTEWATER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -908,8 +908,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI4020",
-      "name": "SELECTEDTOPICSINSOLIDWASTEWATERMANAGEME",
+      "code": "CEMI4020",
+      "name": "SELECTED TOPICS IN SOLID WASTEWATER MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -919,8 +919,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI4016",
-      "name": "SLUDGE MANAGEME",
+      "code": "CEMI4016",
+      "name": "SLUDGE MANAGEMENT",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -930,8 +930,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGCEMI4027",
-      "name": "SURFACEWATERMODELINGCEMI4017DersZorunlu2102.540THERMALPROCESSESANDAPPLICATIONSINENVIRONMENTALENGINEERI",
+      "code": "CEMI4027",
+      "name": "SURFACE WATER MODELINGCEMI4017DersZorunlu2102.540 THERMAL PROCESSES AND APPLICATIONS IN ENVIRONMENTAL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -941,8 +941,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTCEMI4025",
-      "name": "URBAN AIR QUALITY MANAGEME",
+      "code": "CEMI4025",
+      "name": "URBAN AIR QUALITY MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,

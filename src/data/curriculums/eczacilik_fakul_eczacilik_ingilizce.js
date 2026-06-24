@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "0": [
     {
-      "code": "AMPHRM9999",
-      "name": "ENGLISH PREPARATORY PROGR",
+      "code": "PHRM9999",
+      "name": "ENGLISH PREPARATORY PROGRAM",
       "type": "Hazırlık Dersi",
       "required": true,
       "T": 0,
@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "NIPHRM1010",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTHEREVOLUTIO",
+      "code": "PHRM1010",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIPHRM1028",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENT",
+      "code": "PHRM1028",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ULPHRM1025",
-      "name": "CITY AND CULTURE-ISTANB",
+      "code": "PHRM1025",
+      "name": "CITY AND CULTURE-ISTANBUL",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "THPHRM1009",
-      "name": "DEFINING GENERAL CONCEPTS IN HEAL",
+      "code": "PHRM1009",
+      "name": "DEFINING GENERAL CONCEPTS IN HEALTH",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SIPHRM1027",
-      "name": "FINEART",
+      "code": "PHRM1027",
+      "name": "FINE ARTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "EODFAI001",
-      "name": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENC",
+      "code": "DFAI001",
+      "name": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENCEO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYPHRM1003",
-      "name": "GENERAL CHEMIST",
+      "code": "PHRM1003",
+      "name": "GENERAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IPHRM1031",
-      "name": "GERMAN-",
+      "code": "PHRM1031",
+      "name": "GERMAN-I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "TYPHRM1002",
-      "name": "INTRODUCTIONTOLABORATORIESINPHARMACYANDLABORATORYSAFE",
+      "code": "PHRM1002",
+      "name": "INTRODUCTION TO LABORATORIES IN PHARMACY AND LABORATORY SAFETY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CYPHRM1024",
-      "name": "INTRODUCTION TO PHARMA",
+      "code": "PHRM1024",
+      "name": "INTRODUCTION TO PHARMACY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSPHRM1005",
-      "name": "MATHEMATI",
+      "code": "PHRM1005",
+      "name": "MATHEMATICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -135,8 +135,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSPHRM1004",
-      "name": "MEDICAL BIOLOGY AND GENETI",
+      "code": "PHRM1004",
+      "name": "MEDICAL BIOLOGY AND GENETICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -146,8 +146,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM1008",
-      "name": "MEDICAL TERMINOLO",
+      "code": "PHRM1008",
+      "name": "MEDICAL TERMINOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -157,8 +157,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSPHRM1006",
-      "name": "PHYSI",
+      "code": "PHRM1006",
+      "name": "PHYSICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -168,8 +168,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESPHRM1026",
-      "name": "PRESENTATION TECHNIQU",
+      "code": "PHRM1026",
+      "name": "PRESENTATION TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -179,8 +179,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HIPHRM1030",
-      "name": "PROFESSIONALENGLIS",
+      "code": "PHRM1030",
+      "name": "PROFESSIONAL ENGLISH I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -190,8 +190,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIPHRM1029",
-      "name": "TURKISHLANGUAGEFORFOREIGNSTUDENT",
+      "code": "PHRM1029",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -201,8 +201,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "EIPHRM1011",
-      "name": "TURKISHLANGUAG",
+      "code": "PHRM1011",
+      "name": "TURKISH LANGUAGE I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "MYPHRM1016",
-      "name": "ANALYTICAL CHEMISTRY IPHRM1015DersZorunlu3034.560 ANATO",
+      "code": "PHRM1016",
+      "name": "ANALYTICAL CHEMISTRY IPHRM1015DersZorunlu3034.560 ANATOMY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESPHRM1019",
-      "name": "ARTIFICIALINTELLIGENCEANDINFORMATIONTECHNOLOGI",
+      "code": "PHRM1019",
+      "name": "ARTIFICIAL INTELLIGENCE AND INFORMATION TECHNOLOGIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -236,8 +236,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIPHRM1022",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTHEREVOLUTION",
+      "code": "PHRM1022",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -247,8 +247,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIPHRM1033",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTS",
+      "code": "PHRM1033",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -258,8 +258,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SODCOS001",
-      "name": "COMMUNICATION SKILL",
+      "code": "DCOS001",
+      "name": "COMMUNICATION SKILLSO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -269,8 +269,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ESPHRM1036",
-      "name": "DISCUSSION IN PHARMACEUTICAL SCIENC",
+      "code": "PHRM1036",
+      "name": "DISCUSSION IN PHARMACEUTICAL SCIENCES",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -280,8 +280,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIPHRM1032",
-      "name": "FINE ARTS",
+      "code": "PHRM1032",
+      "name": "FINE ARTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -291,8 +291,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIPHRM1037",
-      "name": "GERMAN-",
+      "code": "PHRM1037",
+      "name": "GERMAN-II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -302,8 +302,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONPHRM1020",
-      "name": "INTERPERSONAL COMMUNICATI",
+      "code": "PHRM1020",
+      "name": "INTERPERSONAL COMMUNICATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -313,8 +313,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YIPHRM1013",
-      "name": "ORGANICCHEMISTR",
+      "code": "PHRM1013",
+      "name": "ORGANIC CHEMISTRY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -324,8 +324,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM1035",
-      "name": "PROFESSIONAL ENGLISH",
+      "code": "PHRM1035",
+      "name": "PROFESSIONAL ENGLISH II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -335,8 +335,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSPHRM1018",
-      "name": "RESEARCH METHODOLOGY AND BIOSTATISTI",
+      "code": "PHRM1018",
+      "name": "RESEARCH METHODOLOGY AND BIOSTATISTICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -346,8 +346,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TYPHRM1021",
-      "name": "SOCIAL RESPONSIBILI",
+      "code": "PHRM1021",
+      "name": "SOCIAL RESPONSIBILITY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -357,8 +357,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIPHRM1034",
-      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS",
+      "code": "PHRM1034",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -368,8 +368,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIPHRM1023",
-      "name": "TURKISH LANGUAGE",
+      "code": "PHRM1023",
+      "name": "TURKISH LANGUAGE II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -381,8 +381,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "ESPHRM2010",
-      "name": "ANALYTICAL CHEMISTRY IIPHRM2001DersZorunlu2033.550 BEHAVIORAL SCIENC",
+      "code": "PHRM2010",
+      "name": "ANALYTICAL CHEMISTRY IIPHRM2001DersZorunlu2033.550 BEHAVIORAL SCIENCES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -392,8 +392,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIPHRM2005",
-      "name": "BIOCHEMISTR",
+      "code": "PHRM2005",
+      "name": "BIOCHEMISTRY I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -403,8 +403,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NGPHRM2007",
-      "name": "Sayfa 1/3 24.06.2026 20:33:40 CAREER PLANNI",
+      "code": "PHRM2007",
+      "name": "Sayfa 1/3 24.06.2026 20:33:40 CAREER PLANNING",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -414,8 +414,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIPHRM2013",
-      "name": "GERMAN-I",
+      "code": "PHRM2013",
+      "name": "GERMAN-III",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -425,8 +425,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NTPHRM2008",
-      "name": "INTERPERSONALVIOLENCEANDSTRESSMANAGEME",
+      "code": "PHRM2008",
+      "name": "INTERPERSONAL VIOLENCE AND STRESS MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -436,8 +436,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM2002",
-      "name": "ORGANIC CHEMISTRY",
+      "code": "PHRM2002",
+      "name": "ORGANIC CHEMISTRY II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -447,8 +447,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM2003",
-      "name": "PHARMACEUTICAL MICROBIOLO",
+      "code": "PHRM2003",
+      "name": "PHARMACEUTICAL MICROBIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -458,8 +458,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYPHRM2012",
-      "name": "PHYSIOLO",
+      "code": "PHRM2012",
+      "name": "PHYSIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -469,8 +469,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYPHRM2014",
-      "name": "PLANT BIOLO",
+      "code": "PHRM2014",
+      "name": "PLANT BIOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -480,8 +480,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "THPHRM2006",
-      "name": "PUBLIC HEAL",
+      "code": "PHRM2006",
+      "name": "PUBLIC HEALTH",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -491,8 +491,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SMPHRM2011",
-      "name": "STUDIES IN VOLUNTEERI",
+      "code": "PHRM2011",
+      "name": "STUDIES IN VOLUNTEERISM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -502,8 +502,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RYPHRM2015",
-      "name": "THE JOURNEY OF PLANTS IN HISTO",
+      "code": "PHRM2015",
+      "name": "THE JOURNEY OF PLANTS IN HISTORY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -515,8 +515,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "RYPHRM2061",
-      "name": "ANALYTICAL METHOD VALIDATION IN INDUST",
+      "code": "PHRM2061",
+      "name": "ANALYTICAL METHOD VALIDATION IN INDUSTRY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -526,8 +526,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM2051",
-      "name": "BIOCHEMISTRY",
+      "code": "PHRM2051",
+      "name": "BIOCHEMISTRY II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -537,8 +537,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ONPHRM2064",
-      "name": "COMBATING ADDICTI",
+      "code": "PHRM2064",
+      "name": "COMBATING ADDICTION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -548,8 +548,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM2060",
-      "name": "FOOD TOXICOLO",
+      "code": "PHRM2060",
+      "name": "FOOD TOXICOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -559,8 +559,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IVPHRM2063",
-      "name": "GERMAN-",
+      "code": "PHRM2063",
+      "name": "GERMAN-IV",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -570,8 +570,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CYPHRM2065",
-      "name": "GUIDANCE IN PHARMA",
+      "code": "PHRM2065",
+      "name": "GUIDANCE IN PHARMACY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -581,8 +581,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM2054",
-      "name": "IMMUNOLO",
+      "code": "PHRM2054",
+      "name": "IMMUNOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -592,8 +592,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "PIPHRM2057",
-      "name": "INTERNSHI",
+      "code": "PHRM2057",
+      "name": "INTERNSHIP I",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -603,8 +603,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MSPHRM2062",
-      "name": "ORGANIC REACTION MECHANIS",
+      "code": "PHRM2062",
+      "name": "ORGANIC REACTION MECHANISMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -614,8 +614,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM2056",
-      "name": "PATHOLO",
+      "code": "PHRM2056",
+      "name": "PATHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -625,8 +625,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "GYPHRM2055",
-      "name": "PHARMACEUTICAL BOTANYPHRM2052DersZorunlu2033.550 PHARMACEUTICAL HISTORY AND DEONTOLO",
+      "code": "PHRM2055",
+      "name": "PHARMACEUTICAL BOTANYPHRM2052DersZorunlu2033.550 PHARMACEUTICAL HISTORY AND DEONTOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -636,8 +636,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YIPHRM2053",
-      "name": "PHARMACOLOG",
+      "code": "PHRM2053",
+      "name": "PHARMACOLOGY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -649,8 +649,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "NSPHRM3005",
-      "name": "COMPUTER TECHNIQUES AND APPLICATIO",
+      "code": "PHRM3005",
+      "name": "COMPUTER TECHNIQUES AND APPLICATIONS",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -660,8 +660,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYPHRM3010",
-      "name": "IMMUNITY AND TUMOUR BIOCHEMIST",
+      "code": "PHRM3010",
+      "name": "IMMUNITY AND TUMOUR BIOCHEMISTRY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -671,8 +671,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONPHRM3006",
-      "name": "INDIVIDUAL AND COMMUNITY NUTRITI",
+      "code": "PHRM3006",
+      "name": "INDIVIDUAL AND COMMUNITY NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -682,8 +682,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ISPHRM3007",
-      "name": "INSTRUMENTAL ANALYS",
+      "code": "PHRM3007",
+      "name": "INSTRUMENTAL ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -693,8 +693,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM3001",
-      "name": "PHARMACEUTICAL CHEMISTRY IPHRM3003DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IPHRM3002DersZorunlu3034.560 PHARMACOGNOSY IPHRM3004DersZorunlu2033.550 PHARMACOLOGY",
+      "code": "PHRM3001",
+      "name": "PHARMACEUTICAL CHEMISTRY IPHRM3003DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IPHRM3002DersZorunlu3034.560 PHARMACOGNOSY IPHRM3004DersZorunlu2033.550 PHARMACOLOGY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -704,8 +704,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "TSPHRM3008",
-      "name": "SOCIOLOGY FOR PHARMACIS",
+      "code": "PHRM3008",
+      "name": "SOCIOLOGY FOR PHARMACISTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -715,8 +715,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ESPHRM3009",
-      "name": "TRADITIONAL AND COMPLEMENTARY THERAPI",
+      "code": "PHRM3009",
+      "name": "TRADITIONAL AND COMPLEMENTARY THERAPIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -728,8 +728,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ESPHRM3056",
-      "name": "INFECTION DISEAS",
+      "code": "PHRM3056",
+      "name": "INFECTION DISEASES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -739,8 +739,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "TSPHRM3059",
-      "name": "COMMUNICATION SKILLS FOR PHARMACIS",
+      "code": "PHRM3059",
+      "name": "COMMUNICATION SKILLS FOR PHARMACISTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -750,8 +750,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM3055",
-      "name": "INTERNSHIP",
+      "code": "PHRM3055",
+      "name": "INTERNSHIP II",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -761,8 +761,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RYPHRM3058",
-      "name": "NUTRITIONAL BIOCHEMIST",
+      "code": "PHRM3058",
+      "name": "NUTRITIONAL BIOCHEMISTRY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -772,8 +772,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM3051",
-      "name": "PHARMACEUTICAL CHEMISTRY IIPHRM3053DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IIPHRM3052DersZorunlu3034.560 PHARMACOGNOSY IIPHRM3054DersZorunlu2033.550 PHARMACOLOGY I",
+      "code": "PHRM3051",
+      "name": "PHARMACEUTICAL CHEMISTRY IIPHRM3053DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IIPHRM3052DersZorunlu3034.560 PHARMACOGNOSY IIPHRM3054DersZorunlu2033.550 PHARMACOLOGY III",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -783,8 +783,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ONPHRM3061",
-      "name": "PLANT MORPHOLOGY AND IDENTIFICATI",
+      "code": "PHRM3061",
+      "name": "PLANT MORPHOLOGY AND IDENTIFICATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -794,8 +794,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "TSPHRM3060",
-      "name": "POISONOUS PLAN",
+      "code": "PHRM3060",
+      "name": "POISONOUS PLANTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -805,8 +805,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ISPHRM3062",
-      "name": "SEPARATION TECHNIQUES IN DRUG ANALYS",
+      "code": "PHRM3062",
+      "name": "SEPARATION TECHNIQUES IN DRUG ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "RYPHRM4005",
-      "name": "CLINICAL BIOCHEMIST",
+      "code": "PHRM4005",
+      "name": "CLINICAL BIOCHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -829,8 +829,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIPHRM4004",
-      "name": "CLINICALPHARMAC",
+      "code": "PHRM4004",
+      "name": "CLINICAL PHARMACY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -840,8 +840,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IDPHRM4007",
-      "name": "FIRST A",
+      "code": "PHRM4007",
+      "name": "FIRST AID",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -851,8 +851,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "GYPHRM4006",
-      "name": "GENERAL TOXICOLO",
+      "code": "PHRM4006",
+      "name": "GENERAL TOXICOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -862,8 +862,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYPHRM4008",
-      "name": "PHARMACEUTICAL BIOTECHNOLO",
+      "code": "PHRM4008",
+      "name": "PHARMACEUTICAL BIOTECHNOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -873,8 +873,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IVPHRM4010",
-      "name": "PHARMACEUTICAL CHEMISTRY IIIPHRM4002DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IIIPHRM4001DersZorunlu2033.550 PHARMACOGNOSY IIIPHRM4003DersZorunlu2033.550 PHARMACOLOGY",
+      "code": "PHRM4010",
+      "name": "PHARMACEUTICAL CHEMISTRY IIIPHRM4002DersZorunlu2033.550 PHARMACEUTICAL TECHNOLOGY IIIPHRM4001DersZorunlu2033.550 PHARMACOGNOSY IIIPHRM4003DersZorunlu2033.550 PHARMACOLOGY IV",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -884,8 +884,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CYPHRM4009",
-      "name": "RADIOPHARMA",
+      "code": "PHRM4009",
+      "name": "RADIOPHARMACY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -897,8 +897,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "IIPHRM4053",
-      "name": "CLINICAL PHARMACY",
+      "code": "PHRM4053",
+      "name": "CLINICAL PHARMACY II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -908,8 +908,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "GYPHRM4051",
-      "name": "Sayfa 2/3 24.06.2026 20:33:40 COSMETOLO",
+      "code": "PHRM4051",
+      "name": "Sayfa 2/3 24.06.2026 20:33:40 COSMETOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -919,8 +919,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIPHRM4056",
-      "name": "INTERNSHIP I",
+      "code": "PHRM4056",
+      "name": "INTERNSHIP III",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -930,8 +930,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IVPHRM4058",
-      "name": "PHARMACEUTICAL CHEMISTRY",
+      "code": "PHRM4058",
+      "name": "PHARMACEUTICAL CHEMISTRY IV",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -941,8 +941,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONPHRM4057",
-      "name": "PHARMACEUTICAL MANAGEMENT AND REGULATI",
+      "code": "PHRM4057",
+      "name": "PHARMACEUTICAL MANAGEMENT AND REGULATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -952,8 +952,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "LSPHRM4060",
-      "name": "PHARMACEUTICAL TECHNOLOGY IVPHRM4059DersZorunlu3034.560 PHARMACEUTICAL TOXICOLOGYPHRM4054DersZorunlu2033.540 PHARMACOKINETICS AND BIOPHARMACEUTICA",
+      "code": "PHRM4060",
+      "name": "PHARMACEUTICAL TECHNOLOGY IVPHRM4059DersZorunlu3034.560 PHARMACEUTICAL TOXICOLOGYPHRM4054DersZorunlu2033.540 PHARMACOKINETICS AND BIOPHARMACEUTICALS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -963,8 +963,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CYPHRM4061",
-      "name": "PHYTOPHARMA",
+      "code": "PHRM4061",
+      "name": "PHYTOPHARMACY",
       "type": "Ders",
       "required": true,
       "T": 2,

@@ -2,8 +2,8 @@ export const CURRICULUM = {
   "0": [],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -13,8 +13,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODBE0001",
-      "name": "BEDENEĞİTİM",
+      "code": "ODBE0001",
+      "name": "BEDEN EĞİTİMİ I",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -24,8 +24,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞDUIM1920",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "DUIM1920",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -35,8 +35,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İŞDUIM1002",
-      "name": "DENİZ ULAŞTIRMA İŞLETME MÜH.GİR",
+      "code": "DUIM1002",
+      "name": "DENİZ ULAŞTIRMA İŞLETME MÜH.GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -46,8 +46,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ELDUIM1084",
-      "name": "DENİZDE GÜVENLİK-TEM",
+      "code": "DUIM1084",
+      "name": "DENİZDE GÜVENLİK-TEMEL",
       "type": "Ders",
       "required": false,
       "T": 0,
@@ -57,8 +57,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KIDUIM1900",
-      "name": "FİZİ",
+      "code": "DUIM1900",
+      "name": "FİZİK I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -68,8 +68,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YADUIM1906",
-      "name": "GENEL KİM",
+      "code": "DUIM1906",
+      "name": "GENEL KİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -79,8 +79,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -90,8 +90,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "KIDUIM1902",
-      "name": "MATEMATİ",
+      "code": "DUIM1902",
+      "name": "MATEMATİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -101,8 +101,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -112,8 +112,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -123,8 +123,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -134,8 +134,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -147,8 +147,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -158,8 +158,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODBE0002",
-      "name": "BEDEN EĞİTİMİ",
+      "code": "ODBE0002",
+      "name": "BEDEN EĞİTİMİ II",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -169,8 +169,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İKDUIM1907",
-      "name": "BEDEN YETERLİLİĞİDUIM1922-GUygulamalı DersZorunlu020110 DENİZ ÖRF VE ADETLERİ VE LİDERL",
+      "code": "DUIM1907",
+      "name": "BEDEN YETERLİLİĞİDUIM1922-GUygulamalı DersZorunlu020110 DENİZ ÖRF VE ADETLERİ VE LİDERLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -180,8 +180,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RÜDUIM1085",
-      "name": "DENİZCİLİK TARİHİ VE KÜLTÜ",
+      "code": "DUIM1085",
+      "name": "DENİZCİLİK TARİHİ VE KÜLTÜRÜ",
       "type": "Ders",
       "required": false,
       "T": 0,
@@ -191,8 +191,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIDUIM1901",
-      "name": "FİZİK",
+      "code": "DUIM1901",
+      "name": "FİZİK II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -202,8 +202,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "KIDUIM1004",
-      "name": "GEMİCİLİ",
+      "code": "DUIM1004",
+      "name": "GEMİCİLİK I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -213,8 +213,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -224,8 +224,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIDUIM1903",
-      "name": "MATEMATİK",
+      "code": "DUIM1903",
+      "name": "MATEMATİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -235,8 +235,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODTD0002",
-      "name": "SEYİRE GİRİŞDUIM1083Uygulamalı DersZorunlu2102.520 TEKNİK RESİMDUIM1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "SEYİRE GİRİŞDUIM1083Uygulamalı DersZorunlu2102.520 TEKNİK RESİMDUIM1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -246,8 +246,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -257,8 +257,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -268,8 +268,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -281,8 +281,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "JIDUIM1921",
-      "name": "- DENİZ STA",
+      "code": "DUIM1921",
+      "name": "- DENİZ STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -292,8 +292,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İIDUIM2012",
-      "name": "BİLGİSAYARUYGULAMALARIDUIM2115UygulamalıDersZorunlu1101.520DENİZCİLİKİNGİLİZCES",
+      "code": "DUIM2012",
+      "name": "BİLGİSAYAR UYGULAMALARIDUIM2115Uygulamalı DersZorunlu1101.520 DENİZCİLİK İNGİLİZCESİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -325,8 +325,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİDUIM2923",
-      "name": "EKONO",
+      "code": "DUIM2923",
+      "name": "EKONOMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -336,8 +336,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKDUIM2078",
-      "name": "ELEKTRON",
+      "code": "DUIM2078",
+      "name": "ELEKTRONİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -347,8 +347,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AIDUIM2088",
-      "name": "GEMİİNŞ",
+      "code": "DUIM2088",
+      "name": "GEMİ İNŞA I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -358,8 +358,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KIDUIM2014",
-      "name": "İSTATİSTİ",
+      "code": "DUIM2014",
+      "name": "İSTATİSTİK I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -369,8 +369,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM2010",
-      "name": "İŞLETME YÖNETİ",
+      "code": "DUIM2010",
+      "name": "İŞLETME YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -380,8 +380,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIDUIM2006",
-      "name": "İŞLETMELERDE BİLGİSAYAR UYGULAMALA",
+      "code": "DUIM2006",
+      "name": "İŞLETMELERDE BİLGİSAYAR UYGULAMALARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -391,8 +391,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİDUIM2118",
-      "name": "Sayfa 1/4 24.06.2026 20:34:59 MALİYET MUHASEBE",
+      "code": "DUIM2118",
+      "name": "Sayfa 1/4 24.06.2026 20:34:59 MALİYET MUHASEBESİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -402,8 +402,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİDUIM2009",
-      "name": "MALZEME BİLGİ",
+      "code": "DUIM2009",
+      "name": "MALZEME BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -413,8 +413,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM2068",
-      "name": "MATEMATİK I",
+      "code": "DUIM2068",
+      "name": "MATEMATİK III",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -446,8 +446,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKDUIM2072",
-      "name": "TERMODİNAM",
+      "code": "DUIM2072",
+      "name": "TERMODİNAMİK",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -457,8 +457,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIDUIM2071",
-      "name": "VARDİYASTANDARTLAR",
+      "code": "DUIM2071",
+      "name": "VARDİYA STANDARTLARI I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -470,8 +470,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "JIDUIM2924",
-      "name": "- DENİZ STA",
+      "code": "DUIM2924",
+      "name": "- DENİZ STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -481,8 +481,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MADUIM2026",
-      "name": "DENİZ VE ÇEVRE KORU",
+      "code": "DUIM2026",
+      "name": "DENİZ VE ÇEVRE KORUMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -492,8 +492,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM2019",
-      "name": "DENİZCİLİK İNGİLİZCESİ",
+      "code": "DUIM2019",
+      "name": "DENİZCİLİK İNGİLİZCESİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -503,8 +503,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IGDUIM2019",
-      "name": "DENİZCİLİK İNGİLİZCESİ I",
+      "code": "DUIM2019",
+      "name": "DENİZCİLİK İNGİLİZCESİ IIG",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -514,8 +514,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERDUIM2922",
-      "name": "DİFERANSİYEL DENKLEML",
+      "code": "DUIM2922",
+      "name": "DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -536,8 +536,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "YADUIM2015",
-      "name": "EKONOMİK COĞRAF",
+      "code": "DUIM2015",
+      "name": "EKONOMİK COĞRAFYA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -547,8 +547,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİDUIM2095",
-      "name": "ELEKTRONİK SEYİR IDUIM2093Uygulamalı DersZorunlu2102.530 GEMİ DENGE",
+      "code": "DUIM2095",
+      "name": "ELEKTRONİK SEYİR IDUIM2093Uygulamalı DersZorunlu2102.530 GEMİ DENGESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -558,8 +558,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESTAJI428",
-      "name": "GEMİCİLİKIIDUIM2091UygulamalıDersZorunlu1101.510GÖKSELSEYİRDUIM2094UygulamalıDersZorunlu2102.530İSTATİSTİKIIDUIM2009UygulamalıDersZorunlu2102.540İŞLETM",
+      "code": "STAJI428",
+      "name": "GEMİCİLİK IIDUIM2091Uygulamalı DersZorunlu1101.510 GÖKSEL SEYİRDUIM2094Uygulamalı DersZorunlu2102.530 İSTATİSTİK IIDUIM2009Uygulamalı DersZorunlu2102.540 İŞLETME",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -569,8 +569,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -580,8 +580,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİDUIM2090",
-      "name": "LİMAN VE TERMİNAL BİLGİ",
+      "code": "DUIM2090",
+      "name": "LİMAN VE TERMİNAL BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -613,8 +613,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİDUIM2028",
-      "name": "PAZARLAMA İLKELE",
+      "code": "DUIM2028",
+      "name": "PAZARLAMA İLKELERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -646,8 +646,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "UKDUIM2079",
-      "name": "TEMEL HUK",
+      "code": "DUIM2079",
+      "name": "TEMEL HUKUK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -657,8 +657,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ETDUIM2051",
-      "name": "ULUSLAR ARASI TİCAR",
+      "code": "DUIM2051",
+      "name": "ULUSLAR ARASI TİCARET",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -668,8 +668,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM2077",
-      "name": "VARDİYA STANDARTLARI",
+      "code": "DUIM2077",
+      "name": "VARDİYA STANDARTLARI II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -681,8 +681,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "KUDUIM3106",
-      "name": "DENİZ İŞ HUKU",
+      "code": "DUIM3106",
+      "name": "DENİZ İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -692,8 +692,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM3105",
-      "name": "DENİZ METEOROLOJİSİ IDUIM3097Uygulamalı DersZorunlu2102.530 DENİZCİLİK İNGİLİZCESİ I",
+      "code": "DUIM3105",
+      "name": "DENİZ METEOROLOJİSİ IDUIM3097Uygulamalı DersZorunlu2102.530 DENİZCİLİK İNGİLİZCESİ III",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -703,8 +703,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİDUIM3023",
-      "name": "DENİZCİLİKORGANİZASYONLARIVESÖZLEŞMELE",
+      "code": "DUIM3023",
+      "name": "DENİZCİLİK ORGANİZASYONLARI VE SÖZLEŞMELERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -714,8 +714,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİDUIM3056",
-      "name": "DENİZCİLİKTE BİLİŞİM SİSTEMLE",
+      "code": "DUIM3056",
+      "name": "DENİZCİLİKTE BİLİŞİM SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -725,8 +725,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İMDUIM3096",
-      "name": "DENİZDE GÜVENLİK-YÖNET",
+      "code": "DUIM3096",
+      "name": "DENİZDE GÜVENLİK-YÖNETİM",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -736,8 +736,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIDUIM3104",
-      "name": "DENİZDEHABERLEŞMEDUIM3098DersZorunlu2303.530GEMİİŞLETMECİLİĞ",
+      "code": "DUIM3104",
+      "name": "DENİZDE HABERLEŞMEDUIM3098DersZorunlu2303.530 GEMİ İŞLETMECİLİĞİ I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -747,8 +747,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM3103",
-      "name": "GEMİKİRALAMAVEBROKERLİKDUIM3021UygulamalıDersZorunlu3103.550GEMİMANEVRAS",
+      "code": "DUIM3103",
+      "name": "GEMİ KİRALAMA VE BROKERLİKDUIM3021Uygulamalı DersZorunlu3103.550 GEMİ MANEVRASI I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -758,8 +758,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM3099",
-      "name": "GEMİYÖNETİMİUYGULAMALAR",
+      "code": "DUIM3099",
+      "name": "GEMİ YÖNETİMİ UYGULAMALARI I",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -769,8 +769,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIDUIM3100",
-      "name": "GEMİYÜKİŞLEMLER",
+      "code": "DUIM3100",
+      "name": "GEMİ YÜK İŞLEMLERİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -780,8 +780,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİDUIM3101",
-      "name": "GÜVENLİK VE KALİTE YÖNETİ",
+      "code": "DUIM3101",
+      "name": "GÜVENLİK VE KALİTE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -791,8 +791,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IGDUIM3011",
-      "name": "İŞLETME İNGİLİZCESİ",
+      "code": "DUIM3011",
+      "name": "İŞLETME İNGİLİZCESİ IG",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -802,8 +802,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IİDUIM3011",
-      "name": "İŞLETME İNGİLİZCESİ",
+      "code": "DUIM3011",
+      "name": "İŞLETME İNGİLİZCESİ Iİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -813,8 +813,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİDUIM3110",
-      "name": "İŞLETME MATEMATİ",
+      "code": "DUIM3110",
+      "name": "İŞLETME MATEMATİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -824,8 +824,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "HİDUIM3925",
-      "name": "LOJİSTİK YÖNETİMİDUIM3027Uygulamalı DersZorunlu2102.550 SİYASİ DÜŞÜNCE TARİ",
+      "code": "DUIM3925",
+      "name": "LOJİSTİK YÖNETİMİDUIM3027Uygulamalı DersZorunlu2102.550 SİYASİ DÜŞÜNCE TARİHİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -835,8 +835,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİDUIM3040",
-      "name": "TERSANE İŞLETMECİLİ",
+      "code": "DUIM3040",
+      "name": "TERSANE İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -846,8 +846,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİDUIM3025",
-      "name": "ULAŞTIRMA MÜHENDİSLİ",
+      "code": "DUIM3025",
+      "name": "ULAŞTIRMA MÜHENDİSLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -857,8 +857,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIDUIM3102",
-      "name": "ULUSLARARASIDENİZCİLİKSÖZLEŞMELER",
+      "code": "DUIM3102",
+      "name": "ULUSLARARASI DENİZCİLİK SÖZLEŞMELERİ I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -870,8 +870,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "JIDUIM3926",
-      "name": "- DENİZ STA",
+      "code": "DUIM3926",
+      "name": "- DENİZ STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -881,8 +881,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RÜODAK0001",
-      "name": "AÇIK DENİZ STAJIDUIM3113StajZorunlu032016270 AFET KÜLTÜ",
+      "code": "ODAK0001",
+      "name": "AÇIK DENİZ STAJIDUIM3113StajZorunlu032016270 AFET KÜLTÜRÜ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -892,8 +892,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KUDUIM3037",
-      "name": "DENİZ TİCARET HUKU",
+      "code": "DUIM3037",
+      "name": "DENİZ TİCARET HUKUKU",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -903,8 +903,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "RIDUIM3042",
-      "name": "DENİZCİLİK SİGORTALA",
+      "code": "DUIM3042",
+      "name": "DENİZCİLİK SİGORTALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -914,8 +914,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİDUIM3135",
-      "name": "DENİZCİLİKTE MÜŞTERİ İLİŞKİLERİ YÖNETİ",
+      "code": "DUIM3135",
+      "name": "DENİZCİLİKTE MÜŞTERİ İLİŞKİLERİ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -925,8 +925,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİDUIM3031",
-      "name": "FORVARDER İŞLETMECİLİ",
+      "code": "DUIM3031",
+      "name": "FORVARDER İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -936,8 +936,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİDUIM3054",
-      "name": "GEMİ VE ACENTE İŞLETMECİLİ",
+      "code": "DUIM3054",
+      "name": "GEMİ VE ACENTE İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -947,8 +947,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KUDUIM3924",
-      "name": "İŞ HUKU",
+      "code": "DUIM3924",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -958,8 +958,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİKIMU0081",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "KIMU0081",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -969,8 +969,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIDUIM3018",
-      "name": "İŞLETME İNGİLİZCESİ",
+      "code": "DUIM3018",
+      "name": "İŞLETME İNGİLİZCESİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -980,8 +980,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSTAJI429",
-      "name": "Sayfa2/424.06.202620:34:59LİMA",
+      "code": "STAJI429",
+      "name": "Sayfa 2/4 24.06.2026 20:34:59 LİMAN",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -991,8 +991,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERDUIM3033",
-      "name": "LİMANLAR VE TERMİNALL",
+      "code": "DUIM3033",
+      "name": "LİMANLAR VE TERMİNALLER",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1002,8 +1002,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "ULODSK0001",
-      "name": "ŞEHİR VE KÜLTÜR-İSTANB",
+      "code": "ODSK0001",
+      "name": "ŞEHİR VE KÜLTÜR-İSTANBUL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1013,8 +1013,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİDIMU3137",
-      "name": "TANKER İŞLETMECİLİ",
+      "code": "DIMU3137",
+      "name": "TANKER İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1024,8 +1024,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HİDUIM3107",
-      "name": "TÜRK DENİZCİLİK TARİ",
+      "code": "DUIM3107",
+      "name": "TÜRK DENİZCİLİK TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1037,8 +1037,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "RİDUIM4064",
-      "name": "BİLİMSEL ARAŞTIRMA TEKNİKLE",
+      "code": "DUIM4064",
+      "name": "BİLİMSEL ARAŞTIRMA TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1048,8 +1048,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IİDUIM4049",
-      "name": "BİTİRME PROJESİ",
+      "code": "DUIM4049",
+      "name": "BİTİRME PROJESİ Iİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1059,8 +1059,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "IGDUIM4049",
-      "name": "BİTİRME PROJESİ",
+      "code": "DUIM4049",
+      "name": "BİTİRME PROJESİ IG",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1070,8 +1070,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİDUIM4062",
-      "name": "DENİZ TURİZMİ VE MARİNA İŞLETMECİLİ",
+      "code": "DUIM4062",
+      "name": "DENİZ TURİZMİ VE MARİNA İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1081,8 +1081,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM4120",
-      "name": "DENİZDE GÜVENLİK-İLERİDUIM4119Uygulamalı DersZorunlu1101.510 GEMİ İŞLETMECİLİĞİ",
+      "code": "DUIM4120",
+      "name": "DENİZDE GÜVENLİK-İLERİDUIM4119Uygulamalı DersZorunlu1101.510 GEMİ İŞLETMECİLİĞİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1092,8 +1092,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIDUIM4121",
-      "name": "GEMİ MAKİNALA",
+      "code": "DUIM4121",
+      "name": "GEMİ MAKİNALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1103,8 +1103,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM4123",
-      "name": "GEMİ MANEVRASI IIDUIM4122Uygulamalı DersZorunlu1101.520 GEMİ YÖNETİMİ UYGULAMALARI",
+      "code": "DUIM4123",
+      "name": "GEMİ MANEVRASI IIDUIM4122Uygulamalı DersZorunlu1101.520 GEMİ YÖNETİMİ UYGULAMALARI II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1114,8 +1114,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İRDUIM4125",
-      "name": "GEMİ YÜK İŞLEMLERİ IIDUIM4124Uygulamalı DersZorunlu1101.520 İLERİ SEY",
+      "code": "DUIM4125",
+      "name": "GEMİ YÜK İŞLEMLERİ IIDUIM4124Uygulamalı DersZorunlu1101.520 İLERİ SEYİR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1125,8 +1125,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM4134",
-      "name": "İŞLETME İNGİLİZCESİ I",
+      "code": "DUIM4134",
+      "name": "İŞLETME İNGİLİZCESİ III",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1136,8 +1136,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM4082",
-      "name": "PERSONEL YÖNETİ",
+      "code": "DUIM4082",
+      "name": "PERSONEL YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1147,8 +1147,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM4133",
-      "name": "RİSK YÖNETİ",
+      "code": "DUIM4133",
+      "name": "RİSK YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1158,8 +1158,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM4058",
-      "name": "TEDARİK ZİNCİRİ YÖNETİ",
+      "code": "DUIM4058",
+      "name": "TEDARİK ZİNCİRİ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1169,8 +1169,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM4060",
-      "name": "TERMİNAL OPERASYONLARI VE YÖNETİ",
+      "code": "DUIM4060",
+      "name": "TERMİNAL OPERASYONLARI VE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1180,8 +1180,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİDUIM4038",
-      "name": "ULAŞTIRMA SİSTEMLERİ VE TEKNİKLE",
+      "code": "DUIM4038",
+      "name": "ULAŞTIRMA SİSTEMLERİ VE TEKNİKLERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1191,8 +1191,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KUDUIM4114",
-      "name": "ULUSLARARASI DENİZ HUKU",
+      "code": "DUIM4114",
+      "name": "ULUSLARARASI DENİZ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1202,8 +1202,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM4126",
-      "name": "ULUSLARARASI DENİZCİLİK SÖZLEŞMELERİ",
+      "code": "DUIM4126",
+      "name": "ULUSLARARASI DENİZCİLİK SÖZLEŞMELERİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1213,8 +1213,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ANDUIM4035",
-      "name": "YATIRIM VE FİNANSM",
+      "code": "DUIM4035",
+      "name": "YATIRIM VE FİNANSMAN",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1224,8 +1224,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIDUIM4036",
-      "name": "YÖNEYLEM ARAŞTIRMA",
+      "code": "DUIM4036",
+      "name": "YÖNEYLEM ARAŞTIRMASI",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1237,8 +1237,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "RÜODAK0001",
-      "name": "AFET KÜLTÜ",
+      "code": "ODAK0001",
+      "name": "AFET KÜLTÜRÜ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1248,8 +1248,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIDUIM4050",
-      "name": "BİTİRME PROJESİ",
+      "code": "DUIM4050",
+      "name": "BİTİRME PROJESİ II",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1259,8 +1259,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIDUIM4050",
-      "name": "BİTİRME PROJESİ",
+      "code": "DUIM4050",
+      "name": "BİTİRME PROJESİ II",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1270,8 +1270,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "UGDUIM3037",
-      "name": "DENİZ METEOROLOJİSİ IIDUIM4117Uygulamalı DersZorunlu2102.530 DENİZ TİCARET HUKUK",
+      "code": "DUIM3037",
+      "name": "DENİZ METEOROLOJİSİ IIDUIM4117Uygulamalı DersZorunlu2102.530 DENİZ TİCARET HUKUKUG",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1281,8 +1281,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IVDUIM4127",
-      "name": "DENİZCİLİK İNGİLİZCESİ",
+      "code": "DUIM4127",
+      "name": "DENİZCİLİK İNGİLİZCESİ IV",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1292,8 +1292,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIDUIM4043",
-      "name": "DENİZCİLİK POLİTİKALA",
+      "code": "DUIM4043",
+      "name": "DENİZCİLİK POLİTİKALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1303,8 +1303,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİDUIM4066",
-      "name": "DENİZCİLİKTE KALİTE YÖNETİ",
+      "code": "DUIM4066",
+      "name": "DENİZCİLİKTE KALİTE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1314,8 +1314,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIDUIM4129",
-      "name": "ELEKTRONİK SEYİR IIDUIM4128Uygulamalı DersZorunlu1101.520 GEMİ İNŞA",
+      "code": "DUIM4129",
+      "name": "ELEKTRONİK SEYİR IIDUIM4128Uygulamalı DersZorunlu1101.520 GEMİ İNŞA II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1325,8 +1325,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KUDUIM3030",
-      "name": "GEMİ KİRALAMA HUKU",
+      "code": "DUIM3030",
+      "name": "GEMİ KİRALAMA HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1336,8 +1336,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKDUIM4130",
-      "name": "GEMİ KİRALAMA VE BROKERL",
+      "code": "DUIM4130",
+      "name": "GEMİ KİRALAMA VE BROKERLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1347,8 +1347,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIDUIM4046",
-      "name": "GEMİ YÜK OPERASYONLA",
+      "code": "DUIM4046",
+      "name": "GEMİ YÜK OPERASYONLARI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1358,8 +1358,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "LİODID0001",
-      "name": "İŞ ETÜDÜDUIM4048Uygulamalı DersZorunlu2102.540 İŞARET Dİ",
+      "code": "ODID0001",
+      "name": "İŞ ETÜDÜDUIM4048Uygulamalı DersZorunlu2102.540 İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1369,8 +1369,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİDUIM4136",
-      "name": "KİMYASAL TANKER İŞLETMECİLİ",
+      "code": "DUIM4136",
+      "name": "KİMYASAL TANKER İŞLETMECİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1380,8 +1380,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİDUIM4045",
-      "name": "LİMAN İŞLETMELERİ YÖNETİ",
+      "code": "DUIM4045",
+      "name": "LİMAN İŞLETMELERİ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1391,8 +1391,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKDUIM3027",
-      "name": "LOJİST",
+      "code": "DUIM3027",
+      "name": "LOJİSTİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1402,8 +1402,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NUDUIM3001",
-      "name": "SEKTÖR ANALİZİDUIM4055Uygulamalı DersZorunlu1101.530 SİSTEM SİMÜLASYO",
+      "code": "DUIM3001",
+      "name": "SEKTÖR ANALİZİDUIM4055Uygulamalı DersZorunlu1101.530 SİSTEM SİMÜLASYONU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1413,8 +1413,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞIDUIM4065",
-      "name": "TEHLİKELİ YÜK TAŞIMACILI",
+      "code": "DUIM4065",
+      "name": "TEHLİKELİ YÜK TAŞIMACILIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1424,8 +1424,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİDUIM4131",
-      "name": "ULAŞTIRMA SİSTEMLE",
+      "code": "DUIM4131",
+      "name": "ULAŞTIRMA SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1435,8 +1435,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1446,8 +1446,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIDUIM4132",
-      "name": "VARDİYA STANDARTLARI I",
+      "code": "DUIM4132",
+      "name": "VARDİYA STANDARTLARI III",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1457,8 +1457,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIDUIM4017",
-      "name": "YATIRIM PLANLAMA",
+      "code": "DUIM4017",
+      "name": "YATIRIM PLANLAMASI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1468,8 +1468,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIDUIM4667",
-      "name": "YÖNEYLEM ARAŞTIRMASI UYGULAMALA",
+      "code": "DUIM4667",
+      "name": "YÖNEYLEM ARAŞTIRMASI UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1479,8 +1479,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İŞDUIM4036",
-      "name": "YÖNEYLEM ARAŞTIRMASINA GİR",
+      "code": "DUIM4036",
+      "name": "YÖNEYLEM ARAŞTIRMASINA GİRİŞ",
       "type": "Ders",
       "required": false,
       "T": 3,

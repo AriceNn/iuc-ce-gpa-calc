@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞBIMU1058",
-      "name": "BİLGİSAYAR MÜHENDİSLİĞİNE GİR",
+      "code": "BIMU1058",
+      "name": "BİLGİSAYAR MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "USBIMU1059",
-      "name": "CALCUL",
+      "code": "BIMU1059",
+      "name": "CALCULUS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "CSBIMU1017",
-      "name": "DISCRETE MATHEMATI",
+      "code": "BIMU1017",
+      "name": "DISCRETE MATHEMATICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KIBIMU1900",
-      "name": "FİZİ",
+      "code": "BIMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MSBIMU1052",
-      "name": "INTRODUCTION TO ALGORITH",
+      "code": "BIMU1052",
+      "name": "INTRODUCTION TO ALGORITHMS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KUBIMU1057",
-      "name": "BİLİŞİM ETİĞİ VE HUKU",
+      "code": "BIMU1057",
+      "name": "BİLİŞİM ETİĞİ VE HUKUKU",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIBIMU1901",
-      "name": "FİZİK",
+      "code": "BIMU1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NGBIMU1055",
-      "name": "INTRODUCTION TO PROGRAMMI",
+      "code": "BIMU1055",
+      "name": "INTRODUCTION TO PROGRAMMING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RABIMU1015",
-      "name": "LINEAR ALGEB",
+      "code": "BIMU1015",
+      "name": "LINEAR ALGEBRA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "CEBIMU1060",
-      "name": "MATHEMATICS FOR COMPUTER SCIEN",
+      "code": "BIMU1060",
+      "name": "MATHEMATICS FOR COMPUTER SCIENCE",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -238,8 +238,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "ERBIMU2058",
-      "name": "DEVRELER VE SİSTEML",
+      "code": "BIMU2058",
+      "name": "DEVRELER VE SİSTEMLER",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NSBIMU2059",
-      "name": "DIFFERENTIAL EQUATIO",
+      "code": "BIMU2059",
+      "name": "DIFFERENTIAL EQUATIONS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MIBIMU2005",
-      "name": "LOJİK DEVRE TASARI",
+      "code": "BIMU2005",
+      "name": "LOJİK DEVRE TASARIMI",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MABIMU2007",
-      "name": "NESNEYE YÖNELİK PROGRAMLA",
+      "code": "BIMU2007",
+      "name": "NESNEYE YÖNELİK PROGRAMLAMA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKBIMU2004",
-      "name": "OLASILIK TEORİSİ VE İSTATİST",
+      "code": "BIMU2004",
+      "name": "OLASILIK TEORİSİ VE İSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -337,8 +337,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIBIMU2057",
-      "name": "VERİ YAPILA",
+      "code": "BIMU2057",
+      "name": "VERİ YAPILARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "MIBIMU2060",
-      "name": "BİLGİSAYAR ORGANİZASYONU VE TASARI",
+      "code": "BIMU2060",
+      "name": "BİLGİSAYAR ORGANİZASYONU VE TASARIMI",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONBIMU2061",
-      "name": "FILE ORGANIZATI",
+      "code": "BIMU2061",
+      "name": "FILE ORGANIZATION",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ARBIMU2097",
-      "name": "FORMAL DİLLER VE OTOMATL",
+      "code": "BIMU2097",
+      "name": "FORMAL DİLLER VE OTOMATLAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -394,8 +394,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -405,8 +405,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIBIMU2062",
-      "name": "LOJİK DEVRE LABORATUVA",
+      "code": "BIMU2062",
+      "name": "LOJİK DEVRE LABORATUVARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -416,8 +416,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ERBIMU2012",
-      "name": "MİKROİŞLEMCİL",
+      "code": "BIMU2012",
+      "name": "MİKROİŞLEMCİLER",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -449,8 +449,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ESBIMU2081",
-      "name": "RANDOM AND STOCHASTIC PROCESS",
+      "code": "BIMU2081",
+      "name": "RANDOM AND STOCHASTIC PROCESSES",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -471,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ARBIMU2002",
-      "name": "SAYISAL METOTL",
+      "code": "BIMU2002",
+      "name": "SAYISAL METOTLAR",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -493,8 +493,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CEBIMU2093",
-      "name": "SOFTWARE DEVELOPMENT DESIGN AND PRACTI",
+      "code": "BIMU2093",
+      "name": "SOFTWARE DEVELOPMENT DESIGN AND PRACTICE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -504,8 +504,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JIBIMU2090",
-      "name": "STA",
+      "code": "BIMU2090",
+      "name": "STAJ I",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -515,8 +515,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIBIMU2091",
-      "name": "STAJ",
+      "code": "BIMU2091",
+      "name": "STAJ II",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -526,8 +526,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİBIMU2092",
-      "name": "VERİ BİLİ",
+      "code": "BIMU2092",
+      "name": "VERİ BİLİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -539,8 +539,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "ISBIMU3029",
-      "name": "ALGORITHM ANALYS",
+      "code": "BIMU3029",
+      "name": "ALGORITHM ANALYSIS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -550,8 +550,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MSBIMU3925",
-      "name": "ARTIFICIALINTELLIGENCEANDEXPERTSYSTE",
+      "code": "BIMU3925",
+      "name": "ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -561,8 +561,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RIBIMU3060",
-      "name": "BİLGİSAYARORGANİZASYONUVETASARIMILABORATUVA",
+      "code": "BIMU3060",
+      "name": "BİLGİSAYAR ORGANİZASYONU VE TASARIMI LABORATUVARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -572,8 +572,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSBIMU3071",
-      "name": "CLOUD COMPUTING APPLICATIO",
+      "code": "BIMU3071",
+      "name": "CLOUD COMPUTING APPLICATIONS",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -583,8 +583,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NSBIMU3066",
-      "name": "DATA COMMUNICATIO",
+      "code": "BIMU3066",
+      "name": "DATA COMMUNICATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -594,8 +594,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİBIMU3068",
-      "name": "MÜHENDİSLİK EKONOMİ",
+      "code": "BIMU3068",
+      "name": "MÜHENDİSLİK EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -605,8 +605,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MSBIMU3026",
-      "name": "OPERATING SYSTE",
+      "code": "BIMU3026",
+      "name": "OPERATING SYSTEMS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -616,8 +616,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NGBIMU3009",
-      "name": "SIGNAL PROCESSI",
+      "code": "BIMU3009",
+      "name": "SIGNAL PROCESSING",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -627,8 +627,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MABIMU3013",
-      "name": "SİSTEM PROGRAMLA",
+      "code": "BIMU3013",
+      "name": "SİSTEM PROGRAMLAMA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -638,8 +638,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ĞİBIMU3070",
-      "name": "VERİ MADENCİLİ",
+      "code": "BIMU3070",
+      "name": "VERİ MADENCİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -649,8 +649,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİBIMU3064",
-      "name": "VERİ TABANI YÖNETİM SİSTEMLE",
+      "code": "BIMU3064",
+      "name": "VERİ TABANI YÖNETİM SİSTEMLERİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -660,8 +660,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİBIMU3069",
-      "name": "YÖNETİM BİLİŞİM SİSTEMLE",
+      "code": "BIMU3069",
+      "name": "YÖNETİM BİLİŞİM SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -673,8 +673,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "RİBIMU3927",
-      "name": "BİLGİSAYAR GRAFİKLE",
+      "code": "BIMU3927",
+      "name": "BİLGİSAYAR GRAFİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -684,8 +684,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİBIMU3024",
-      "name": "BİLGİSAYAR MİMARİ",
+      "code": "BIMU3024",
+      "name": "BİLGİSAYAR MİMARİSİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -695,8 +695,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ESBIMU3031",
-      "name": "COMPUTER NETWORKS AND TECHNOLOGI",
+      "code": "BIMU3031",
+      "name": "COMPUTER NETWORKS AND TECHNOLOGIES",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -706,8 +706,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ERBIMU3928",
-      "name": "ELEKTRONİK DEVREL",
+      "code": "BIMU3928",
+      "name": "ELEKTRONİK DEVRELER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -717,8 +717,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MEBIMU3930",
-      "name": "GÖRÜNTÜ İŞLE",
+      "code": "BIMU3930",
+      "name": "GÖRÜNTÜ İŞLEME",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -728,8 +728,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MİBIMU3083",
-      "name": "İNSAN BİLGİSAYAR ETKİLEŞİ",
+      "code": "BIMU3083",
+      "name": "İNSAN BİLGİSAYAR ETKİLEŞİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -739,8 +739,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KUBIMU3924",
-      "name": "İŞ HUKU",
+      "code": "BIMU3924",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -750,8 +750,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİBIMU3904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "BIMU3904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -761,8 +761,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MIBIMU3931",
-      "name": "OYUN PROGRAMLAMA VE TASARI",
+      "code": "BIMU3931",
+      "name": "OYUN PROGRAMLAMA VE TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -772,8 +772,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU3019",
-      "name": "SOFTWARE ENGINEERI",
+      "code": "BIMU3019",
+      "name": "SOFTWARE ENGINEERING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -783,8 +783,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "TYBIMU3926",
-      "name": "SOFTWARE TESTING AND QUALI",
+      "code": "BIMU3926",
+      "name": "SOFTWARE TESTING AND QUALITY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -794,8 +794,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MABIMU3929",
-      "name": "WEB PROGRAMLA",
+      "code": "BIMU3929",
+      "name": "WEB PROGRAMLAMA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "ĞİBIMU4030",
-      "name": "BİLGİSAYAR ARİTMETİ",
+      "code": "BIMU4030",
+      "name": "BİLGİSAYAR ARİTMETİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MEBIMU4098",
-      "name": "BİLİŞİM PROJE GELİŞTİR",
+      "code": "BIMU4098",
+      "name": "BİLİŞİM PROJE GELİŞTİRME",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -829,8 +829,8 @@ export const CURRICULUM = {
       "AKTS": 10
     },
     {
-      "code": "IKBIMU4092",
-      "name": "BULANIK MANT",
+      "code": "BIMU4092",
+      "name": "BULANIK MANTIK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -840,8 +840,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MIBIMU4032",
-      "name": "DERLEYİCİ TASARI",
+      "code": "BIMU4032",
+      "name": "DERLEYİCİ TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -851,8 +851,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU4088",
-      "name": "INTRODUCTION TO MACHINE LEARNI",
+      "code": "BIMU4088",
+      "name": "INTRODUCTION TO MACHINE LEARNING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -862,8 +862,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "JİBIMU4089",
-      "name": "İNFORMASYON GÜVENLİĞİ VE KRİPTOLO",
+      "code": "BIMU4089",
+      "name": "İNFORMASYON GÜVENLİĞİ VE KRİPTOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -873,8 +873,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RIBIMU4077",
-      "name": "KABLOSUZ HABERLEŞME AĞLA",
+      "code": "BIMU4077",
+      "name": "KABLOSUZ HABERLEŞME AĞLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -884,8 +884,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU4084",
-      "name": "MOBILE PROGRAMMI",
+      "code": "BIMU4084",
+      "name": "MOBILE PROGRAMMING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -895,8 +895,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KSBIMU4091",
-      "name": "NEURAL NETWOR",
+      "code": "BIMU4091",
+      "name": "NEURAL NETWORKS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -906,8 +906,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MSBIMU4075",
-      "name": "PARALLEL AND DISTRIBUTED SYSTE",
+      "code": "BIMU4075",
+      "name": "PARALLEL AND DISTRIBUTED SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -917,8 +917,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU4099",
-      "name": "PROMPT ENGINEERI",
+      "code": "BIMU4099",
+      "name": "PROMPT ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -928,8 +928,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ESBIMU4074",
-      "name": "SCRIPTING LANGUAG",
+      "code": "BIMU4074",
+      "name": "SCRIPTING LANGUAGES",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -939,8 +939,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SIBIMU4090",
-      "name": "YÖNEYLEM ARAŞTIRMA",
+      "code": "BIMU4090",
+      "name": "YÖNEYLEM ARAŞTIRMASI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -952,8 +952,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "ISBIMU4037",
-      "name": "ADVANCED ALGORITHM ANALYS",
+      "code": "BIMU4037",
+      "name": "ADVANCED ALGORITHM ANALYSIS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -963,8 +963,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİBIMU4100",
-      "name": "AĞ İLETİŞİM TEKNOLOJİLE",
+      "code": "BIMU4100",
+      "name": "AĞ İLETİŞİM TEKNOLOJİLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -974,8 +974,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKBIMU4093",
-      "name": "BİLGİSAYAR AĞLARINDA GÜVENL",
+      "code": "BIMU4093",
+      "name": "BİLGİSAYAR AĞLARINDA GÜVENLİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -985,8 +985,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİBIMU4097",
-      "name": "BİTİRME PROJE",
+      "code": "BIMU4097",
+      "name": "BİTİRME PROJESİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -996,8 +996,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "RİBIMU4087",
-      "name": "FİNANSTA BİLİŞİM TEKNOLOJİLE",
+      "code": "BIMU4087",
+      "name": "FİNANSTA BİLİŞİM TEKNOLOJİLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1007,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RIBIMU4094",
-      "name": "GÖMÜLÜ SİSTEMLER VE UYGULAMLA",
+      "code": "BIMU4094",
+      "name": "GÖMÜLÜ SİSTEMLER VE UYGULAMLARI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1018,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU4041",
-      "name": "IMAGE PROCESSI",
+      "code": "BIMU4041",
+      "name": "IMAGE PROCESSING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1029,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "DSBIMU4078",
-      "name": "INFORMATIONTECHNOLOGYMANAGEMENTANDSTANDAR",
+      "code": "BIMU4078",
+      "name": "INFORMATION TECHNOLOGY MANAGEMENT AND STANDARDS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1040,8 +1040,19 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "GNBIMU4095",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 OBJECT ORIENTED ANALYSIS AND DESI",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "BIMU4095",
+      "name": "OBJECT ORIENTED ANALYSIS AND DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1051,8 +1062,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KSBIMU4042",
-      "name": "SPECIAL TOPICS ON COMPUTER NETWOR",
+      "code": "BIMU4042",
+      "name": "SPECIAL TOPICS ON COMPUTER NETWORKS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1062,8 +1073,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NSBIMU4043",
-      "name": "SYSTEM MODELING AND SIMULATIO",
+      "code": "BIMU4043",
+      "name": "SYSTEM MODELING AND SIMULATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1073,8 +1084,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKMUHG0001",
-      "name": "Sayfa 2/3 24.06.2026 20:34:27 UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "Sayfa 2/3 24.06.2026 20:34:27 UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1084,8 +1095,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "GNBIMU4044",
-      "name": "VLSI DESI",
+      "code": "BIMU4044",
+      "name": "VLSI DESIGN",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1095,8 +1106,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGBIMU4085",
-      "name": "WEB ENGINEERI",
+      "code": "BIMU4085",
+      "name": "WEB ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,

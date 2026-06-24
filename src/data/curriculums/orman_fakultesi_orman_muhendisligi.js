@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,19 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SODCOS001",
-      "name": "COMMUNICATION SKILL",
-      "type": "Ortak Ders",
-      "required": false,
-      "T": 2,
-      "U": 0,
-      "L": 0,
-      "TK": 2,
-      "AKTS": 2
-    },
-    {
-      "code": "EODFAI001",
-      "name": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENC",
+      "code": "DCOS001",
+      "name": "COMMUNICATION SKILLSO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -47,8 +36,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKORFA2020",
-      "name": "GENEL BOTAN",
+      "code": "DFAI001",
+      "name": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENCEO",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "ORFA2020",
+      "name": "GENEL BOTANİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RYORFA2005",
-      "name": "GENERAL CHEMIST",
+      "code": "ORFA2005",
+      "name": "GENERAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SIORFA2003",
-      "name": "GENERALPHYSIC",
+      "code": "ORFA2003",
+      "name": "GENERAL PHYSICS I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "SIORFA2001",
-      "name": "MATHEMATIC",
+      "code": "ORFA2001",
+      "name": "MATHEMATICS I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İŞORMU1162",
-      "name": "ORMAN MÜHENDİSLİĞİNE GİR",
+      "code": "ORMU1162",
+      "name": "ORMAN MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İMORMU2006",
-      "name": "TEKNİK RES",
+      "code": "ORMU2006",
+      "name": "TEKNİK RESİM",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -135,8 +135,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIAİYÖ0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "AİYÖ0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -146,8 +146,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İITDYÖ0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "ITDYÖ0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IMORMU2104",
-      "name": "BİLGİSAYAR DESTEKLİ TASAR",
+      "code": "ORMU2104",
+      "name": "BİLGİSAYAR DESTEKLİ TASARIM",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NSORFA2006",
-      "name": "DIFFERENTIAL EQUATIO",
+      "code": "ORFA2006",
+      "name": "DIFFERENTIAL EQUATIONS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIORFA2004",
-      "name": "GENERAL PHYSICS",
+      "code": "ORFA2004",
+      "name": "GENERAL PHYSICS II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYORMU1176",
-      "name": "GEOLO",
+      "code": "ORMU1176",
+      "name": "GEOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RYORFA2008",
-      "name": "GEOMET",
+      "code": "ORFA2008",
+      "name": "GEOMETRY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -236,8 +236,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ARORMU4130",
-      "name": "İKLİM DEĞİŞİKLİĞİ VE ORMANL",
+      "code": "ORMU4130",
+      "name": "İKLİM DEĞİŞİKLİĞİ VE ORMANLAR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -247,8 +247,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RAORFA2007",
-      "name": "LINEAR ALGEB",
+      "code": "ORFA2007",
+      "name": "LINEAR ALGEBRA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -258,8 +258,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIORFA2002",
-      "name": "MATHEMATICS",
+      "code": "ORFA2002",
+      "name": "MATHEMATICS II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -269,8 +269,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RYORMU1178",
-      "name": "METEOROLOGY AND CLİMATOLOGYORMU1163DersZorunlu1101.520 ORGANIC CHEMIST",
+      "code": "ORMU1178",
+      "name": "METEOROLOGY AND CLİMATOLOGYORMU1163DersZorunlu1101.520 ORGANIC CHEMISTRY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -280,8 +280,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİORMU1161",
-      "name": "ORMANCILIK TERMİNOLOJİ",
+      "code": "ORMU1161",
+      "name": "ORMANCILIK TERMİNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -291,8 +291,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MIORMU1058",
-      "name": "TEMEL BİLGİ TEKNOLOJİSİ KULLANI",
+      "code": "ORMU1058",
+      "name": "TEMEL BİLGİ TEKNOLOJİSİ KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -302,8 +302,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -313,8 +313,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIAİYÖ0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "AİYÖ0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -324,8 +324,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IITDYÖ0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "ITDYÖ0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -335,8 +335,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİORMU1153",
-      "name": "ZOOLO",
+      "code": "ORMU1153",
+      "name": "ZOOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -348,8 +348,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "NGORFA2015",
-      "name": "ACCOUNTI",
+      "code": "ORFA2015",
+      "name": "ACCOUNTING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -359,8 +359,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU2040",
-      "name": "AĞAÇ FİZYOLOJİ",
+      "code": "ORMU2040",
+      "name": "AĞAÇ FİZYOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -370,8 +370,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORFA1016",
-      "name": "BİLGİSAYAR YAZILIM UYGULAMALARIORMU4057DersZorunlu1101.520 DOĞA FELSEFE",
+      "code": "ORFA1016",
+      "name": "BİLGİSAYAR YAZILIM UYGULAMALARIORMU4057DersZorunlu1101.520 DOĞA FELSEFESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -381,8 +381,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSORMU2178",
-      "name": "ECONOMI",
+      "code": "ORMU2178",
+      "name": "ECONOMICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -392,8 +392,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİORMU2096",
-      "name": "GENEL EKOLO",
+      "code": "ORMU2096",
+      "name": "GENEL EKOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -403,8 +403,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYORFA2010",
-      "name": "GENERAL ECOLO",
+      "code": "ORFA2010",
+      "name": "GENERAL ECOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -425,8 +425,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERORMU1054",
-      "name": "İSTATİSTİK YÖNTEML",
+      "code": "ORMU1054",
+      "name": "İSTATİSTİK YÖNTEMLER",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -436,8 +436,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İIORFA1012",
-      "name": "İŞSAĞLIĞIVEGÜVENLİĞ",
+      "code": "ORFA1012",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ I",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -447,8 +447,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MAORMU2158",
-      "name": "KAYNAK TARAMA VE RAPOR YAZ",
+      "code": "ORMU2158",
+      "name": "KAYNAK TARAMA VE RAPOR YAZMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -458,8 +458,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU2097",
-      "name": "Sayfa 1/4 24.06.2026 20:37:41 ORMAN EKOSİSTEMLERİ BİLGİ",
+      "code": "ORMU2097",
+      "name": "Sayfa 1/4 24.06.2026 20:37:41 ORMAN EKOSİSTEMLERİ BİLGİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -469,8 +469,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIORMU2159",
-      "name": "ORMAN ÜRÜNLERİ KİMYA",
+      "code": "ORMU2159",
+      "name": "ORMAN ÜRÜNLERİ KİMYASI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -480,8 +480,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RÜORMU2098",
-      "name": "ORMANCILIK KÜLTÜ",
+      "code": "ORMU2098",
+      "name": "ORMANCILIK KÜLTÜRÜ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -491,8 +491,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "HİORMU2012",
-      "name": "ORMANCILIK TARİ",
+      "code": "ORMU2012",
+      "name": "ORMANCILIK TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -502,8 +502,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU2007",
-      "name": "ORMANCILIKTA İNŞAAT BİLGİ",
+      "code": "ORMU2007",
+      "name": "ORMANCILIKTA İNŞAAT BİLGİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -513,8 +513,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİORMU3049",
-      "name": "ORMANİÇİ SU ÜRÜNLE",
+      "code": "ORMU3049",
+      "name": "ORMANİÇİ SU ÜRÜNLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -524,8 +524,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NSORMU2182",
-      "name": "PUBLIC RELATIO",
+      "code": "ORMU2182",
+      "name": "PUBLIC RELATIONS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -535,8 +535,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU3051",
-      "name": "SOIL SCIENCEORMU2177DersZorunlu2102.550 YABAN HAYATI BİLGİ",
+      "code": "ORMU3051",
+      "name": "SOIL SCIENCEORMU2177DersZorunlu2102.550 YABAN HAYATI BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -548,8 +548,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "AEORMU2067",
-      "name": "ANGIOSPERM",
+      "code": "ORMU2067",
+      "name": "ANGIOSPERMAE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -559,8 +559,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİORMU2153",
-      "name": "AVCILIK VE AVLAK YÖNETİ",
+      "code": "ORMU2153",
+      "name": "AVCILIK VE AVLAK YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -570,8 +570,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MAORMU2181",
-      "name": "BİTKİ KORU",
+      "code": "ORMU2181",
+      "name": "BİTKİ KORUMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -581,8 +581,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKORMU2103",
-      "name": "BİTKİSEL BİYOÇEŞİTLİL",
+      "code": "ORMU2103",
+      "name": "BİTKİSEL BİYOÇEŞİTLİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -592,8 +592,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞIORFA1006",
-      "name": "DOĞA FOTOĞRAFÇILI",
+      "code": "ORFA1006",
+      "name": "DOĞA FOTOĞRAFÇILIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -603,8 +603,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİORMU2105",
-      "name": "EKOFİZYOLO",
+      "code": "ORMU2105",
+      "name": "EKOFİZYOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -614,8 +614,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİORMU2047",
-      "name": "FİTOPATOLO",
+      "code": "ORMU2047",
+      "name": "FİTOPATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -625,8 +625,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIORMU2099",
-      "name": "FOREST ECOLOGYORMU2179DersZorunlu2102.540 GENEL HUKUK ESASLA",
+      "code": "ORMU2099",
+      "name": "FOREST ECOLOGYORMU2179DersZorunlu2102.540 GENEL HUKUK ESASLARI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -636,8 +636,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AWORMU2175",
-      "name": "INTERNATIONALENVIRONMENTALANDFORESTL",
+      "code": "ORMU2175",
+      "name": "INTERNATIONAL ENVIRONMENTAL AND FOREST LAW",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -647,8 +647,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIORFA1013",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
+      "code": "ORFA1013",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ II",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -658,8 +658,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MAODKP0101",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0101",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -669,8 +669,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİORMU2016",
-      "name": "MÜHENDİSLİK MEKANİ",
+      "code": "ORMU2016",
+      "name": "MÜHENDİSLİK MEKANİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -680,8 +680,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU3149",
-      "name": "ORMANENTOMOLOJİSİORMU2048DersZorunlu2102.530ORMANCILIKUYGULAMALARININBİLGİSAYARORTAMINDAPROJELENDİRİLME",
+      "code": "ORMU3149",
+      "name": "ORMAN ENTOMOLOJİSİORMU2048DersZorunlu2102.530 ORMANCILIK UYGULAMALARININ BİLGİSAYAR ORTAMINDA PROJELENDİRİLMESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -691,8 +691,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERORMU3156",
-      "name": "OTSU BİTKİL",
+      "code": "ORMU3156",
+      "name": "OTSU BİTKİLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -702,8 +702,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİORMU2034",
-      "name": "ÖLÇME BİLGİ",
+      "code": "ORMU2034",
+      "name": "ÖLÇME BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -713,8 +713,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JIORMU2100",
-      "name": "STA",
+      "code": "ORMU2100",
+      "name": "STAJ I",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -724,8 +724,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MIORMU4025",
-      "name": "SULAMA SİSTEMİ TASARI",
+      "code": "ORMU4025",
+      "name": "SULAMA SİSTEMİ TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -735,8 +735,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "TEORFA2009",
-      "name": "TREE RINGS AND CLIMA",
+      "code": "ORFA2009",
+      "name": "TREE RINGS AND CLIMATE",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -748,8 +748,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "SİORMU3070",
-      "name": "AĞAÇ MALZEME TEKNOLOJİ",
+      "code": "ORMU3070",
+      "name": "AĞAÇ MALZEME TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -759,8 +759,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "HIORMU4008",
-      "name": "BİTKİ GENETİĞİ VE ISLA",
+      "code": "ORMU4008",
+      "name": "BİTKİ GENETİĞİ VE ISLAHI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -770,8 +770,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU4032",
-      "name": "COĞRAFİ BİLGİ SİSTEMLE",
+      "code": "ORMU4032",
+      "name": "COĞRAFİ BİLGİ SİSTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -781,8 +781,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİORMU3137",
-      "name": "DENDROMET",
+      "code": "ORMU3137",
+      "name": "DENDROMETRİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -792,8 +792,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİORFA1014",
-      "name": "EKOLOJİK RESTORASYONUN TEMELLE",
+      "code": "ORFA1014",
+      "name": "EKOLOJİK RESTORASYONUN TEMELLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -803,8 +803,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MAORMU3030",
-      "name": "FOTO YORUMLAMA VE UZAKTAN ALGILA",
+      "code": "ORMU3030",
+      "name": "FOTO YORUMLAMA VE UZAKTAN ALGILAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -814,8 +814,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONORMU3181",
-      "name": "FUNDAMENTALS OF ECOLOGICAL RESTORATI",
+      "code": "ORMU3181",
+      "name": "FUNDAMENTALS OF ECOLOGICAL RESTORATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -825,8 +825,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "IMORFA1011",
-      "name": "HERKES İÇİN TASAR",
+      "code": "ORFA1011",
+      "name": "HERKES İÇİN TASARIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -836,8 +836,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ERORMU4045",
-      "name": "KAVAK VE HIZLI GELİŞEN TÜRL",
+      "code": "ORMU4045",
+      "name": "KAVAK VE HIZLI GELİŞEN TÜRLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -847,8 +847,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ĞİORMU3154",
-      "name": "MESLEK ETİ",
+      "code": "ORMU3154",
+      "name": "MESLEK ETİĞİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -858,8 +858,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ODORFA2012",
-      "name": "NON - DESTRUCTIVE EVALUATION OF WO",
+      "code": "ORFA2012",
+      "name": "NON - DESTRUCTIVE EVALUATION OF WOOD",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -869,8 +869,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RYORFA2019",
-      "name": "NON - WOOD FOREST PRODUCTS INDUST",
+      "code": "ORFA2019",
+      "name": "NON - WOOD FOREST PRODUCTS INDUSTRY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -880,8 +880,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "SİORFA1020",
-      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ ENDÜSTRİ",
+      "code": "ORFA1020",
+      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ ENDÜSTRİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -891,8 +891,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU3112",
-      "name": "ORMAN ÜRÜNLERİ ENERJİ İLİŞKİLE",
+      "code": "ORMU3112",
+      "name": "ORMAN ÜRÜNLERİ ENERJİ İLİŞKİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -902,8 +902,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RIORMU3017",
-      "name": "ORMAN YOLLA",
+      "code": "ORMU3017",
+      "name": "ORMAN YOLLARI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -913,8 +913,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "KUORMU4144",
-      "name": "ORMANCILIK HUKU",
+      "code": "ORMU4144",
+      "name": "ORMANCILIK HUKUKU",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -924,8 +924,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIORMU3115",
-      "name": "ORMANCILIKTA İHALE ESASLA",
+      "code": "ORMU3115",
+      "name": "ORMANCILIKTA İHALE ESASLARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -935,8 +935,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MIORMU3110",
-      "name": "ORMANCILIKTA SANAT YAPILARI VE TASARI",
+      "code": "ORMU3110",
+      "name": "ORMANCILIKTA SANAT YAPILARI VE TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -946,8 +946,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU3107",
-      "name": "ORMANDADOĞAKORUMANINBİYOLOJİKTEMELLE",
+      "code": "ORMU3107",
+      "name": "ORMANDA DOĞA KORUMANIN BİYOLOJİK TEMELLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -957,8 +957,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ESORMU3171",
-      "name": "POPLAR AND FAST GROWING SPECI",
+      "code": "ORMU3171",
+      "name": "POPLAR AND FAST GROWING SPECIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -968,8 +968,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ONORMU3911",
-      "name": "SİLVİKÜLTÜRÜN BİYOLOJİK TEMELLERİORMU3136DersZorunlu2102.530 SOIL CONSERVATI",
+      "code": "ORMU3911",
+      "name": "SİLVİKÜLTÜRÜN BİYOLOJİK TEMELLERİORMU3136DersZorunlu2102.530 SOIL CONSERVATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -979,8 +979,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "KUORFA1019",
-      "name": "TİCARET HUKU",
+      "code": "ORFA1019",
+      "name": "TİCARET HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -992,8 +992,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "SİORMU4039",
-      "name": "BİTKİ BESLENME",
+      "code": "ORMU4039",
+      "name": "BİTKİ BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1003,8 +1003,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "SİORMU2106",
-      "name": "BİTKİ SOSYOLOJİ",
+      "code": "ORMU2106",
+      "name": "BİTKİ SOSYOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1014,8 +1014,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MSORMU3176",
-      "name": "ENVIRONMENTAL PROBLE",
+      "code": "ORMU3176",
+      "name": "ENVIRONMENTAL PROBLEMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1025,8 +1025,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "SİORMU2101",
-      "name": "HARİTA BİLGİ",
+      "code": "ORMU2101",
+      "name": "HARİTA BİLGİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1036,8 +1036,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RIORMU3111",
-      "name": "İSTATİSTİK UYGULAMALA",
+      "code": "ORMU3111",
+      "name": "İSTATİSTİK UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1047,8 +1047,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ÜRORFA1015",
-      "name": "KENTSEL ARBORİKÜLT",
+      "code": "ORFA1015",
+      "name": "KENTSEL ARBORİKÜLTÜR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1058,8 +1058,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MEORMU3155",
-      "name": "MEKANSAL VERİ ANALİZİ VE MODELLE",
+      "code": "ORMU3155",
+      "name": "MEKANSAL VERİ ANALİZİ VE MODELLEME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1069,8 +1069,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "KUORMU3114",
-      "name": "MESLEK HUKU",
+      "code": "ORMU3114",
+      "name": "MESLEK HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1080,8 +1080,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ASORMU3177",
-      "name": "NATURE CONSERVATION AND PROTECTED ARE",
+      "code": "ORMU3177",
+      "name": "NATURE CONSERVATION AND PROTECTED AREAS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1091,8 +1091,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MIORMU2102",
-      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ BİTKİ TANI",
+      "code": "ORMU2102",
+      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ BİTKİ TANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1102,8 +1102,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ERORMU3113",
-      "name": "Sayfa 2/4 24.06.2026 20:37:41 ORMAN ALTI ODUNSU BİTKİL",
+      "code": "ORMU3113",
+      "name": "Sayfa 2/4 24.06.2026 20:37:41 ORMAN ALTI ODUNSU BİTKİLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1113,8 +1113,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "SİORMU3036",
-      "name": "ORMAN HASILAT BİLGİ",
+      "code": "ORMU3036",
+      "name": "ORMAN HASILAT BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1124,8 +1124,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİORMU3138",
-      "name": "ORMAN TRANSPORT TEKNİ",
+      "code": "ORMU3138",
+      "name": "ORMAN TRANSPORT TEKNİĞİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1135,8 +1135,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MAORMU3069",
-      "name": "ORMAN ÜRÜNLERİNDEN FAYDALAN",
+      "code": "ORMU3069",
+      "name": "ORMAN ÜRÜNLERİNDEN FAYDALANMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1146,8 +1146,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIORMU3001",
-      "name": "ORMANCILIK POLİTİKA",
+      "code": "ORMU3001",
+      "name": "ORMANCILIK POLİTİKASI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1157,8 +1157,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MEORMU4128",
-      "name": "ORMANCILIKTA MODELLE",
+      "code": "ORMU4128",
+      "name": "ORMANCILIKTA MODELLEME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1168,8 +1168,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "MİORMU4061",
-      "name": "PROJE YÖNETİ",
+      "code": "ORMU4061",
+      "name": "PROJE YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1179,8 +1179,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "LUORMU3005",
-      "name": "SEL VE ÇIĞ KONTRO",
+      "code": "ORMU3005",
+      "name": "SEL VE ÇIĞ KONTROLU",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1190,8 +1190,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİORMU3073",
-      "name": "SİLVİKÜLTÜR TEKNİ",
+      "code": "ORMU3073",
+      "name": "SİLVİKÜLTÜR TEKNİĞİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1201,8 +1201,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIORMU3147",
-      "name": "STAJ",
+      "code": "ORMU3147",
+      "name": "STAJ II",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -1212,8 +1212,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MIORMU3143",
-      "name": "SÜS BİTKİLERİ KULLANI",
+      "code": "ORMU3143",
+      "name": "SÜS BİTKİLERİ KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1223,8 +1223,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİORMU4052",
-      "name": "YABAN HAYVANLARI ÜRETİM TEKNİKLE",
+      "code": "ORMU4052",
+      "name": "YABAN HAYVANLARI ÜRETİM TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1234,8 +1234,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİORMU4029",
-      "name": "YABAN HAYVANLARI YEM BİTKİLE",
+      "code": "ORMU4029",
+      "name": "YABAN HAYVANLARI YEM BİTKİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1247,8 +1247,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "NUORMU4014",
-      "name": "AÇIKHAVA REKREASYO",
+      "code": "ORMU4014",
+      "name": "AÇIKHAVA REKREASYONU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1258,8 +1258,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "KUORMU4010",
-      "name": "AV VE YABAN HAYATI HUKU",
+      "code": "ORMU4010",
+      "name": "AV VE YABAN HAYATI HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1269,8 +1269,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ESORFA2013",
-      "name": "BIOCOMPOSIT",
+      "code": "ORFA2013",
+      "name": "BIOCOMPOSITES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1280,8 +1280,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "KUORMU4120",
-      "name": "ÇEVRE VE SU HUKU",
+      "code": "ORMU4120",
+      "name": "ÇEVRE VE SU HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1291,8 +1291,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU3109",
-      "name": "FOTOGRAMET",
+      "code": "ORMU3109",
+      "name": "FOTOGRAMETRİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1302,8 +1302,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "NGORMU4167",
-      "name": "FOUNDATIONS OF FOREST PLANNI",
+      "code": "ORMU4167",
+      "name": "FOUNDATIONS OF FOREST PLANNING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1313,8 +1313,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞIORMU4121",
-      "name": "KENT ORMANCILI",
+      "code": "ORMU4121",
+      "name": "KENT ORMANCILIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1324,8 +1324,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MIORFA1009",
-      "name": "MÜHENDİSLİK TASARI",
+      "code": "ORFA1009",
+      "name": "MÜHENDİSLİK TASARIMI",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1335,8 +1335,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİORMU4127",
-      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ EKONOMİ",
+      "code": "ORMU4127",
+      "name": "ODUN DIŞI ORMAN ÜRÜNLERİ EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1346,8 +1346,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU4023",
-      "name": "ORMAN KAYNAKLARI ENVANTE",
+      "code": "ORMU4023",
+      "name": "ORMAN KAYNAKLARI ENVANTERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1357,8 +1357,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MAORMU4050",
-      "name": "ORMAN KORU",
+      "code": "ORMU4050",
+      "name": "ORMAN KORUMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1368,8 +1368,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİORMU4068",
-      "name": "ORMANCILIK İŞ BİLGİ",
+      "code": "ORMU4068",
+      "name": "ORMANCILIK İŞ BİLGİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1379,8 +1379,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "SİORMU4011",
-      "name": "ORMANCILIK İŞLETME EKONOMİSİORMU4059DersZorunlu2102.540 ORMANCILIK YÖNETİM BİLGİ",
+      "code": "ORMU4011",
+      "name": "ORMANCILIK İŞLETME EKONOMİSİORMU4059DersZorunlu2102.540 ORMANCILIK YÖNETİM BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1390,8 +1390,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIORMU4022",
-      "name": "ORMANCILIKTA YÖNEYLEM ARAŞTIRMA",
+      "code": "ORMU4022",
+      "name": "ORMANCILIKTA YÖNEYLEM ARAŞTIRMASI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1401,8 +1401,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "SİORMU4071",
-      "name": "PARK-BAHÇE VE PEYZAJ MİMARİ",
+      "code": "ORMU4071",
+      "name": "PARK-BAHÇE VE PEYZAJ MİMARİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1412,8 +1412,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU4033",
-      "name": "SAYISAL ARAZİ MODELLE",
+      "code": "ORMU4033",
+      "name": "SAYISAL ARAZİ MODELLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1423,8 +1423,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "IKORMU4161",
-      "name": "SOSYAL ORMANCIL",
+      "code": "ORMU4161",
+      "name": "SOSYAL ORMANCILIK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1434,8 +1434,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RYORMU4162",
-      "name": "URBAN FOREST",
+      "code": "ORMU4162",
+      "name": "URBAN FORESTRY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1445,8 +1445,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "HIORMU2173",
-      "name": "VOCATIONALENGLIS",
+      "code": "ORMU2173",
+      "name": "VOCATIONAL ENGLISH I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1456,8 +1456,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ONORFA2014",
-      "name": "WOOD CONSERVATI",
+      "code": "ORFA2014",
+      "name": "WOOD CONSERVATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1467,8 +1467,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİORMU4122",
-      "name": "YABAN HAYATI ENVANTE",
+      "code": "ORMU4122",
+      "name": "YABAN HAYATI ENVANTERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1480,8 +1480,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "ZİORMU4123",
-      "name": "AR-GE VE İNOVASYONORFA1008DersSeçmeli1101.5522 BİLİMSEL VE TEKNİK GE",
+      "code": "ORMU4123",
+      "name": "AR-GE VE İNOVASYONORFA1008DersSeçmeli1101.5522 BİLİMSEL VE TEKNİK GEZİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1491,8 +1491,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MIORMU4021",
-      "name": "BİYOTEKNİK YAPILAR VE TASARI",
+      "code": "ORMU4021",
+      "name": "BİYOTEKNİK YAPILAR VE TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1502,8 +1502,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "RIORMU4077",
-      "name": "ÇEVRE SORUNLA",
+      "code": "ORMU4077",
+      "name": "ÇEVRE SORUNLARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1513,8 +1513,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "ESORFA2011",
-      "name": "DECISION MAKING TECHNIQU",
+      "code": "ORFA2011",
+      "name": "DECISION MAKING TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1524,8 +1524,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "ĞİORMU4044",
-      "name": "FİDANLIK VE AĞAÇLANDIRMA TEKNİ",
+      "code": "ORMU4044",
+      "name": "FİDANLIK VE AĞAÇLANDIRMA TEKNİĞİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1535,8 +1535,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGORMU4170",
-      "name": "FOREST PLANNI",
+      "code": "ORMU4170",
+      "name": "FOREST PLANNING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1546,8 +1546,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MEORMU4028",
-      "name": "HAVZA ANALİZİ VE DEĞERLENDİR",
+      "code": "ORMU4028",
+      "name": "HAVZA ANALİZİ VE DEĞERLENDİRME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1557,8 +1557,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "ĞIORMU4125",
-      "name": "KURAK BÖLGE ORMANCILI",
+      "code": "ORMU4125",
+      "name": "KURAK BÖLGE ORMANCILIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1568,8 +1568,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "VİORFA1010",
-      "name": "MESLEKİ UYGULAMA VE BİTİRME ÖDE",
+      "code": "ORFA1010",
+      "name": "MESLEKİ UYGULAMA VE BİTİRME ÖDEVİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1579,8 +1579,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "KUORMU4124",
-      "name": "ORMAN İŞLETME VE İDARE HUKU",
+      "code": "ORMU4124",
+      "name": "ORMAN İŞLETME VE İDARE HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1590,8 +1590,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "SİORMU4062",
-      "name": "ORMAN KAYNAKLARI EKONOMİ",
+      "code": "ORMU4062",
+      "name": "ORMAN KAYNAKLARI EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1601,8 +1601,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "RIORMU4004",
-      "name": "ORMAN SUÇLA",
+      "code": "ORMU4004",
+      "name": "ORMAN SUÇLARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1612,8 +1612,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "MEORMU4119",
-      "name": "ORMANCILIKTA DEĞER BELİRLE",
+      "code": "ORMU4119",
+      "name": "ORMANCILIKTA DEĞER BELİRLEME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1623,8 +1623,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "MAORMU3060",
-      "name": "PAZARLA",
+      "code": "ORMU3060",
+      "name": "PAZARLAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1634,8 +1634,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NTORMU4168",
-      "name": "RANGE MANAGEME",
+      "code": "ORMU4168",
+      "name": "RANGE MANAGEMENT",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1645,8 +1645,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TSORMU3175",
-      "name": "UNDERSTORY PLAN",
+      "code": "ORMU3175",
+      "name": "UNDERSTORY PLANTS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1656,8 +1656,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "IIORMU4165",
-      "name": "UYGULAMALI GİRİŞİMCİLİKORFA1007DersSeçmeli1101.5522 VOCATIONAL ENGLISH",
+      "code": "ORMU4165",
+      "name": "UYGULAMALI GİRİŞİMCİLİKORFA1007DersSeçmeli1101.5522 VOCATIONAL ENGLISH II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1667,8 +1667,8 @@ export const CURRICULUM = {
       "AKTS": 32
     },
     {
-      "code": "NTORMU4169",
-      "name": "WATERSHED MANAGEME",
+      "code": "ORMU4169",
+      "name": "WATERSHED MANAGEMENT",
       "type": "Ders",
       "required": true,
       "T": 2,

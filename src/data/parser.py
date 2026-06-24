@@ -99,14 +99,56 @@ def parse_markdown(file_path):
         current_text = current_text.strip()
         current_text = re.sub(r'\s+', ' ', current_text)
         
-        loose_text = current_text.replace(' ', '')
-        match = re.search(r'([A-ZÇĞİÖŞÜ]{3,6}\d{3,4})(Ders|OrtakDers|UygulamalıDers|Staj|HazirlikDersi|FormasyonDersi|İşletmedeMeslekiEğitim|MeslekiEğitim)(Zorunlu|Seçmeli)(\d{5,8})$', loose_text)
+        KNOWN_PREFIXES = [
+            "PFOD", "VTIN", "VTRN", "ORMU", "CEMI", "INMU", "DUIM", "MKMU", "PHRM", "MEMM", "CTFT", "CTFI", 
+            "EBEK", "KIMY", "BIMU", "HMSR", "ELMU", "YUAI", "DNT", "ENMU", "ODAI", "MAMU", "JEMU", "IHMS", 
+            "ODTD", "ODGS", "MUHG", "PREP", "ODKP", "JFMU", "ODBSK", "MUHORT", "KAMP", "AİYÖ", "ITDYÖ", 
+            "TDYÖ", "İODBİB", "STAJI", "DIMU", "ODYD", "ORFA", "CEMU", "DTDI", "ODBE", "TING", "TDII", "RYII", 
+            "DCOS", "SING", "FITR", "ODSK", "AING", "YAII", "ODAK", "IENM", "ODCP", "DFAI", "SHII", "DBYZ", 
+            "IDOA", "MYAI", "ODID", "CSII", "ISHI", "ODYO"
+        ]
+        
+        match = re.search(r'^(.*?)(\d{2,4})\s*(Ders|Ortak\s*Ders|Uygulamalı\s*Ders|Staj|Hazirlik\s*Dersi|Formasyon\s*Dersi|İşletmede\s*Mesleki\s*Eğitim|Mesleki\s*Eğitim)\s*(Zorunlu|Seçmeli)\s*(\d{5,8})$', current_text)
         
         if match:
-            code = match.group(1)
-            type_loose = match.group(2)
-            req = match.group(3)
-            nums = match.group(4)
+            group1 = match.group(1).strip()
+            group2 = match.group(2)
+            type_loose = match.group(3).replace(' ', '')
+            req = match.group(4)
+            nums = match.group(5)
+            
+            # Extract name and code_letters from group1
+            words = group1.split()
+            if words:
+                last_word = words[-1]
+                code_letters = ""
+                name_suffix = last_word
+                
+                for pref in KNOWN_PREFIXES:
+                    if last_word.endswith(pref):
+                        name_suffix = last_word[:-len(pref)]
+                        code_letters = pref
+                        break
+                
+                if not code_letters:
+                    # Fallback if no known prefix
+                    if len(last_word) >= 4 and last_word[-4:].isupper() and last_word[-4:].isalpha():
+                        name_suffix = last_word[:-4]
+                        code_letters = last_word[-4:]
+                    else:
+                        name_suffix = last_word
+                        code_letters = ""
+                        
+                if name_suffix:
+                    words[-1] = name_suffix
+                    name = " ".join(words)
+                else:
+                    name = " ".join(words[:-1])
+            else:
+                name = ""
+                code_letters = ""
+                
+            code = code_letters + group2
             
             # Map type to string with spaces
             type_map = {
@@ -115,19 +157,6 @@ def parse_markdown(file_path):
                 'İşletmedeMeslekiEğitim': 'Mesleki Eğitim', 'MeslekiEğitim': 'Mesleki Eğitim'
             }
             type_ = type_map.get(type_loose, type_loose)
-            
-            code_idx = current_text.find(code)
-            if code_idx != -1:
-                name = current_text[:code_idx].strip()
-            else:
-                # If code has missing spaces that were originally there but current_text lacks it,
-                # we just use a fallback splitting strategy
-                code_loose_idx = loose_text.find(code)
-                name_part = loose_text[:code_loose_idx]
-                name = name_part # very rough fallback, ideally code is in current_text
-            
-            # Fix if the parser merged something like 'TÜRK DİLİ IODTD0001' into 'TÜRK DİLİ I'
-            # The find(code) works correctly because 'ODTD0001' is in 'TÜRK DİLİ IODTD0001'.
             
             t, u, l, tk, akts, grup = parse_credits(nums)
             

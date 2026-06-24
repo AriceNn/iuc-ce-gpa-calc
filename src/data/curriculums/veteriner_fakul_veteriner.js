@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "1": [
     {
-      "code": "İIVTRN1135",
-      "name": "ANATOM",
+      "code": "VTRN1135",
+      "name": "ANATOMİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -12,8 +12,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -23,8 +23,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİVTRN1200",
-      "name": "BİLGİ OKURYAZARLIĞI VE VERİ YÖNETİ",
+      "code": "VTRN1200",
+      "name": "BİLGİ OKURYAZARLIĞI VE VERİ YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -34,8 +34,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN1139",
-      "name": "BİYOMET",
+      "code": "VTRN1139",
+      "name": "BİYOMETRİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -45,8 +45,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIVTRN1201",
-      "name": "DİJİTALTEKNOLOJİLERVEYAPAYZEKA'NINVETERİNERHEKİMLİKEĞİTİMİNDEUYGULAMALA",
+      "code": "VTRN1201",
+      "name": "DİJİTAL TEKNOLOJİLER VE YAPAY ZEKA'NIN VETERİNER HEKİMLİK EĞİTİMİNDE UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -56,8 +56,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKVTRN1140",
-      "name": "GENET",
+      "code": "VTRN1140",
+      "name": "GENETİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -67,8 +67,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -78,8 +78,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YAVTRN1137",
-      "name": "KİM",
+      "code": "VTRN1137",
+      "name": "KİMYA",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -89,8 +89,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN1138",
-      "name": "MEDİKAL BİYOLO",
+      "code": "VTRN1138",
+      "name": "MEDİKAL BİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -100,8 +100,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKVTRN1136",
-      "name": "MEDİKAL FİZ",
+      "code": "VTRN1136",
+      "name": "MEDİKAL FİZİK",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -111,8 +111,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -122,8 +122,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HİVTRN1143",
-      "name": "UYGARLIK TARİ",
+      "code": "VTRN1143",
+      "name": "UYGARLIK TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -133,8 +133,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HİVTRN1151",
-      "name": "VETERİNER HEKİMLİĞİ TARİ",
+      "code": "VTRN1151",
+      "name": "VETERİNER HEKİMLİĞİ TARİHİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -144,8 +144,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN1141",
-      "name": "VETERİNER HEKİMLİĞİ TERMİNOLOJİ",
+      "code": "VTRN1141",
+      "name": "VETERİNER HEKİMLİĞİ TERMİNOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -155,8 +155,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -166,8 +166,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -177,8 +177,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIVTRN1131",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "VTRN1131",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -190,8 +190,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIVTRN1144",
-      "name": "ANATOMİ",
+      "code": "VTRN1144",
+      "name": "ANATOMİ II",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -201,8 +201,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -212,8 +212,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN1150",
-      "name": "BİLİMSEL ARAŞTIRMA TEKNİKLE",
+      "code": "VTRN1150",
+      "name": "BİLİMSEL ARAŞTIRMA TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -223,8 +223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AIVTRN1147",
-      "name": "BİYOKİMY",
+      "code": "VTRN1147",
+      "name": "BİYOKİMYA I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -234,8 +234,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İIVTRN1146",
-      "name": "FİZYOLOJ",
+      "code": "VTRN1146",
+      "name": "FİZYOLOJİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -245,8 +245,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -256,8 +256,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIVTRN1134",
-      "name": "HAYVAN HAKLA",
+      "code": "VTRN1134",
+      "name": "HAYVAN HAKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -267,8 +267,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIVTRN1145",
-      "name": "HİSTOLOJ",
+      "code": "VTRN1145",
+      "name": "HİSTOLOJİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -278,8 +278,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİVTRN1149",
-      "name": "İLETİŞİM TEKNİKLE",
+      "code": "VTRN1149",
+      "name": "İLETİŞİM TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -289,8 +289,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAVTRN1152",
-      "name": "KARİYER PLANLA",
+      "code": "VTRN1152",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -300,8 +300,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -311,8 +311,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -322,8 +322,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN1132",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "VTRN1132",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -333,8 +333,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN1133",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "VTRN1133",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -346,8 +346,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "IIVTRN2018",
-      "name": "BİYOKİMYA",
+      "code": "VTRN2018",
+      "name": "BİYOKİMYA II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -357,8 +357,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİVTRN3168",
-      "name": "EGZOTİK HAYVAN ANATOMİ",
+      "code": "VTRN3168",
+      "name": "EGZOTİK HAYVAN ANATOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -390,8 +390,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "JİVTRN2173",
-      "name": "EMBRİYOLO",
+      "code": "VTRN2173",
+      "name": "EMBRİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -401,8 +401,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN2019",
-      "name": "FİZYOLOJİ",
+      "code": "VTRN2019",
+      "name": "FİZYOLOJİ II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -412,8 +412,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "JİVTRN2015",
-      "name": "GENEL MİKROBİYOLO",
+      "code": "VTRN2015",
+      "name": "GENEL MİKROBİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -423,8 +423,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SIVTRN2169",
-      "name": "GENOMBİLGİSİVEKALITSALHASTALIKLARINMOLEKÜLERTANI",
+      "code": "VTRN2169",
+      "name": "GENOM BİLGİSİ VE KALITSAL HASTALIKLARIN MOLEKÜLER TANISI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -434,8 +434,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN2175",
-      "name": "HİSTOLOJİ",
+      "code": "VTRN2175",
+      "name": "HİSTOLOJİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -445,8 +445,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİVTRN2135",
-      "name": "LABORATUVAR HAYVAN ANATOMİ",
+      "code": "VTRN2135",
+      "name": "LABORATUVAR HAYVAN ANATOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -478,8 +478,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "SİVTRN2022",
-      "name": "YEM MADDELERİ VE YEM TEKNOLOJİ",
+      "code": "VTRN2022",
+      "name": "YEM MADDELERİ VE YEM TEKNOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -489,8 +489,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "LÜVTRN2131",
-      "name": "Sayfa 1/5 24.06.2026 20:38:09 YEM MEVZUATI VE KALİTE KONTRO",
+      "code": "VTRN2131",
+      "name": "Sayfa 1/5 24.06.2026 20:38:09 YEM MEVZUATI VE KALİTE KONTROLÜ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -500,8 +500,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIVTRN2171",
-      "name": "ZOOTEKN",
+      "code": "VTRN2171",
+      "name": "ZOOTEKNİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -524,8 +524,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "JİVTRN2180",
-      "name": "EPİZOOTİYOLO",
+      "code": "VTRN2180",
+      "name": "EPİZOOTİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -535,8 +535,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN2065",
-      "name": "ETHOLO",
+      "code": "VTRN2065",
+      "name": "ETHOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -546,8 +546,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİVTRN2182",
-      "name": "EV HAYVANLARI YETİŞTİRİCİLİ",
+      "code": "VTRN2182",
+      "name": "EV HAYVANLARI YETİŞTİRİCİLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -557,8 +557,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIVTRN2177",
-      "name": "GENEL PARAZİTOLOJİVTRN2101DersZorunlu1101.520 HAYVAN BESLEME VE BESLENME HASTALIKLA",
+      "code": "VTRN2177",
+      "name": "GENEL PARAZİTOLOJİVTRN2101DersZorunlu1101.520 HAYVAN BESLEME VE BESLENME HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -568,8 +568,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HIVTRN2179",
-      "name": "HAYVAN ISLA",
+      "code": "VTRN2179",
+      "name": "HAYVAN ISLAHI",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -579,8 +579,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NUVTRN2181",
-      "name": "HAYVAN KAN BANKASI VE TRANSFUZYO",
+      "code": "VTRN2181",
+      "name": "HAYVAN KAN BANKASI VE TRANSFUZYONU",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -590,8 +590,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HIVTRN2099",
-      "name": "HAYVAN REFA",
+      "code": "VTRN2099",
+      "name": "HAYVAN REFAHI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -601,8 +601,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN2021",
-      "name": "İMMÜNOLOJİ SEROLO",
+      "code": "VTRN2021",
+      "name": "İMMÜNOLOJİ SEROLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -612,8 +612,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİVTRN2139",
-      "name": "LABORATUAR HAYVANLARI BİLİMİ VE TEMEL UYGULAMALARI VTRN2178DersZorunlu2102.530 LABORATUVAR HAYVANLARININ BESLENME",
+      "code": "VTRN2139",
+      "name": "LABORATUAR HAYVANLARI BİLİMİ VE TEMEL UYGULAMALARI VTRN2178DersZorunlu2102.530 LABORATUVAR HAYVANLARININ BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -623,8 +623,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MEVTRN2137",
-      "name": "ORGANİK HAYVAN BESLE",
+      "code": "VTRN2137",
+      "name": "ORGANİK HAYVAN BESLEME",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -689,8 +689,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIVTRN2176",
-      "name": "ZOOTEKNİ",
+      "code": "VTRN2176",
+      "name": "ZOOTEKNİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -702,8 +702,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "RIVTRN3024",
-      "name": "ARI HASTALIKLA",
+      "code": "VTRN3024",
+      "name": "ARI HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -713,8 +713,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN3175",
-      "name": "BAKTERİYOLOJİ VE MİKOLO",
+      "code": "VTRN3175",
+      "name": "BAKTERİYOLOJİ VE MİKOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -724,8 +724,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİVTRN3181",
-      "name": "BALIK ANATOMİSİ VE FİZYOLOJİ",
+      "code": "VTRN3181",
+      "name": "BALIK ANATOMİSİ VE FİZYOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -735,8 +735,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3178",
-      "name": "CERRAHİ KLİNİK MUAYENE YÖNTEMLE",
+      "code": "VTRN3178",
+      "name": "CERRAHİ KLİNİK MUAYENE YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -746,8 +746,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3177",
-      "name": "DAHİLİ KLİNİK MUAYENE YÖNTEMLE",
+      "code": "VTRN3177",
+      "name": "DAHİLİ KLİNİK MUAYENE YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -757,8 +757,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN3151",
-      "name": "EGZOTİK HAYVAN BESLENME",
+      "code": "VTRN3151",
+      "name": "EGZOTİK HAYVAN BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -768,8 +768,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN3167",
-      "name": "EGZOTİK HAYVAN FİZYOLOJİ",
+      "code": "VTRN3167",
+      "name": "EGZOTİK HAYVAN FİZYOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -779,8 +779,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİVTRN3176",
-      "name": "ENTOMOLOJİVTRN3103DersZorunlu1101.520 GIDA GÜVENLİ",
+      "code": "VTRN3176",
+      "name": "ENTOMOLOJİVTRN3103DersZorunlu1101.520 GIDA GÜVENLİĞİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -790,8 +790,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NİVTRN3105",
-      "name": "GIDA HİJYE",
+      "code": "VTRN3105",
+      "name": "GIDA HİJYENİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -801,8 +801,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN3104",
-      "name": "HELMİNTOLO",
+      "code": "VTRN3104",
+      "name": "HELMİNTOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -812,8 +812,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİVTRN3179",
-      "name": "KLİNİK ANATO",
+      "code": "VTRN3179",
+      "name": "KLİNİK ANATOMİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -834,8 +834,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3149",
-      "name": "LABORATUVAR HAYVAN PARAZİTLE",
+      "code": "VTRN3149",
+      "name": "LABORATUVAR HAYVAN PARAZİTLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -845,8 +845,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LÜVTRN3145",
-      "name": "VEKTÖR KONTRO",
+      "code": "VTRN3145",
+      "name": "VEKTÖR KONTROLÜ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -856,8 +856,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3148",
-      "name": "VİRAL AŞI HAZIRLAMA TEKNİKLE",
+      "code": "VTRN3148",
+      "name": "VİRAL AŞI HAZIRLAMA TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -867,8 +867,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN3039",
-      "name": "VİROLO",
+      "code": "VTRN3039",
+      "name": "VİROLOJİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -880,8 +880,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ONVTRN3184",
-      "name": "ANESTEZİ VE REANİMASY",
+      "code": "VTRN3184",
+      "name": "ANESTEZİ VE REANİMASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -891,8 +891,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIVTRN3186",
-      "name": "BALIK HASTALIKLA",
+      "code": "VTRN3186",
+      "name": "BALIK HASTALIKLARI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -902,8 +902,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3156",
-      "name": "EGZOTİK HAYVAN PARAZİTLE",
+      "code": "VTRN3156",
+      "name": "EGZOTİK HAYVAN PARAZİTLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -913,8 +913,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN3182",
-      "name": "ET VE ET ÜRÜNLERİ TEKNOLOJİ",
+      "code": "VTRN3182",
+      "name": "ET VE ET ÜRÜNLERİ TEKNOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -924,8 +924,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIVTRN3028",
-      "name": "FARMAKOLOJ",
+      "code": "VTRN3028",
+      "name": "FARMAKOLOJİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -935,8 +935,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİVTRN3185",
-      "name": "GENEL PATOLO",
+      "code": "VTRN3185",
+      "name": "GENEL PATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -946,8 +946,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NIVTRN3165",
-      "name": "GIDA UYGULAMALARI IVTRN3188DersZorunlu0301.520 KLİNİK BAKTERİYOLOJİK TA",
+      "code": "VTRN3165",
+      "name": "GIDA UYGULAMALARI IVTRN3188DersZorunlu0301.520 KLİNİK BAKTERİYOLOJİK TANI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -968,8 +968,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MEVTRN3157",
-      "name": "KÜLTÜR BALIKÇILIĞINDA BESLEN",
+      "code": "VTRN3157",
+      "name": "KÜLTÜR BALIKÇILIĞINDA BESLENME",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -979,8 +979,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN3189",
-      "name": "LABORATUVAR HAYVAN PATOLOJİ",
+      "code": "VTRN3189",
+      "name": "LABORATUVAR HAYVAN PATOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -990,8 +990,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİVTRN3110",
-      "name": "PROTOZOOLO",
+      "code": "VTRN3110",
+      "name": "PROTOZOOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1001,8 +1001,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİVTRN3032",
-      "name": "RADYOLO",
+      "code": "VTRN3032",
+      "name": "RADYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1023,8 +1023,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİVTRN3183",
-      "name": "SÜT VE SÜT ÜRÜNLERİ TEKNOLOJİ",
+      "code": "VTRN3183",
+      "name": "SÜT VE SÜT ÜRÜNLERİ TEKNOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1036,8 +1036,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "MEVTRN4230",
-      "name": "BARINAK FİZİBİLİTESİ VE PROJELENDİR",
+      "code": "VTRN4230",
+      "name": "BARINAK FİZİBİLİTESİ VE PROJELENDİRME",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1047,8 +1047,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LEVTRN4233",
-      "name": "ÇİFTLİK HAYVANLARINDA ACİL MÜDAHA",
+      "code": "VTRN4233",
+      "name": "ÇİFTLİK HAYVANLARINDA ACİL MÜDAHALE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1058,8 +1058,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIVTRN4227",
-      "name": "DOĞUMBİLGİSİVEJİNEKOLOJ",
+      "code": "VTRN4227",
+      "name": "DOĞUM BİLGİSİ VE JİNEKOLOJİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1069,8 +1069,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIVTRN4189",
-      "name": "EGZOTİK HAYVAN VİRAL HASTALIKLA",
+      "code": "VTRN4189",
+      "name": "EGZOTİK HAYVAN VİRAL HASTALIKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1080,8 +1080,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NEVTRN3107",
-      "name": "ET MUAYE",
+      "code": "VTRN3107",
+      "name": "ET MUAYENE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1091,8 +1091,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN3036",
-      "name": "Sayfa 2/5 24.06.2026 20:38:09 FARMAKOLOJİ",
+      "code": "VTRN3036",
+      "name": "Sayfa 2/5 24.06.2026 20:38:09 FARMAKOLOJİ II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1102,8 +1102,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİVTRN4113",
-      "name": "GENEL CERRAHİ VE OPERASYON BİLGİ",
+      "code": "VTRN4113",
+      "name": "GENEL CERRAHİ VE OPERASYON BİLGİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1113,8 +1113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN3153",
-      "name": "GIDA İŞLETMELERİNDE HİJYEN KONTROLLE",
+      "code": "VTRN3153",
+      "name": "GIDA İŞLETMELERİNDE HİJYEN KONTROLLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1124,8 +1124,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIVTRN3170",
-      "name": "GIDA KİMYA",
+      "code": "VTRN3170",
+      "name": "GIDA KİMYASI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1135,8 +1135,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIVTRN4237",
-      "name": "GIDA UYGULAMALARI",
+      "code": "VTRN4237",
+      "name": "GIDA UYGULAMALARI II",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1157,8 +1157,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİVTRN4236",
-      "name": "İÇHASTALIKLARINDAİLERİGÖRÜNTÜLEMETEKNİKLE",
+      "code": "VTRN4236",
+      "name": "İÇ HASTALIKLARINDA İLERİ GÖRÜNTÜLEME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1168,8 +1168,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN4232",
-      "name": "KANATLI HAYVAN ANATOMİSİ VE FİZYOLOJİ",
+      "code": "VTRN4232",
+      "name": "KANATLI HAYVAN ANATOMİSİ VE FİZYOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1179,8 +1179,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIVTRN3160",
-      "name": "KANATLI HAYVAN BİYOKİMYA",
+      "code": "VTRN3160",
+      "name": "KANATLI HAYVAN BİYOKİMYASI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1190,8 +1190,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİVTRN4235",
-      "name": "KANATLI HAYVAN YETİŞTİRME TEKNİKLE",
+      "code": "VTRN4235",
+      "name": "KANATLI HAYVAN YETİŞTİRME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1201,8 +1201,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKVTRN4181",
-      "name": "KLİNİK BİYOKİMYAVTRN4222DersZorunlu1101.520 KLİNİK FARMAKOKİNET",
+      "code": "VTRN4181",
+      "name": "KLİNİK BİYOKİMYAVTRN4222DersZorunlu1101.520 KLİNİK FARMAKOKİNETİK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1212,8 +1212,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LEVTRN4231",
-      "name": "KÜÇÜK HAYVAN ACİL MÜDAHA",
+      "code": "VTRN4231",
+      "name": "KÜÇÜK HAYVAN ACİL MÜDAHALE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1223,8 +1223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIVTRN4234",
-      "name": "KÜÇÜK HAYVAN GÖZ HASTALIKLA",
+      "code": "VTRN4234",
+      "name": "KÜÇÜK HAYVAN GÖZ HASTALIKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1234,8 +1234,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN4168",
-      "name": "MANDALARIN BESLENME",
+      "code": "VTRN4168",
+      "name": "MANDALARIN BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1256,8 +1256,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ERVTRN4179",
-      "name": "ZOONOTİK PARAZİTL",
+      "code": "VTRN4179",
+      "name": "ZOONOTİK PARAZİTLER",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1269,8 +1269,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "ARVTRN4175",
-      "name": "ANTİNEOPLASTİK İLAÇL",
+      "code": "VTRN4175",
+      "name": "ANTİNEOPLASTİK İLAÇLAR",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1280,8 +1280,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "RİVTRN4249",
-      "name": "ÇİFTLİKHAYVANLARINDAYARDIMLIÜREMETEKNİKLE",
+      "code": "VTRN4249",
+      "name": "ÇİFTLİK HAYVANLARINDA YARDIMLI ÜREME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1291,8 +1291,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "IIVTRN4240",
-      "name": "DOĞUM BİLGİSİ VE JİNEKOLOJİ",
+      "code": "VTRN4240",
+      "name": "DOĞUM BİLGİSİ VE JİNEKOLOJİ II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1302,8 +1302,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIVTRN4184",
-      "name": "EGZOTİKHAYVANBAKTERİYELVEMİKOTİKHASTALIKLA",
+      "code": "VTRN4184",
+      "name": "EGZOTİK HAYVAN BAKTERİYEL VE MİKOTİK HASTALIKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1313,8 +1313,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN4243",
-      "name": "ENDÜSTRİYEL GIDA TEKNOLOJİ",
+      "code": "VTRN4243",
+      "name": "ENDÜSTRİYEL GIDA TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1324,8 +1324,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "RİVTRN5212",
-      "name": "FİZİK TEDAVİ YÖNTEMLE",
+      "code": "VTRN5212",
+      "name": "FİZİK TEDAVİ YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1335,8 +1335,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "RİVTRN3144",
-      "name": "GIDA İŞLEME VE MUHAFAZA TEKNİKLE",
+      "code": "VTRN3144",
+      "name": "GIDA İŞLEME VE MUHAFAZA TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1346,8 +1346,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "RIVTRN4192",
-      "name": "HAYVAN DAVRANIŞ BOZUKLUKLA",
+      "code": "VTRN4192",
+      "name": "HAYVAN DAVRANIŞ BOZUKLUKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1368,8 +1368,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİVTRN4176",
-      "name": "KANATLI HAYVAN BESLENME",
+      "code": "VTRN4176",
+      "name": "KANATLI HAYVAN BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1379,8 +1379,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "RİVTRN4247",
-      "name": "KANATLI HAYVAN PARAZİTLE",
+      "code": "VTRN4247",
+      "name": "KANATLI HAYVAN PARAZİTLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1390,8 +1390,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "JİVTRN4195",
-      "name": "KLİNİK PARAZİTOLO",
+      "code": "VTRN4195",
+      "name": "KLİNİK PARAZİTOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1412,8 +1412,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİVTRN4239",
-      "name": "KÜÇÜK HAYVAN ORTOPEDİ",
+      "code": "VTRN4239",
+      "name": "KÜÇÜK HAYVAN ORTOPEDİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1423,8 +1423,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ARVTRN4246",
-      "name": "KÜÇÜK HAYVANLARDA GERİATRİK HASTALIKL",
+      "code": "VTRN4246",
+      "name": "KÜÇÜK HAYVANLARDA GERİATRİK HASTALIKLAR",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1434,8 +1434,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "JİVTRN4244",
-      "name": "KÜÇÜK HAYVANLARDA KLİNİK ONKOLO",
+      "code": "VTRN4244",
+      "name": "KÜÇÜK HAYVANLARDA KLİNİK ONKOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1445,8 +1445,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "HİVTRN4119",
-      "name": "ÖZEL CERRA",
+      "code": "VTRN4119",
+      "name": "ÖZEL CERRAHİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1467,8 +1467,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "AIVTRN4059",
-      "name": "REPRODÜKSİYONVESUNİTOHUMLAM",
+      "code": "VTRN4059",
+      "name": "REPRODÜKSİYON VE SUNİ TOHUMLAMA I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1489,8 +1489,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİVTRN4185",
-      "name": "SÜRÜ SAĞLIĞI VE YÖNETİ",
+      "code": "VTRN4185",
+      "name": "SÜRÜ SAĞLIĞI VE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1500,8 +1500,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "ELVTRN5000",
-      "name": "TAVŞAN:ÇİFTLİKHAYVANI,PETVEDENEYSELMOD",
+      "code": "VTRN5000",
+      "name": "TAVŞAN : ÇİFTLİK HAYVANI, PET VE DENEYSEL MODEL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1511,8 +1511,8 @@ export const CURRICULUM = {
       "AKTS": 9
     },
     {
-      "code": "SİVTRN4248",
-      "name": "TAVŞANVEKEMİRGENLERİNKLİNİKPROBLEMLERİVETEDAVİ",
+      "code": "VTRN4248",
+      "name": "TAVŞAN VE KEMİRGENLERİN KLİNİK PROBLEMLERİ VE TEDAVİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1522,8 +1522,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "İKVTRN4224",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "VTRN4224",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1533,8 +1533,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SİVTRN4242",
-      "name": "YABANHAYVANLARININKLİNİKPROBLEMLERİVETEDAVİ",
+      "code": "VTRN4242",
+      "name": "YABAN HAYVANLARININ KLİNİK PROBLEMLERİ VE TEDAVİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1546,8 +1546,8 @@ export const CURRICULUM = {
   ],
   "9": [
     {
-      "code": "MAVTRN5231",
-      "name": "ARIVEBALIKLARDAREPRODÜKSİYONVESUNİTOHUMLA",
+      "code": "VTRN5231",
+      "name": "ARI VE BALIKLARDA REPRODÜKSİYON VE SUNİ TOHUMLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1557,8 +1557,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "MIVTRN4187",
-      "name": "ARI,BALIKVEEGZOTİKHAYVANLARDAİLAÇKULLANI",
+      "code": "VTRN4187",
+      "name": "ARI, BALIK VE EGZOTİK HAYVANLARDA İLAÇ KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1568,8 +1568,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN5225",
-      "name": "BÜYÜK HAYVAN ORTOPEDİ",
+      "code": "VTRN5225",
+      "name": "BÜYÜK HAYVAN ORTOPEDİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1579,8 +1579,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN4167",
-      "name": "EGZOTİK HAYVAN PATOLOJİ",
+      "code": "VTRN4167",
+      "name": "EGZOTİK HAYVAN PATOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1590,8 +1590,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "TIVTRN3158",
-      "name": "GIDA MEVZUA",
+      "code": "VTRN3158",
+      "name": "GIDA MEVZUATI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1601,8 +1601,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "JİVTRN5232",
-      "name": "GİRİŞİMSEL RADYOLO",
+      "code": "VTRN5232",
+      "name": "GİRİŞİMSEL RADYOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1612,8 +1612,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN5054",
-      "name": "HAYVANCILIK İŞLETME EKONOMİ",
+      "code": "VTRN5054",
+      "name": "HAYVANCILIK İŞLETME EKONOMİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1634,8 +1634,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİVTRN5216",
-      "name": "İLERİ GÖRÜNTÜLEME TEKNİKLE",
+      "code": "VTRN5216",
+      "name": "İLERİ GÖRÜNTÜLEME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1645,8 +1645,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN4193",
-      "name": "KANATLI HAYVAN HASTALIKLARIVTRN5056DersZorunlu2102.530 KANATLI PATOLOJİ",
+      "code": "VTRN4193",
+      "name": "KANATLI HAYVAN HASTALIKLARIVTRN5056DersZorunlu2102.530 KANATLI PATOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1656,8 +1656,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİVTRN5209",
-      "name": "KANATLILARDA YARDIMCI ÜREME TEKNİKLE",
+      "code": "VTRN5209",
+      "name": "KANATLILARDA YARDIMCI ÜREME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1667,8 +1667,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "JİVTRN5217",
-      "name": "KLİNİK ENDOKRİNOLO",
+      "code": "VTRN5217",
+      "name": "KLİNİK ENDOKRİNOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1689,8 +1689,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIVTRN5220",
-      "name": "KÜÇÜK HAYVAN DİŞ HASTALIKLA",
+      "code": "VTRN5220",
+      "name": "KÜÇÜK HAYVAN DİŞ HASTALIKLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1700,8 +1700,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RİVTRN5229",
-      "name": "KÜÇÜKHAYVANLARDAYARDIMLIÜREMETEKNİKLE",
+      "code": "VTRN5229",
+      "name": "KÜÇÜK HAYVANLARDA YARDIMLI ÜREME TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1711,8 +1711,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "RIVTRN5215",
-      "name": "MEME SAĞLIĞI VE KONTROL PROGRAMLA",
+      "code": "VTRN5215",
+      "name": "MEME SAĞLIĞI VE KONTROL PROGRAMLARI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1722,8 +1722,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "TIVTRN5124",
-      "name": "MESLEKİETİKVEVETERİNERHEKİMLİKMEVZUA",
+      "code": "VTRN5124",
+      "name": "MESLEKİ ETİK VE VETERİNER HEKİMLİK MEVZUATI",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1733,8 +1733,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İMVTRN5251",
-      "name": "Sayfa 3/5 24.06.2026 20:38:09 MESLEKİ STRES YÖNETİMİ VE KİŞİSEL GELİŞ",
+      "code": "VTRN5251",
+      "name": "Sayfa 3/5 24.06.2026 20:38:09 MESLEKİ STRES YÖNETİMİ VE KİŞİSEL GELİŞİM",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1744,8 +1744,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "JİVTRN5213",
-      "name": "NÖROŞİRUR",
+      "code": "VTRN5213",
+      "name": "NÖROŞİRURJİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1755,8 +1755,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN5233",
-      "name": "PET BESLENME",
+      "code": "VTRN5233",
+      "name": "PET BESLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1766,8 +1766,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "IIVTRN5060",
-      "name": "REPRODÜKSİYON VE SUNİ TOHUMLAMA",
+      "code": "VTRN5060",
+      "name": "REPRODÜKSİYON VE SUNİ TOHUMLAMA II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1777,8 +1777,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "FİVTRN4183",
-      "name": "REPRODÜKTİF ULTRASONOGRA",
+      "code": "VTRN4183",
+      "name": "REPRODÜKTİF ULTRASONOGRAFİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1788,8 +1788,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "SİVTRN5230",
-      "name": "SU VE SU ÜRÜNLERİ TEKNOLOJİ",
+      "code": "VTRN5230",
+      "name": "SU VE SU ÜRÜNLERİ TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1799,8 +1799,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "SİVTRN5235",
-      "name": "SÜRÜNGENLERİNKLİNİKPROBLEMLERİVETEDAVİ",
+      "code": "VTRN5235",
+      "name": "SÜRÜNGENLERİN KLİNİK PROBLEMLERİ VE TEDAVİSİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1810,8 +1810,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "JİVTRN5058",
-      "name": "TOKSİKOLO",
+      "code": "VTRN5058",
+      "name": "TOKSİKOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1821,8 +1821,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERVTRN5227",
-      "name": "VETERİNER ADLİ BİLİML",
+      "code": "VTRN5227",
+      "name": "VETERİNER ADLİ BİLİMLER",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1832,8 +1832,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ĞIVTRN5226",
-      "name": "VETERİNER HALK SAĞLI",
+      "code": "VTRN5226",
+      "name": "VETERİNER HALK SAĞLIĞI",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1843,8 +1843,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİVTRN5250",
-      "name": "VETERİNER KLİNİK İDARE",
+      "code": "VTRN5250",
+      "name": "VETERİNER KLİNİK İDARESİ",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1854,8 +1854,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "JİVTRN4196",
-      "name": "YENİDOĞANLARDAREANİMASYONVENEONATOLO",
+      "code": "VTRN4196",
+      "name": "YENİ DOĞANLARDA REANİMASYON VE NEONATOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 1,

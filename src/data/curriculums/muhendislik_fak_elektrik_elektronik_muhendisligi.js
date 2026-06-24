@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İŞELMU1904",
-      "name": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİNE GİR",
+      "code": "ELMU1904",
+      "name": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ERELMU1005",
-      "name": "ELEKTRİKSEL MALZEMEL",
+      "code": "ELMU1005",
+      "name": "ELEKTRİKSEL MALZEMELER",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "KIELMU1900",
-      "name": "FİZİ",
+      "code": "ELMU1900",
+      "name": "FİZİK I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NGELMU1063",
-      "name": "INTRODUCTION TO COMPUTERS AND PROGRAMMI",
+      "code": "ELMU1063",
+      "name": "INTRODUCTION TO COMPUTERS AND PROGRAMMING",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "KIELMU1902",
-      "name": "MATEMATİ",
+      "code": "ELMU1902",
+      "name": "MATEMATİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -104,8 +104,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIELMU1901",
-      "name": "FİZİK",
+      "code": "ELMU1901",
+      "name": "FİZİK II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -115,8 +115,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RAELMU1001",
-      "name": "LINEAR ALGEB",
+      "code": "ELMU1001",
+      "name": "LINEAR ALGEBRA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "IIELMU1903",
-      "name": "MATEMATİK",
+      "code": "ELMU1903",
+      "name": "MATEMATİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İZELMU1002",
-      "name": "SAYISAL ANAL",
+      "code": "ELMU1002",
+      "name": "SAYISAL ANALİZ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -183,8 +183,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -194,8 +194,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIELMU2003",
-      "name": "CALCULUS I",
+      "code": "ELMU2003",
+      "name": "CALCULUS III",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -205,8 +205,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "RYELMU2004",
-      "name": "CIRCUIT THEO",
+      "code": "ELMU2004",
+      "name": "CIRCUIT THEORY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -216,8 +216,8 @@ export const CURRICULUM = {
       "AKTS": 7
     },
     {
-      "code": "ERELMU2922",
-      "name": "DİFERANSİYEL DENKLEML",
+      "code": "ELMU2922",
+      "name": "DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -249,8 +249,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİELMU2923",
-      "name": "EKONO",
+      "code": "ELMU2923",
+      "name": "EKONOMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TSELMU2011",
-      "name": "LOGIC CIRCUI",
+      "code": "ELMU2011",
+      "name": "LOGIC CIRCUITS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -306,8 +306,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -317,8 +317,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ISELMU2008",
-      "name": "CIRCUIT ANALYS",
+      "code": "ELMU2008",
+      "name": "CIRCUIT ANALYSIS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -328,8 +328,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RYELMU2006",
-      "name": "CIRCUIT LABORATO",
+      "code": "ELMU2006",
+      "name": "CIRCUIT LABORATORY",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RYELMU2009",
-      "name": "ELECTROMAGNETIC FIELD THEO",
+      "code": "ELMU2009",
+      "name": "ELECTROMAGNETIC FIELD THEORY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIELMU2007",
-      "name": "ELEKTRONİKDEVRELE",
+      "code": "ELMU2007",
+      "name": "ELEKTRONİK DEVRELER I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIELMU200",
-      "name": "KURUMSTAJ",
+      "code": "ELMU200",
+      "name": "KURUM STAJI I",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -427,8 +427,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MSELMU2056",
-      "name": "SIGNALS AND SYSTE",
+      "code": "ELMU2056",
+      "name": "SIGNALS AND SYSTEMS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -449,8 +449,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIYUAI0002",
-      "name": "Sayfa1/324.06.202620:35:10YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "Sayfa 1/3 24.06.2026 20:35:10 YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -462,8 +462,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "IIELMU3014",
-      "name": "ELEKTRONİK DEVRELER",
+      "code": "ELMU3014",
+      "name": "ELEKTRONİK DEVRELER II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -473,8 +473,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIELMU3015",
-      "name": "ELEKTRONİKDEVRELERLABORATUVAR",
+      "code": "ELMU3015",
+      "name": "ELEKTRONİK DEVRELER LABORATUVARI I",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -484,8 +484,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIELMU3020",
-      "name": "İLETİŞİMKURAM",
+      "code": "ELMU3020",
+      "name": "İLETİŞİM KURAMI I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -495,8 +495,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU3000",
-      "name": "KURUM STAJI",
+      "code": "ELMU3000",
+      "name": "KURUM STAJI II",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -506,8 +506,8 @@ export const CURRICULUM = {
       "AKTS": 0
     },
     {
-      "code": "ONELMU3023",
-      "name": "POWERGENERATIONSTRANSMISSIONANDDISTRIBUTI",
+      "code": "ELMU3023",
+      "name": "POWER GENERATIONS TRANSMISSION AND DISTRIBUTION",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -517,8 +517,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ESELMU3012",
-      "name": "PROBABILITY AND RANDOM PROCESS",
+      "code": "ELMU3012",
+      "name": "PROBABILITY AND RANDOM PROCESSES",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -528,8 +528,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MEELMU3069",
-      "name": "SİSTEM MODELLE",
+      "code": "ELMU3069",
+      "name": "SİSTEM MODELLEME",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -541,8 +541,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "IIELMU3026",
-      "name": "COMMUNICATION THEORY",
+      "code": "ELMU3026",
+      "name": "COMMUNICATION THEORY II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -552,8 +552,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NGELMU3025",
-      "name": "DIGITAL SIGNAL PROCESSI",
+      "code": "ELMU3025",
+      "name": "DIGITAL SIGNAL PROCESSING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -563,8 +563,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IELMU4044",
-      "name": "Electrical Machines",
+      "code": "ELMU4044",
+      "name": "Electrical Machines I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -574,8 +574,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU3057",
-      "name": "ELEKTRONİK DEVRELER LABORATUVARI",
+      "code": "ELMU3057",
+      "name": "ELEKTRONİK DEVRELER LABORATUVARI II",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -585,8 +585,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NGELMU3074",
-      "name": "FUNDAMENTALS OF BIOMEDICAL ENGINEERI",
+      "code": "ELMU3074",
+      "name": "FUNDAMENTALS OF BIOMEDICAL ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -596,8 +596,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ONELMU3073",
-      "name": "INTRODUCTION TO NEURAL COMPUTATI",
+      "code": "ELMU3073",
+      "name": "INTRODUCTION TO NEURAL COMPUTATION",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -607,8 +607,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "KUELMU3924",
-      "name": "İŞ HUKU",
+      "code": "ELMU3924",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -618,8 +618,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİELMU3904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "ELMU3904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -629,8 +629,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LİODID0001",
-      "name": "İŞARET Dİ",
+      "code": "ODID0001",
+      "name": "İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -640,8 +640,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİELMU3018",
-      "name": "KONTROL SİSTEMLE",
+      "code": "ELMU3018",
+      "name": "KONTROL SİSTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -651,8 +651,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIELMU3019",
-      "name": "MICROPROCESSOR",
+      "code": "ELMU3019",
+      "name": "MICROPROCESSORS I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -662,8 +662,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "CSELMU3046",
-      "name": "POWER ELECTRONI",
+      "code": "ELMU3046",
+      "name": "POWER ELECTRONICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -673,8 +673,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIELMU3072",
-      "name": "POWERSYSTEM",
+      "code": "ELMU3072",
+      "name": "POWER SYSTEMS I",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -684,8 +684,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RSELMU3925",
-      "name": "SENSO",
+      "code": "ELMU3925",
+      "name": "SENSORS",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -697,8 +697,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "ERELMU4085",
-      "name": "ANALOG TÜM DEVREL",
+      "code": "ELMU4085",
+      "name": "ANALOG TÜM DEVRELER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -708,8 +708,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İIELMU4058",
-      "name": "BİTİRMEPROJES",
+      "code": "ELMU4058",
+      "name": "BİTİRME PROJESİ I",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -719,8 +719,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İKELMU4090",
-      "name": "BİYOİSTATİST",
+      "code": "ELMU4090",
+      "name": "BİYOİSTATİSTİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -730,8 +730,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU3021",
-      "name": "ELECTRICAL MACHINES",
+      "code": "ELMU3021",
+      "name": "ELECTRICAL MACHINES II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -741,8 +741,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RYELMU4013",
-      "name": "ELECTROMAGNETIC WAVE THEO",
+      "code": "ELMU4013",
+      "name": "ELECTROMAGNETIC WAVE THEORY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -752,8 +752,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIELMU4045",
-      "name": "ELEKTRİK MAKİNELERİ LABORATUVA",
+      "code": "ELMU4045",
+      "name": "ELEKTRİK MAKİNELERİ LABORATUVARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -763,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ĞİELMU4086",
-      "name": "ENERJİ İLETİM HATLARININ MEKANİ",
+      "code": "ELMU4086",
+      "name": "ENERJİ İLETİM HATLARININ MEKANİĞİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -774,8 +774,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIELMU4066",
-      "name": "HIGHVOLTAGETECHNIQUE",
+      "code": "ELMU4066",
+      "name": "HIGH VOLTAGE TECHNIQUES I",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -785,8 +785,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU4030",
-      "name": "MİKROİŞLEMCİLER",
+      "code": "ELMU4030",
+      "name": "MİKROİŞLEMCİLER II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -796,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MSELMU4040",
-      "name": "MOBILE COMMUNICATION SYSTE",
+      "code": "ELMU4040",
+      "name": "MOBILE COMMUNICATION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -807,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MSELMU4047",
-      "name": "POWER DISTRIBUTION SYSTE",
+      "code": "ELMU4047",
+      "name": "POWER DISTRIBUTION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -818,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RİELMU4074",
-      "name": "SAYISAL ELEKTRONİK DEVRELE",
+      "code": "ELMU4074",
+      "name": "SAYISAL ELEKTRONİK DEVRELERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -829,8 +829,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RİELMU4073",
-      "name": "SAYISAL KONTROL SİSTEMLE",
+      "code": "ELMU4073",
+      "name": "SAYISAL KONTROL SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -840,8 +840,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "NSELMU4117",
-      "name": "SIGNAL PROCESSING APPLICATIO",
+      "code": "ELMU4117",
+      "name": "SIGNAL PROCESSING APPLICATIONS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -851,8 +851,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RİELMU4082",
-      "name": "YAPAY ZEKA SİSTEMLE",
+      "code": "ELMU4082",
+      "name": "YAPAY ZEKA SİSTEMLERİ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -864,8 +864,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "ATELMU4060",
-      "name": "AYDINLATMA VE İÇ TESİS",
+      "code": "ELMU4060",
+      "name": "AYDINLATMA VE İÇ TESİSAT",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -875,8 +875,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SİELMU4088",
-      "name": "BİLGİSAYAR MİMARİ",
+      "code": "ELMU4088",
+      "name": "BİLGİSAYAR MİMARİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -886,8 +886,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU4059",
-      "name": "BİTİRME PROJESİ",
+      "code": "ELMU4059",
+      "name": "BİTİRME PROJESİ II",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -897,8 +897,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MSELMU4120",
-      "name": "COMPUTER COMMUNICATION SYSTE",
+      "code": "ELMU4120",
+      "name": "COMPUTER COMMUNICATION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -908,8 +908,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGELMU4041",
-      "name": "DIGITAL SPEECH PROCESSI",
+      "code": "ELMU4041",
+      "name": "DIGITAL SPEECH PROCESSING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -919,8 +919,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ARELMU4091",
-      "name": "ELEKTRİKTESİSATMÜHENDİSLİĞİNDEYENİYAKLAŞIML",
+      "code": "ELMU4091",
+      "name": "ELEKTRİK TESİSAT MÜHENDİSLİĞİNDE YENİ YAKLAŞIMLAR",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -930,8 +930,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKELMU4087",
-      "name": "ENDÜSTRİYEL ELEKTRON",
+      "code": "ELMU4087",
+      "name": "ENDÜSTRİYEL ELEKTRONİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -941,8 +941,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIELMU4065",
-      "name": "HIGH VOLTAGE TECHNIQUES",
+      "code": "ELMU4065",
+      "name": "HIGH VOLTAGE TECHNIQUES II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -952,8 +952,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIELMU4027",
-      "name": "İLETİŞİM LABORATUVA",
+      "code": "ELMU4027",
+      "name": "İLETİŞİM LABORATUVARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -963,8 +963,19 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ONELMU4119",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 KONTROL VE OTOMASY",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "ELMU4119",
+      "name": "KONTROL VE OTOMASYON",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -974,8 +985,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIELMU4089",
-      "name": "MAKİNE ÖĞRENMESİ VE UYGULAMALA",
+      "code": "ELMU4089",
+      "name": "MAKİNE ÖĞRENMESİ VE UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -985,8 +996,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKELMU4078",
-      "name": "MEDİKAL ELEKTRON",
+      "code": "ELMU4078",
+      "name": "MEDİKAL ELEKTRONİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -996,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİELMU4076",
-      "name": "MODERN KONTROL TEKNİKLE",
+      "code": "ELMU4076",
+      "name": "MODERN KONTROL TEKNİKLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1007,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIELMU4079",
-      "name": "POWER SYSTEMS",
+      "code": "ELMU4079",
+      "name": "POWER SYSTEMS II",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1018,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "CSELMU4092",
-      "name": "RF ELECTRONI",
+      "code": "ELMU4092",
+      "name": "RF ELECTRONICS",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1029,8 +1040,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -1040,8 +1051,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MIELMU4039",
-      "name": "VLSI TASARI",
+      "code": "ELMU4039",
+      "name": "VLSI TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1051,8 +1062,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RİELMU4080",
-      "name": "YENİLENEBİLİR ENERJİ SİSTEMLE",
+      "code": "ELMU4080",
+      "name": "YENİLENEBİLİR ENERJİ SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1062,8 +1073,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİELMU4055",
-      "name": "YÜKSEK GERİLİM DEVRE KESİCİLE",
+      "code": "ELMU4055",
+      "name": "YÜKSEK GERİLİM DEVRE KESİCİLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,

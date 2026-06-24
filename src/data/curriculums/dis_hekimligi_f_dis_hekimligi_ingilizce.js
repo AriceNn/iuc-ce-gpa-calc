@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "0": [
     {
-      "code": "RAMDNT1000",
-      "name": "ENGLISH PREPARATORY PROG",
+      "code": "DNT1000",
+      "name": "ENGLISH PREPARATORY PROGRAM",
       "type": "Hazırlık Dersi",
       "required": true,
       "T": 0,
@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "NIODAI0001",
-      "name": "ATATURK’SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTSIODATAI01OrtakDersZorunlu200220ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIO",
+      "code": "ATAI01",
+      "name": "ATATURK’S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I OD",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IESDNT1024",
-      "name": "BASIC INFORMATION TECHNOLOG",
+      "code": "ODAI0001",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION I",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "DNT1024",
+      "name": "BASIC INFORMATION TECHNOLOGIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -36,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CESDNT1023",
-      "name": "BEHAVIORAL SCIEN",
+      "code": "DNT1023",
+      "name": "BEHAVIORAL SCIENCES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -47,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ICSDNT1003",
-      "name": "BIOPHYS",
+      "code": "DNT1003",
+      "name": "BIOPHYSICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -58,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "OGYDNT1001",
-      "name": "DENTAL ANATOMY AND MORPHOL",
+      "code": "DNT1001",
+      "name": "DENTAL ANATOMY AND MORPHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -69,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 14
     },
     {
-      "code": "OGYDNT1007",
-      "name": "EPIDEMIOL",
+      "code": "DNT1007",
+      "name": "EPIDEMIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -80,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIODGS0001",
-      "name": "FINEART",
+      "code": "ODGS0001",
+      "name": "FINE ARTS I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -91,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "TRYDNT1021",
-      "name": "MEDICAL BIOLOGYDNT1005DersZorunlu2012.540 PROGRAMMING AND CODING IN DENTIS",
+      "code": "DNT1021",
+      "name": "MEDICAL BIOLOGYDNT1005DersZorunlu2012.540 PROGRAMMING AND CODING IN DENTISTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -102,8 +113,19 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "EIODTD0001",
-      "name": "TURKISHLANGUAGEFORFOREIGNSTUDENTSIODTDI01OrtakDersZorunlu200220TURKISHLANGUAG",
+      "code": "DTDI01",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS IO",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "ODTD0001",
+      "name": "TURKISH LANGUAGE I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -115,8 +137,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "MYIDNT1002",
-      "name": "ANATO",
+      "code": "DNT1002",
+      "name": "ANATOMY I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -126,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "TRYDNT1025",
-      "name": "ARTIFICIAL INTELLIGENCE IN DENTIS",
+      "code": "DNT1025",
+      "name": "ARTIFICIAL INTELLIGENCE IN DENTISTRY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -137,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODAI0002",
-      "name": "ATATURK’SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTSIIODATAII2OrtakDersZorunlu200220ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTION",
+      "code": "ODAI0002",
+      "name": "ATATURK’S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS II ODATAII2Ortak DersZorunlu200220 ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -148,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ICSDNT1008",
-      "name": "BIOSTATIST",
+      "code": "DNT1008",
+      "name": "BIOSTATISTICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -159,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGODKP0001",
-      "name": "CAREER PLANNI",
+      "code": "ODKP0001",
+      "name": "CAREER PLANNING",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -170,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SODCOS001",
-      "name": "COMMUNICATION SKILL",
+      "code": "DCOS001",
+      "name": "COMMUNICATION SKILLSO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -181,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODGS0002",
-      "name": "FINE ARTS",
+      "code": "ODGS0002",
+      "name": "FINE ARTS II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -192,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "TRYDNT1022",
-      "name": "HISTORY OF DENTIS",
+      "code": "DNT1022",
+      "name": "HISTORY OF DENTISTRY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -203,8 +225,19 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "MEDICAL GENETICSDNT1006DersZorunlu2012.540 TURKISH LANGUAGE FOR FOREIGN STUDENTS IIODTDII02Ortak DersZorunlu200220 TURKISH LANGUAGE",
+      "code": "TDII02",
+      "name": "MEDICAL GENETICSDNT1006DersZorunlu2012.540 TURKISH LANGUAGE FOR FOREIGN STUDENTS IIOD",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "ODTD0002",
+      "name": "TURKISH LANGUAGE II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -216,8 +249,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "YIIDNT2005",
-      "name": "ANATOM",
+      "code": "DNT2005",
+      "name": "ANATOMY II",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -227,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "TRYDNT2004",
-      "name": "BIOCHEMIS",
+      "code": "DNT2004",
+      "name": "BIOCHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -238,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SIIDNT2009",
-      "name": "ENDODONTIC",
+      "code": "DNT2009",
+      "name": "ENDODONTICS II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -249,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YIIDNT2008",
-      "name": "HISTOLOGY-EMBRIOLOGYDNT2001DersZorunlu3034.560PROSTHODONTICSIIDNT2007DersZorunlu401411130RESTORATIVEDENTISTR",
+      "code": "DNT2008",
+      "name": "HISTOLOGY-EMBRIOLOGYDNT2001DersZorunlu3034.560 PROSTHODONTICS IIDNT2007DersZorunlu401411130 RESTORATIVE DENTISTRY II",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -262,8 +295,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "ALSDNT2023",
-      "name": "DENTAL MATERI",
+      "code": "DNT2023",
+      "name": "DENTAL MATERIALS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -273,8 +306,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "OGYDNT2003",
-      "name": "MICROBIOLOGY-PARASITOL",
+      "code": "DNT2003",
+      "name": "MICROBIOLOGY-PARASITOLOGY",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -284,8 +317,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "OGYDNT2002",
-      "name": "PHYSIOL",
+      "code": "DNT2002",
+      "name": "PHYSIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -297,8 +330,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "SIADNT3021",
-      "name": "DENTAL ANESTHE",
+      "code": "DNT3021",
+      "name": "DENTAL ANESTHESIA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -308,8 +341,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIIDNT3012",
-      "name": "ENDODONTICS",
+      "code": "DNT3012",
+      "name": "ENDODONTICS III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -319,8 +352,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIIDNT3007",
-      "name": "ORAL AND MAXILLOFACIAL RADIOLOGY",
+      "code": "DNT3007",
+      "name": "ORAL AND MAXILLOFACIAL RADIOLOGY III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -330,8 +363,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIIDNT3008",
-      "name": "ORAL SURGERY",
+      "code": "DNT3008",
+      "name": "ORAL SURGERY III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -341,8 +374,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIIDNT3006",
-      "name": "ORTHODONTICS",
+      "code": "DNT3006",
+      "name": "ORTHODONTICS III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -352,8 +385,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIIDNT3010",
-      "name": "PATHOLOGYDNT3001DersZorunlu2012.540 PEDODONTICS",
+      "code": "DNT3010",
+      "name": "PATHOLOGYDNT3001DersZorunlu2012.540 PEDODONTICS III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -363,8 +396,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIIDNT3009",
-      "name": "PERIODONTOLOGY",
+      "code": "DNT3009",
+      "name": "PERIODONTOLOGY III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -374,8 +407,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIIDNT3005",
-      "name": "PROSTHODONTICS",
+      "code": "DNT3005",
+      "name": "PROSTHODONTICS III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -385,8 +418,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIIDNT3011",
-      "name": "RESTORATIVE DENTISTRY",
+      "code": "DNT3011",
+      "name": "RESTORATIVE DENTISTRY III",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -398,8 +431,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "OGYDNT3004",
-      "name": "CLINICAL BIOCHEMISTRYDNT3003DersZorunlu2012.540 ORAL MICROBIOL",
+      "code": "DNT3004",
+      "name": "CLINICAL BIOCHEMISTRYDNT3003DersZorunlu2012.540 ORAL MICROBIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -409,8 +442,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "OGYDNT3002",
-      "name": "PHARMACOL",
+      "code": "DNT3002",
+      "name": "PHARMACOLOGY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -422,8 +455,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "OGYDNT4005",
-      "name": "DERMATOL",
+      "code": "DNT4005",
+      "name": "DERMATOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -433,8 +466,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "SIVDNT4013",
-      "name": "ENDODONTIC",
+      "code": "DNT4013",
+      "name": "ENDODONTICS IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -444,8 +477,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ERYDNT4003",
-      "name": "GENERAL SURG",
+      "code": "DNT4003",
+      "name": "GENERAL SURGERY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -455,8 +488,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "YIVDNT4006",
-      "name": "ORALANDMAXILLOFACIALRADIOLOG",
+      "code": "DNT4006",
+      "name": "ORAL AND MAXILLOFACIAL RADIOLOGY IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -466,8 +499,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SESDNT4022",
-      "name": "ORAL DISEA",
+      "code": "DNT4022",
+      "name": "ORAL DISEASES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -477,8 +510,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YIVDNT4011",
-      "name": "ORALSURGER",
+      "code": "DNT4011",
+      "name": "ORAL SURGERY IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -488,8 +521,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIVDNT4007",
-      "name": "ORTHODONTIC",
+      "code": "DNT4007",
+      "name": "ORTHODONTICS IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -499,8 +532,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIVDNT4010",
-      "name": "PEDODONTIC",
+      "code": "DNT4010",
+      "name": "PEDODONTICS IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -510,8 +543,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YIVDNT4008",
-      "name": "PERIODONTOLOG",
+      "code": "DNT4008",
+      "name": "PERIODONTOLOGY IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -521,8 +554,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "SIVDNT4012",
-      "name": "PROSTHODONTIC",
+      "code": "DNT4012",
+      "name": "PROSTHODONTICS IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -532,8 +565,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "YIVDNT4009",
-      "name": "RESTORATIVEDENTISTR",
+      "code": "DNT4009",
+      "name": "RESTORATIVE DENTISTRY IV",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -545,8 +578,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "SIADNT4021",
-      "name": "GENERAL ANESTHE",
+      "code": "DNT4021",
+      "name": "GENERAL ANESTHESIA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -556,8 +589,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "INEDNT4004",
-      "name": "INTERNAL MEDIC",
+      "code": "DNT4004",
+      "name": "INTERNAL MEDICINE",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -569,8 +602,8 @@ export const CURRICULUM = {
   ],
   "9": [
     {
-      "code": "LTHDNT5001",
-      "name": "DENTAL PUBLIC HEA",
+      "code": "DNT5001",
+      "name": "DENTAL PUBLIC HEALTH",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -580,8 +613,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "OGYDNT5007",
-      "name": "DEONTOL",
+      "code": "DNT5007",
+      "name": "DEONTOLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -591,8 +624,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "CEVDNT5041",
-      "name": "ENDODONTICSCLINICALPRACTI",
+      "code": "DNT5041",
+      "name": "ENDODONTICS CLINICAL PRACTICE V",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -602,8 +635,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSVDNT5042",
-      "name": "ENDODONTI",
+      "code": "DNT5042",
+      "name": "ENDODONTICS V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -613,8 +646,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "INEDNT5005",
-      "name": "FORENSIC MEDIC",
+      "code": "DNT5005",
+      "name": "FORENSIC MEDICINE",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -624,8 +657,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ENTDNT5043",
-      "name": "GRADUATION ASSIGNM",
+      "code": "DNT5043",
+      "name": "GRADUATION ASSIGNMENT",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -635,96 +668,30 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "OGYDNT5001",
-      "name": "IMPLANTOL",
-      "type": "Ders",
-      "required": false,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 1
-    },
-    {
-      "code": "OGYDNT5006",
-      "name": "OPTHALMOL",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 1
-    },
-    {
-      "code": "CEVDNT5029",
-      "name": "ORALANDMAXILLOFACIALRADIOLOGYCLINICALPRACTI",
-      "type": "Uygulamalı Ders",
-      "required": true,
-      "T": 0,
-      "U": 2,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 4
-    },
-    {
-      "code": "CEVDNT5027",
-      "name": "ORALSURGERYCLINICALPRACTI",
-      "type": "Uygulamalı Ders",
-      "required": true,
-      "T": 0,
-      "U": 2,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 4
-    },
-    {
-      "code": "CEVDNT5031",
-      "name": "ORTHODONTICSCLINICALPRACTI",
-      "type": "Uygulamalı Ders",
-      "required": true,
-      "T": 0,
-      "U": 2,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 4
-    },
-    {
-      "code": "OGYDNT5003",
-      "name": "OTORHINOLARYNGOL",
-      "type": "Ders",
-      "required": true,
-      "T": 1,
-      "U": 0,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 1
-    },
-    {
-      "code": "CEVDNT5033",
-      "name": "PEDODONTICSCLINICALPRACTI",
-      "type": "Uygulamalı Ders",
-      "required": true,
-      "T": 0,
-      "U": 2,
-      "L": 0,
-      "TK": 1,
-      "AKTS": 4
-    },
-    {
-      "code": "CSVDNT5034",
-      "name": "PEDODONTI",
+      "code": "DNT5001",
+      "name": "IMPLANTOLOGY",
       "type": "Ders",
       "required": false,
       "T": 1,
       "U": 0,
       "L": 0,
       "TK": 1,
-      "AKTS": 2
+      "AKTS": 1
     },
     {
-      "code": "CEVDNT5035",
-      "name": "PERIODONTOLOGYCLINICALPRACTI",
+      "code": "DNT5006",
+      "name": "OPTHALMOLOGY",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "DNT5029",
+      "name": "ORAL AND MAXILLOFACIAL RADIOLOGY CLINICAL PRACTICE V",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -734,8 +701,52 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYVDNT5036",
-      "name": "PERIODONTOLO",
+      "code": "DNT5027",
+      "name": "ORAL SURGERY CLINICAL PRACTICE V",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 4
+    },
+    {
+      "code": "DNT5031",
+      "name": "ORTHODONTICS CLINICAL PRACTICE V",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 4
+    },
+    {
+      "code": "DNT5003",
+      "name": "OTORHINOLARYNGOLOGY",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "DNT5033",
+      "name": "PEDODONTICS CLINICAL PRACTICE V",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 4
+    },
+    {
+      "code": "DNT5034",
+      "name": "PEDODONTICS V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -745,8 +756,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CEVDNT5037",
-      "name": "PROSTHODONTICSCLINICALPRACTI",
+      "code": "DNT5035",
+      "name": "PERIODONTOLOGY CLINICAL PRACTICE V",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -756,8 +767,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CEVDNT5039",
-      "name": "RESTORATIVEDENTISTRYCLINICALPRACTI",
+      "code": "DNT5036",
+      "name": "PERIODONTOLOGY V",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "DNT5037",
+      "name": "PROSTHODONTICS CLINICAL PRACTICE V",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -767,8 +789,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RYVDNT5040",
-      "name": "RESTORATIVEDENTIST",
+      "code": "DNT5039",
+      "name": "RESTORATIVE DENTISTRY CLINICAL PRACTICE V",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 4
+    },
+    {
+      "code": "DNT5040",
+      "name": "RESTORATIVE DENTISTRY V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -780,8 +813,8 @@ export const CURRICULUM = {
   ],
   "10": [
     {
-      "code": "OMYDNT5024",
-      "name": "DENTAL PRACTICE MANAGEMENT AND ERGON",
+      "code": "DNT5024",
+      "name": "DENTAL PRACTICE MANAGEMENT AND ERGONOMY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -791,8 +824,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NCYDNT5026",
-      "name": "FIRST AID AND MEDICAL EMERGE",
+      "code": "DNT5026",
+      "name": "FIRST AID AND MEDICAL EMERGENCY",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -802,8 +835,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "OGYDNT5004",
-      "name": "NEUROL",
+      "code": "DNT5004",
+      "name": "NEUROLOGY",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -813,8 +846,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "GYVDNT5030",
-      "name": "ORALANDMAXILLOFACIALRADIOLO",
+      "code": "DNT5030",
+      "name": "ORAL AND MAXILLOFACIAL RADIOLOGY V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -824,8 +857,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYVDNT5028",
-      "name": "ORALSURGE",
+      "code": "DNT5028",
+      "name": "ORAL SURGERY V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -835,8 +868,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CSVDNT5032",
-      "name": "ORTHODONTI",
+      "code": "DNT5032",
+      "name": "ORTHODONTICS V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -846,8 +879,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "CSVDNT5038",
-      "name": "PROSTHODONTI",
+      "code": "DNT5038",
+      "name": "PROSTHODONTICS V",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -857,8 +890,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "TRYDNT5002",
-      "name": "Sayfa2/324.06.202620:33:26PSYCHIA",
+      "code": "DNT5002",
+      "name": "Sayfa 2/3 24.06.2026 20:33:26 PSYCHIATRY",
       "type": "Ders",
       "required": true,
       "T": 1,

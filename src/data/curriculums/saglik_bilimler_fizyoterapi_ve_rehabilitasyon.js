@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -12,8 +12,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MEFITR1046",
-      "name": "BESLEN",
+      "code": "FITR1046",
+      "name": "BESLENME",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -23,8 +23,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RIFITR1137",
-      "name": "BİLGİSAYAR VE UYGULAMALA",
+      "code": "FITR1137",
+      "name": "BİLGİSAYAR VE UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -34,8 +34,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKFITR1008",
-      "name": "BİYOİSTATİST",
+      "code": "FITR1008",
+      "name": "BİYOİSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -45,8 +45,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİFITR1006",
-      "name": "DAVRANIŞ BİLİMLE",
+      "code": "FITR1006",
+      "name": "DAVRANIŞ BİLİMLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -56,8 +56,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İKFITR1004",
-      "name": "FİZ",
+      "code": "FITR1004",
+      "name": "FİZİK",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -67,8 +67,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞFITR1007",
-      "name": "FİZİK TEDAVİYE GİR",
+      "code": "FITR1007",
+      "name": "FİZİK TEDAVİYE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -78,8 +78,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIFITR1003",
-      "name": "FİZYOLOJ",
+      "code": "FITR1003",
+      "name": "FİZYOLOJİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -89,8 +89,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -100,8 +100,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "LİODYO1065",
-      "name": "İŞARET Dİ",
+      "code": "ODYO1065",
+      "name": "İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -111,8 +111,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİFITR1002",
-      "name": "LOKOMOTOR SİSTEM ANATOMİ",
+      "code": "FITR1002",
+      "name": "LOKOMOTOR SİSTEM ANATOMİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -122,8 +122,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİFITR1005",
-      "name": "MİKROBİYOLO",
+      "code": "FITR1005",
+      "name": "MİKROBİYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -133,8 +133,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ARFITR1017",
-      "name": "OBEZİTE VE KORUYUCU YAKLAŞIML",
+      "code": "FITR1017",
+      "name": "OBEZİTE VE KORUYUCU YAKLAŞIMLAR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -144,8 +144,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "UKFITR1030",
-      "name": "SAĞLIK İÇİN FİZİKSEL UYGUNL",
+      "code": "FITR1030",
+      "name": "SAĞLIK İÇİN FİZİKSEL UYGUNLUK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -155,8 +155,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RİFITR1139",
-      "name": "SUNUM VE İLETİŞİM BECERİLE",
+      "code": "FITR1139",
+      "name": "SUNUM VE İLETİŞİM BECERİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -166,8 +166,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -177,8 +177,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LEFITR1140",
-      "name": "TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADE",
+      "code": "FITR1140",
+      "name": "TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADELE",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -188,8 +188,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -199,8 +199,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -210,8 +210,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "ODTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -223,8 +223,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -234,8 +234,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKFITR1133",
-      "name": "BİYOFİZ",
+      "code": "FITR1133",
+      "name": "BİYOFİZİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -245,8 +245,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YAFITR1047",
-      "name": "BİYOKİM",
+      "code": "FITR1047",
+      "name": "BİYOKİMYA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -256,8 +256,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKFITR1138",
-      "name": "BİYOMEKAN",
+      "code": "FITR1138",
+      "name": "BİYOMEKANİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -267,8 +267,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ORFITR1033",
-      "name": "ENGELLİLERDE SP",
+      "code": "FITR1033",
+      "name": "ENGELLİLERDE SPOR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -278,8 +278,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "AMFITR1136",
-      "name": "ENGELLİLİK VE YAŞ",
+      "code": "FITR1136",
+      "name": "ENGELLİLİK VE YAŞAM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -289,8 +289,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIFITR1010",
-      "name": "FİZYOLOJİ",
+      "code": "FITR1010",
+      "name": "FİZYOLOJİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -300,8 +300,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİFITR1015",
-      "name": "FİZYOTERAPİVEREHABİLİTASYONDAETİKPRENSİPLE",
+      "code": "FITR1015",
+      "name": "FİZYOTERAPİ VE REHABİLİTASYONDA ETİK PRENSİPLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -311,8 +311,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MİFITR1009",
-      "name": "GENEL ANATO",
+      "code": "FITR1009",
+      "name": "GENEL ANATOMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -322,8 +322,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİFITR1134",
-      "name": "GÜNLÜK YAŞAM AKTİVİTELE",
+      "code": "FITR1134",
+      "name": "GÜNLÜK YAŞAM AKTİVİTELERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -333,8 +333,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -344,8 +344,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "JİFITR1011",
-      "name": "HİSTOLO",
+      "code": "FITR1011",
+      "name": "HİSTOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -366,8 +366,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİFITR1012",
-      "name": "PATOLO",
+      "code": "FITR1012",
+      "name": "PATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -377,8 +377,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IKFITR1031",
-      "name": "POSTÜR VE FARKINDAL",
+      "code": "FITR1031",
+      "name": "POSTÜR VE FARKINDALIK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -388,8 +388,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAFITR1019",
-      "name": "SAĞLIKLI YAŞLAN",
+      "code": "FITR1019",
+      "name": "SAĞLIKLI YAŞLANMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -399,8 +399,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "UKFITR1032",
-      "name": "SPOR İÇİN FİZİKSEL UYGUNL",
+      "code": "FITR1032",
+      "name": "SPOR İÇİN FİZİKSEL UYGUNLUK",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -410,8 +410,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "AODBYZ001",
-      "name": "TEMEL YAPAY ZEK",
+      "code": "DBYZ001",
+      "name": "TEMEL YAPAY ZEKAO",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -421,8 +421,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -432,8 +432,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -443,8 +443,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "ODAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -454,8 +454,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -467,8 +467,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "ĞIFITR2034",
-      "name": "AİLE VE ÇOCUK SAĞLI",
+      "code": "FITR2034",
+      "name": "AİLE VE ÇOCUK SAĞLIĞI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -478,8 +478,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "PİFITR2033",
-      "name": "AKUATERA",
+      "code": "FITR2033",
+      "name": "AKUATERAPİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -489,8 +489,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİFITR2023",
-      "name": "BALNEOLOJİ VE TIBBİ KLİMATOLO",
+      "code": "FITR2023",
+      "name": "BALNEOLOJİ VE TIBBİ KLİMATOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -500,8 +500,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİFITR2001",
-      "name": "EGZERSİZ FİZYOLOJİ",
+      "code": "FITR2001",
+      "name": "EGZERSİZ FİZYOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -533,8 +533,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "İIFITR2019",
-      "name": "FİZİKSELMODALİTELERVEELEKTROTERAP",
+      "code": "FITR2019",
+      "name": "FİZİKSEL MODALİTELER VE ELEKTROTERAPİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -544,8 +544,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIFITR2024",
-      "name": "FİZYOTERAPİDEÖLÇMEVEDEĞERLENDİRMEYÖNTEMLER",
+      "code": "FITR2024",
+      "name": "FİZYOTERAPİDE ÖLÇME VE DEĞERLENDİRME YÖNTEMLERİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -555,8 +555,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİFITR2021",
-      "name": "FONKSİYONEL ANATOMİ VE KİNEZYOLO",
+      "code": "FITR2021",
+      "name": "FONKSİYONEL ANATOMİ VE KİNEZYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -566,8 +566,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IMFITR2139",
-      "name": "İLK YARD",
+      "code": "FITR2139",
+      "name": "İLK YARDIM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -577,8 +577,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İMFITR2032",
-      "name": "NORMAL MOTOR GELİŞ",
+      "code": "FITR2032",
+      "name": "NORMAL MOTOR GELİŞİM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -588,8 +588,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİFITR2140",
-      "name": "NÖROANATO",
+      "code": "FITR2140",
+      "name": "NÖROANATOMİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -599,8 +599,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "DİFITR2022",
-      "name": "ORTOPE",
+      "code": "FITR2022",
+      "name": "ORTOPEDİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -632,8 +632,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "JİFITR2049",
-      "name": "REHABİLİTASYONDA PSİKOLO",
+      "code": "FITR2049",
+      "name": "REHABİLİTASYONDA PSİKOLOJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -643,8 +643,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIFITR2017",
-      "name": "TEDAVİHAREKETLERİVEPRENSİPLER",
+      "code": "FITR2017",
+      "name": "TEDAVİ HAREKETLERİ VE PRENSİPLERİ I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -654,8 +654,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "AJFITR2018",
-      "name": "TIBBİ MAS",
+      "code": "FITR2018",
+      "name": "TIBBİ MASAJ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -667,8 +667,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "PİFITR2135",
-      "name": "DANS VE MÜZİK TERA",
+      "code": "FITR2135",
+      "name": "DANS VE MÜZİK TERAPİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -689,8 +689,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "IIFITR2026",
-      "name": "FİZİKSEL MODALİTELER VE ELEKTROTERAPİ",
+      "code": "FITR2026",
+      "name": "FİZİKSEL MODALİTELER VE ELEKTROTERAPİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -700,8 +700,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIFITR2029",
-      "name": "FİZYOTERAPİDEÖLÇMEVEDEĞERLENDİRMEYÖNTEMLERİ",
+      "code": "FITR2029",
+      "name": "FİZYOTERAPİDE ÖLÇME VE DEĞERLENDİRME YÖNTEMLERİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -711,8 +711,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ARFITR2052",
-      "name": "İÇ VE CERRAHİ HASTALIKL",
+      "code": "FITR2052",
+      "name": "İÇ VE CERRAHİ HASTALIKLAR",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -722,8 +722,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAFITR2134",
-      "name": "KARİYER PLANLA",
+      "code": "FITR2134",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -733,8 +733,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİFITR2027",
-      "name": "KLİNİK NÖROLOJİ VE NÖROŞİRUR",
+      "code": "FITR2027",
+      "name": "KLİNİK NÖROLOJİ VE NÖROŞİRURJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -744,8 +744,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONFITR2136",
-      "name": "MANİPULASYON VE MOBİLİZASY",
+      "code": "FITR2136",
+      "name": "MANİPULASYON VE MOBİLİZASYON",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -777,8 +777,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "JİFITR2031",
-      "name": "PATOLOJİK KİNEZYOLO",
+      "code": "FITR2031",
+      "name": "PATOLOJİK KİNEZYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -799,8 +799,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "JİFITR2028",
-      "name": "ROMATOLO",
+      "code": "FITR2028",
+      "name": "ROMATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -810,8 +810,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "TEFITR2035",
-      "name": "SAĞLIK İÇİN FİZİKSEL AKTİVİ",
+      "code": "FITR2035",
+      "name": "SAĞLIK İÇİN FİZİKSEL AKTİVİTE",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -821,8 +821,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KAFITR2079",
-      "name": "SAĞLIKTA YAPAY ZE",
+      "code": "FITR2079",
+      "name": "SAĞLIKTA YAPAY ZEKA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -843,8 +843,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ĞIFITR2050",
-      "name": "SPORCU SAĞLI",
+      "code": "FITR2050",
+      "name": "SPORCU SAĞLIĞI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -854,8 +854,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIFITR2025",
-      "name": "TEDAVİ HAREKETLERİ VE PRENSİPLERİ",
+      "code": "FITR2025",
+      "name": "TEDAVİ HAREKETLERİ VE PRENSİPLERİ II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -865,8 +865,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JIFITR2137",
-      "name": "ZORUNLU YAZ STA",
+      "code": "FITR2137",
+      "name": "ZORUNLU YAZ STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -878,8 +878,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "PİFITR3149",
-      "name": "ERGOTERA",
+      "code": "FITR3149",
+      "name": "ERGOTERAPİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -889,8 +889,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RIFITR3133",
-      "name": "FİZYOTERAPİDEÖZELKONULA",
+      "code": "FITR3133",
+      "name": "FİZYOTERAPİDE ÖZEL KONULAR I",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -900,8 +900,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONFITR3150",
-      "name": "HALK SAĞLIĞINDA REHABİLİTASY",
+      "code": "FITR3150",
+      "name": "HALK SAĞLIĞINDA REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -911,8 +911,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONFITR3055",
-      "name": "KADINDOĞUMHASTALIKLARIVEREHABİLİTASY",
+      "code": "FITR3055",
+      "name": "KADIN DOĞUM HASTALIKLARI VE REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -922,8 +922,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİFITR3057",
-      "name": "KONUŞMA TERAPİ",
+      "code": "FITR3057",
+      "name": "KONUŞMA TERAPİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -933,8 +933,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RIFITR3045",
-      "name": "NÖROFİZYOLOJİKYAKLAŞIMLA",
+      "code": "FITR3045",
+      "name": "NÖROFİZYOLOJİK YAKLAŞIMLAR I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -944,8 +944,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NUFITR3032",
-      "name": "NÖROLOJİK HASTALIKLAR VE REHABİLİTASYO",
+      "code": "FITR3032",
+      "name": "NÖROLOJİK HASTALIKLAR VE REHABİLİTASYONU",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -955,8 +955,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONFITR3152",
-      "name": "ONKOLOJİK FİZYOTERAPİ VE REHABİLİTASY",
+      "code": "FITR3152",
+      "name": "ONKOLOJİK FİZYOTERAPİ VE REHABİLİTASYON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -966,8 +966,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "NUFITR3056",
-      "name": "ORTEZ REHABİLİTASYO",
+      "code": "FITR3056",
+      "name": "ORTEZ REHABİLİTASYONU",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -977,8 +977,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NUFITR3053",
-      "name": "ORTOPEDİK HASTALIKLAR VE REHABİLİTASYO",
+      "code": "FITR3053",
+      "name": "ORTOPEDİK HASTALIKLAR VE REHABİLİTASYONU",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -988,8 +988,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NUFITR3054",
-      "name": "PEDİATRİK HASTALIKLAR VE REHABİLİTASYO",
+      "code": "FITR3054",
+      "name": "PEDİATRİK HASTALIKLAR VE REHABİLİTASYONU",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -999,8 +999,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MIFITR3137",
-      "name": "REHABİLİTASYONDASONTEKNOLOJİLERİNKULLANI",
+      "code": "FITR3137",
+      "name": "REHABİLİTASYONDA SON TEKNOLOJİLERİN KULLANIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1010,8 +1010,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "İKFITR3148",
-      "name": "SAĞLIKTA GİRİŞİMCİL",
+      "code": "FITR3148",
+      "name": "SAĞLIKTA GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1023,8 +1023,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "RIFITR3048",
-      "name": "ALTERNATİF TEDAVİ YAKLAŞIMLA",
+      "code": "FITR3048",
+      "name": "ALTERNATİF TEDAVİ YAKLAŞIMLARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1034,8 +1034,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ONFITR3041",
-      "name": "ENDÜSTRİDE FİZYOTERAPİ VE REHABİLİTASY",
+      "code": "FITR3041",
+      "name": "ENDÜSTRİDE FİZYOTERAPİ VE REHABİLİTASYON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1045,8 +1045,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "IIFITR3142",
-      "name": "FİZYOTERAPİDE ÖZEL KONULAR",
+      "code": "FITR3142",
+      "name": "FİZYOTERAPİDE ÖZEL KONULAR II",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1056,8 +1056,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ERFITR3037",
-      "name": "FİZYOTERAPİDE REKREASYONEL AKTİVİTEL",
+      "code": "FITR3037",
+      "name": "FİZYOTERAPİDE REKREASYONEL AKTİVİTELER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1067,8 +1067,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "JİFITR3140",
-      "name": "FİZYOTERAPİSTLER İÇİN FARMAKOLO",
+      "code": "FITR3140",
+      "name": "FİZYOTERAPİSTLER İÇİN FARMAKOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1078,8 +1078,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ONFITR3130",
-      "name": "GERİATRİK REHABİLİTASY",
+      "code": "FITR3130",
+      "name": "GERİATRİK REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1089,8 +1089,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İMFITR3147",
-      "name": "HASTA İLE İLETİŞ",
+      "code": "FITR3147",
+      "name": "HASTA İLE İLETİŞİM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1100,8 +1100,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "NUFITR3047",
-      "name": "KARDİYAK REHABİLİTASYO",
+      "code": "FITR3047",
+      "name": "KARDİYAK REHABİLİTASYONU",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1111,8 +1111,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİFITR3141",
-      "name": "KLİNİK TANI YÖNTEMLE",
+      "code": "FITR3141",
+      "name": "KLİNİK TANI YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 1,
@@ -1122,8 +1122,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ONFITR3039",
-      "name": "MESLEKİ REHABİLİTASY",
+      "code": "FITR3039",
+      "name": "MESLEKİ REHABİLİTASYON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1133,8 +1133,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "IIFITR3050",
-      "name": "NÖROFİZYOLOJİK YAKLAŞIMLAR",
+      "code": "FITR3050",
+      "name": "NÖROFİZYOLOJİK YAKLAŞIMLAR II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1144,8 +1144,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONFITR3044",
-      "name": "NÖROŞİRURJİKHASTALIKLARVEREHABİLİTASY",
+      "code": "FITR3044",
+      "name": "NÖROŞİRURJİK HASTALIKLAR VE REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1155,8 +1155,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NUFITR3059",
-      "name": "PROTEZ REHABİLİTASYO",
+      "code": "FITR3059",
+      "name": "PROTEZ REHABİLİTASYONU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1166,8 +1166,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "ONFITR3046",
-      "name": "PULMONER REHABİLİTASY",
+      "code": "FITR3046",
+      "name": "PULMONER REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1177,8 +1177,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONFITR3042",
-      "name": "Sayfa 2/4 24.06.2026 20:38:32 ROMATOLOJİK HASTALIKLAR VE REHABİLİTASY",
+      "code": "FITR3042",
+      "name": "Sayfa 2/4 24.06.2026 20:38:32 ROMATOLOJİK HASTALIKLAR VE REHABİLİTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1188,8 +1188,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİFITR3139",
-      "name": "SPOR FİZYOTERAPİ",
+      "code": "FITR3139",
+      "name": "SPOR FİZYOTERAPİSİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1199,8 +1199,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JIFITR3079",
-      "name": "ZORUNLU YAZ STA",
+      "code": "FITR3079",
+      "name": "ZORUNLU YAZ STAJI",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -1212,8 +1212,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "TİFITR4077",
-      "name": "ARAŞTIRMA YÖNTEMLERİ VE DERGİ SAA",
+      "code": "FITR4077",
+      "name": "ARAŞTIRMA YÖNTEMLERİ VE DERGİ SAATİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1223,8 +1223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAFITR4161",
-      "name": "ELCERRAHİSİVEROMATOLOJİKREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4161",
+      "name": "EL CERRAHİSİ VE ROMATOLOJİK REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1234,8 +1234,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IMFITR4079",
-      "name": "EVDE BAK",
+      "code": "FITR4079",
+      "name": "EVDE BAKIM",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1245,8 +1245,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "MAFITR4155",
-      "name": "FİZİKTEDAVİVEREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4155",
+      "name": "FİZİK TEDAVİ VE REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1256,8 +1256,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4160",
-      "name": "GÖĞÜSHASTALIKLARINDAREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4160",
+      "name": "GÖĞÜS HASTALIKLARINDA REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1267,8 +1267,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4159",
-      "name": "KALPDAMARCERRAHİSİVEKARDİYAKREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4159",
+      "name": "KALP DAMAR CERRAHİSİ VE KARDİYAK REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1278,8 +1278,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MEFITR4081",
-      "name": "KLİNİK PROBLEM ÇÖZ",
+      "code": "FITR4081",
+      "name": "KLİNİK PROBLEM ÇÖZME",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1289,8 +1289,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAFITR4156",
-      "name": "NÖROLOJİKVENÖROŞİRURJİKREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4156",
+      "name": "NÖROLOJİK VE NÖROŞİRURJİK REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1300,8 +1300,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4154",
-      "name": "ORTOPEDİK REHABİLİTASYON KLİNİK UYGULA",
+      "code": "FITR4154",
+      "name": "ORTOPEDİK REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1311,8 +1311,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4158",
-      "name": "PEDİATRİK REHABİLİTASYON KLİNİK UYGULA",
+      "code": "FITR4158",
+      "name": "PEDİATRİK REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1322,8 +1322,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "KUFITR4148",
-      "name": "SAĞLIK HUKU",
+      "code": "FITR4148",
+      "name": "SAĞLIK HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1333,8 +1333,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "MIFITR4078",
-      "name": "SOSYAL SORUMLULUK KAVRA",
+      "code": "FITR4078",
+      "name": "SOSYAL SORUMLULUK KAVRAMI",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1344,8 +1344,8 @@ export const CURRICULUM = {
       "AKTS": 11
     },
     {
-      "code": "MAFITR4157",
-      "name": "YOĞUNBAKIMDAREHABİLİTASYONKLİNİKUYGULA",
+      "code": "FITR4157",
+      "name": "YOĞUN BAKIMDA REHABİLİTASYON KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1355,8 +1355,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "ONFITR4152",
-      "name": "YÖNETİM ORGANİZASY",
+      "code": "FITR4152",
+      "name": "YÖNETİM ORGANİZASYON",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -1368,8 +1368,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "MAFITR4162",
-      "name": "BİTİRMEPROJESİFITR4080DönemProjesiZorunlu400460ELCERRAHİSİVEROMATOLOJİKREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4162",
+      "name": "BİTİRME PROJESİFITR4080Dönem ProjesiZorunlu400460 EL CERRAHİSİ VE ROMATOLOJİK REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1379,8 +1379,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4163",
-      "name": "FİZİKTEDAVİVEREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4163",
+      "name": "FİZİK TEDAVİ VE REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1390,8 +1390,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4164",
-      "name": "GÖĞÜSHASTALIKLARINDAREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4164",
+      "name": "GÖĞÜS HASTALIKLARINDA REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1401,8 +1401,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4165",
-      "name": "KALPDAMARCERRAHİSİVEKARDİYAKREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4165",
+      "name": "KALP DAMAR CERRAHİSİ VE KARDİYAK REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1412,8 +1412,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4166",
-      "name": "NÖROLOJİKVENÖROŞİRURJİKREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4166",
+      "name": "NÖROLOJİK VE NÖROŞİRURJİK REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1423,8 +1423,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4167",
-      "name": "ORTOPEDİKREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4167",
+      "name": "ORTOPEDİK REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1434,8 +1434,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4168",
-      "name": "PEDİATRİKREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4168",
+      "name": "PEDİATRİK REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1445,8 +1445,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAFITR4169",
-      "name": "YOĞUNBAKIMDAREHABİLİTASYON-KLİNİKUYGULA",
+      "code": "FITR4169",
+      "name": "YOĞUN BAKIMDA REHABİLİTASYON - KLİNİK UYGULAMA",
       "type": "Ders",
       "required": true,
       "T": 2,

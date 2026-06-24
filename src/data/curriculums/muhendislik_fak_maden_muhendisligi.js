@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KIMAMU1900",
-      "name": "FİZİ",
+      "code": "MAMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RYMAMU119",
-      "name": "GENERAL CHEMIST",
+      "code": "MAMU119",
+      "name": "GENERAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "ĞİMAMU1111",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "MAMU1111",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞMAMU1902",
-      "name": "MADEN MÜHENDİSLİĞİNE GİR",
+      "code": "MAMU1902",
+      "name": "MADEN MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIMAMU1924",
-      "name": "MATHEMATIC",
+      "code": "MAMU1924",
+      "name": "MATHEMATICS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "HIMAMU1110",
-      "name": "TECHNICALENGLIS",
+      "code": "MAMU1110",
+      "name": "TECHNICAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMAMU1901",
-      "name": "FİZİK",
+      "code": "MAMU1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GENEL JEOLOJİMAMU1274DersZorunlu2102.530 GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GENEL JEOLOJİMAMU1274DersZorunlu2102.530 GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "RYMAMU1277",
-      "name": "INORGANIC CHEMIST",
+      "code": "MAMU1277",
+      "name": "INORGANIC CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIMAMU1925",
-      "name": "MATHEMATICS",
+      "code": "MAMU1925",
+      "name": "MATHEMATICS II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIMAMU1276",
-      "name": "TECHNICAL ENGLISH",
+      "code": "MAMU1276",
+      "name": "TECHNICAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODTD0002",
-      "name": "TEKNİK RESİMMAMU1275-YDersZorunlu3103.520 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TEKNİK RESİMMAMU1275-YDersZorunlu3103.520 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -238,8 +238,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "NGMAMU2190",
-      "name": "AGGREGATE AND CEMENT TECHNOLOGYMAMU21101DersSeçmeli300343 BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ MAMU2199-YDersZorunlu202320 CHEMISTRY FOR MINI",
+      "code": "1101",
+      "name": "AGGREGATE AND CEMENT TECHNOLOGYMAMU2",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -249,8 +249,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERMAMU2195",
-      "name": "DİFERANSİYEL DENKLEML",
+      "code": "MAMU2190",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ MAMU2199-YDersZorunlu202320 CHEMISTRY FOR MINING",
+      "type": "Ders",
+      "required": false,
+      "T": 3,
+      "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 4
+    },
+    {
+      "code": "MAMU2195",
+      "name": "DİFERANSİYEL DENKLEMLER",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -282,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İKMAMU2191",
-      "name": "JEOİSTATİST",
+      "code": "MAMU2191",
+      "name": "JEOİSTATİSTİK",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -293,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MSTAJI417",
-      "name": "KURU",
+      "code": "STAJI417",
+      "name": "KURUM",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -304,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ZIMAMU2183",
-      "name": "MADENLERDE HAZIRLIK VE KA",
+      "code": "MAMU2183",
+      "name": "MADENLERDE HAZIRLIK VE KAZI",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -315,8 +326,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONMAMU2180",
-      "name": "MAKİNE ELEMANLARIMAMU21102-İDersSeçmeli300344 MALZEMEMAMU21103-İDersSeçmeli300344 MINE VALUATI",
+      "code": "MAMU2180",
+      "name": "MAKİNE ELEMANLARIMAMU21102-İDersSeçmeli300344 MALZEMEMAMU21103-İDersSeçmeli300344 MINE VALUATION",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -348,8 +359,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKMAMU2181",
-      "name": "STAT",
+      "code": "MAMU2181",
+      "name": "STATİK",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -361,8 +372,19 @@ export const CURRICULUM = {
   ],
   "4": [
     {
+      "code": "2101",
+      "name": "AÇIK İŞLETME YÖNTEMLERİMAMU2123-YDersZorunlu200240 DRILLING TECHNIQUESMAMU2",
+      "type": "Ders",
+      "required": false,
+      "T": 3,
+      "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 4
+    },
+    {
       "code": "PFOD0008",
-      "name": "AÇIK İŞLETME YÖNTEMLERİMAMU2123-YDersZorunlu200240 DRILLING TECHNIQUESMAMU22101DersSeçmeli300345 EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+      "name": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
       "type": "Formasyon Dersi",
       "required": false,
       "T": 3,
@@ -372,19 +394,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAODKP0001",
-      "name": "ENERGY SOURCESMAMU22100DersSeçmeli300345 HARİTA BİLGİSİMAMU2092-YDersZorunlu2102.530 İŞ HUKUKUMAMU22105DersSeçmeli200226 KARİYER PLANLA",
+      "code": "2100",
+      "name": "ENERGY SOURCESMAMU2",
       "type": "Ders",
       "required": false,
-      "T": 1,
+      "T": 3,
       "U": 0,
       "L": 0,
-      "TK": 1,
-      "AKTS": 2
+      "TK": 3,
+      "AKTS": 4
     },
     {
-      "code": "RIMAMU2203",
-      "name": "MADEN YATAKLARIMAMU2085-YDersSeçmeli200226 MADENCİLİKTE NANOTEKNOLOJİ UYGULAMALA",
+      "code": "2105",
+      "name": "HARİTA BİLGİSİMAMU2092-YDersZorunlu2102.530 İŞ HUKUKUMAMU2",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -394,8 +416,30 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ETMAMU2184",
-      "name": "MUKAVEM",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "MAMU2203",
+      "name": "MADEN YATAKLARIMAMU2085-YDersSeçmeli200226 MADENCİLİKTE NANOTEKNOLOJİ UYGULAMALARI",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "MAMU2184",
+      "name": "MUKAVEMET",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -438,8 +482,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İZMAMU2201",
-      "name": "SAYISAL ANAL",
+      "code": "MAMU2201",
+      "name": "SAYISAL ANALİZ",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -460,8 +504,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKMAMU2202",
-      "name": "SÜRDÜRÜLEBİLİR MADENCİLİK VE ET",
+      "code": "MAMU2202",
+      "name": "SÜRDÜRÜLEBİLİR MADENCİLİK VE ETİK",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -473,8 +517,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "NGMAMU2212",
-      "name": "ADVANCED EXPLOSIVE ENGINEERI",
+      "code": "MAMU2212",
+      "name": "ADVANCED EXPLOSIVE ENGINEERING",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -484,8 +528,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "AIMAMU2207",
-      "name": "CEVHERHAZIRLAM",
+      "code": "MAMU2207",
+      "name": "CEVHER HAZIRLAMA I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -495,8 +539,19 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CSMAMU2206",
-      "name": "ENDÜSTRİYEL MİNERALLERMAMU31103DersSeçmeli300348 FLUID MECHANI",
+      "code": "1103",
+      "name": "ENDÜSTRİYEL MİNERALLERMAMU3",
+      "type": "Ders",
+      "required": false,
+      "T": 3,
+      "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 4
+    },
+    {
+      "code": "MAMU2206",
+      "name": "FLUID MECHANICS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -506,8 +561,19 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİMAMU3101",
-      "name": "GENEL JEOFİZİKMAMU31100DersSeçmeli300348 KAYA MEKANİ",
+      "code": "1100",
+      "name": "GENEL JEOFİZİKMAMU3",
+      "type": "Ders",
+      "required": false,
+      "T": 3,
+      "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 4
+    },
+    {
+      "code": "MAMU3101",
+      "name": "KAYA MEKANİĞİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -517,8 +583,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ZİMAMU2205",
-      "name": "MADEN SİSTEM ANALİ",
+      "code": "MAMU2205",
+      "name": "MADEN SİSTEM ANALİZİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -528,8 +594,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MEMAMU2210",
-      "name": "MADENCİLİKPROJELERİHAZIRLAMAVEDEĞERLENDİR",
+      "code": "MAMU2210",
+      "name": "MADENCİLİK PROJELERİ HAZIRLAMA VE DEĞERLENDİRME",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -539,8 +605,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MİMAMU2208",
-      "name": "MADENCİLİKTE İSG VE RİSK YÖNETİ",
+      "code": "MAMU2208",
+      "name": "MADENCİLİKTE İSG VE RİSK YÖNETİMİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -550,8 +616,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİMAMU2209",
-      "name": "MADENCİLİKTE ZEMİN MEKANİ",
+      "code": "MAMU2209",
+      "name": "MADENCİLİKTE ZEMİN MEKANİĞİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -561,8 +627,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ATMAMU2204",
-      "name": "MADENLERDE NAKLİY",
+      "code": "MAMU2204",
+      "name": "MADENLERDE NAKLİYAT",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -572,8 +638,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ESMAMU2207",
-      "name": "MINING ELECTROTECHNIQU",
+      "code": "MAMU2207",
+      "name": "MINING ELECTROTECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -583,8 +649,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYMAMU2211",
-      "name": "PROCESS MINERALO",
+      "code": "MAMU2211",
+      "name": "PROCESS MINERALOGY",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -596,8 +662,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "MEMAMU3286",
-      "name": "AKIM ŞEMASI GELİŞTİR",
+      "code": "MAMU3286",
+      "name": "AKIM ŞEMASI GELİŞTİRME",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -607,8 +673,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "SİMAMU3006",
-      "name": "CEVHER HAZIRLAMA IIMAMU3282DersZorunlu2012.540 DELME VE PATLATMA TEKNOLOJİ",
+      "code": "MAMU3006",
+      "name": "CEVHER HAZIRLAMA IIMAMU3282DersZorunlu2012.540 DELME VE PATLATMA TEKNOLOJİSİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -618,8 +684,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ERMAMU3009",
-      "name": "İSTATİSTİKMAMU3279-YDersZorunlu200260 KAZI MEKANİZASYONUMAMU3283-YDersZorunlu2102.540 KRİTİK HAMMADDEL",
+      "code": "MAMU3009",
+      "name": "İSTATİSTİKMAMU3279-YDersZorunlu200260 KAZI MEKANİZASYONUMAMU3283-YDersZorunlu2102.540 KRİTİK HAMMADDELER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -629,8 +695,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "GNMAMU3007",
-      "name": "MINERAL PROCESSING PLANT DESI",
+      "code": "MAMU3007",
+      "name": "MINERAL PROCESSING PLANT DESIGN",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -640,8 +706,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİMAMU3278",
-      "name": "MÜHENDİSLİK JEOLOJİ",
+      "code": "MAMU3278",
+      "name": "MÜHENDİSLİK JEOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -651,8 +717,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ONMAMU3008",
-      "name": "ORE CHARACTERIZATI",
+      "code": "MAMU3008",
+      "name": "ORE CHARACTERIZATION",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -662,8 +728,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİMAMU3287",
-      "name": "ÖĞÜTME TEKNOLOJİLERİMAMU3285-İDersSeçmeli3003410 ŞEV STABİLİTE",
+      "code": "MAMU3287",
+      "name": "ÖĞÜTME TEKNOLOJİLERİMAMU3285-İDersSeçmeli3003410 ŞEV STABİLİTESİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -673,8 +739,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "NTMAMU3284",
-      "name": "TAHKİMATMAMU3281-YDersZorunlu2102.530 WASTE MANAGEME",
+      "code": "MAMU3284",
+      "name": "TAHKİMATMAMU3281-YDersZorunlu2102.530 WASTE MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -686,8 +752,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "İIMAMU4195",
-      "name": "BİTİRMEPROJES",
+      "code": "MAMU4195",
+      "name": "BİTİRME PROJESİ I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -697,8 +763,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "MAMAMU4106",
-      "name": "CBS VE UZAKTAN ALGILA",
+      "code": "MAMU4106",
+      "name": "CBS VE UZAKTAN ALGILAMA",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -708,8 +774,19 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "NTMAMU4103",
-      "name": "COMPUTER APPLICATIONS IN MINERAL PROCESSING MAMU41100Uygulamalı DersSeçmeli2203411 KÖMÜR HAZIRLAMAMAMU4196-YDersZorunlu2012.530 MADEN MAKİNELERİMAMU4197-YDersZorunlu220330 MADENLERDE HAVALANDIRMAMAMU4198-İDersZorunlu220330 MERMER TEKNOLOJİSİMAMU41103-İDersSeçmeli3003412 METALİK CEVHERLERİ ZENGİNLEŞTİRME YÖNTEMLERİ MAMU41102-İDersSeçmeli3003412 MINING AND ENVIRONME",
+      "code": "1100",
+      "name": "COMPUTER APPLICATIONS IN MINERAL PROCESSING MAMU4",
+      "type": "Uygulamalı Ders",
+      "required": false,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 41
+    },
+    {
+      "code": "MAMU4103",
+      "name": "KÖMÜR HAZIRLAMAMAMU4196-YDersZorunlu2012.530 MADEN MAKİNELERİMAMU4197-YDersZorunlu220330 MADENLERDE HAVALANDIRMAMAMU4198-İDersZorunlu220330 MERMER TEKNOLOJİSİMAMU41103-İDersSeçmeli3003412 METALİK CEVHERLERİ ZENGİNLEŞTİRME YÖNTEMLERİ MAMU41102-İDersSeçmeli3003412 MINING AND ENVIRONMENT",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -719,8 +796,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESMAMU4301",
-      "name": "MÜHENDİSLİK ETİĞİMAMU41104-İDersSeçmeli3003412 ORGANIZATION AND MANAGEMENT IN MIN",
+      "code": "MAMU4301",
+      "name": "MÜHENDİSLİK ETİĞİMAMU41104-İDersSeçmeli3003412 ORGANIZATION AND MANAGEMENT IN MINES",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -730,8 +807,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ONMAMU4199",
-      "name": "SOLID LIQUID SEPARATI",
+      "code": "MAMU4199",
+      "name": "SOLID LIQUID SEPARATION",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -741,8 +818,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMAMU4104",
-      "name": "YERALTI DOLGU YÖNTEMLE",
+      "code": "MAMU4104",
+      "name": "YERALTI DOLGU YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -754,8 +831,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "NGMAMU4205",
-      "name": "Sayfa 2/3 24.06.2026 20:36:56 ADVANCED TECHNOLOGIES IN MINI",
+      "code": "MAMU4205",
+      "name": "Sayfa 2/3 24.06.2026 20:36:56 ADVANCED TECHNOLOGIES IN MINING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -765,8 +842,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "NGMAMU4203",
-      "name": "BİTİRME PROJESİ IIMAMU4025-İUygulamalı DersZorunlu040240 COMPUTER APPLICATIONS IN MINI",
+      "code": "MAMU4203",
+      "name": "BİTİRME PROJESİ IIMAMU4025-İUygulamalı DersZorunlu040240 COMPUTER APPLICATIONS IN MINING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -776,8 +853,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "ONMAMU4202",
-      "name": "FLOTASY",
+      "code": "MAMU4202",
+      "name": "FLOTASYON",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -787,8 +864,19 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİMAMU4201",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 KİMYASAL ZENGİNLEŞTİRME YÖNTEMLE",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "MAMU4201",
+      "name": "KİMYASAL ZENGİNLEŞTİRME YÖNTEMLERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -798,8 +886,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "KUMAMU4200",
-      "name": "MADEN HUKU",
+      "code": "MAMU4200",
+      "name": "MADEN HUKUKU",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -809,8 +897,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİMAMU4204",
-      "name": "MADENCİLİKTE ACİL DURUM VE KRİZ YÖNETİ",
+      "code": "MAMU4204",
+      "name": "MADENCİLİKTE ACİL DURUM VE KRİZ YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -820,8 +908,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "GYMAMU4108",
-      "name": "MINING AND PROCESSING TERMINOLO",
+      "code": "MAMU4108",
+      "name": "MINING AND PROCESSING TERMINOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -831,8 +919,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "NGMAMU4300",
-      "name": "SOLUTION CHEMISTRY IN MINERAL PROCESSI",
+      "code": "MAMU4300",
+      "name": "SOLUTION CHEMISTRY IN MINERAL PROCESSING",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -842,8 +930,8 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "NGMAMU4298",
-      "name": "SURFACE CHEMISTRY IN MINERAL PROCESSI",
+      "code": "MAMU4298",
+      "name": "SURFACE CHEMISTRY IN MINERAL PROCESSING",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -853,12 +941,34 @@ export const CURRICULUM = {
       "AKTS": 41
     },
     {
-      "code": "RİMAMU4105",
-      "name": "TÜNEL AÇMA YÖNTEMLE",
+      "code": "MAMU4105",
+      "name": "TÜNEL AÇMA YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 3,
       "U": 0,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 51
+    },
+    {
+      "code": "2101",
+      "name": "UYGULAMALI GİRİŞİMCİLİKMAMU4",
+      "type": "Uygulamalı Ders",
+      "required": false,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 51
+    },
+    {
+      "code": "2100",
+      "name": "ÜRETİM METALURJİSİMAMU4",
+      "type": "Uygulamalı Ders",
+      "required": false,
+      "T": 2,
+      "U": 2,
       "L": 0,
       "TK": 3,
       "AKTS": 51

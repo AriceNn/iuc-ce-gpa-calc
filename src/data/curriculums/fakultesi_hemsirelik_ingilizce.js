@@ -2,8 +2,8 @@ export const CURRICULUM = {
   "0": [],
   "1": [
     {
-      "code": "MYIHMS1005",
-      "name": "ANATO",
+      "code": "IHMS1005",
+      "name": "ANATOMY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -13,8 +13,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SIIHMS1010",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENT",
+      "code": "IHMS1010",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -24,8 +24,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RYIHMS1007",
-      "name": "BIOCHEMIST",
+      "code": "IHMS1007",
+      "name": "BIOCHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -35,8 +35,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IPIHMS1008",
-      "name": "HUMAN BEHAVIOR AND RELATIONSH",
+      "code": "IHMS1008",
+      "name": "HUMAN BEHAVIOR AND RELATIONSHIP",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -46,8 +46,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "PHIHMS1006",
-      "name": "NURSINGCONSEPTS,PRINCIPLESANDNURSINGPHILOSO",
+      "code": "IHMS1006",
+      "name": "NURSING CONSEPTS, PRINCIPLES AND NURSING PHILOSOPH",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -57,8 +57,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "GYIHMS1001",
-      "name": "PHYSIOLO",
+      "code": "IHMS1001",
+      "name": "PHYSIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -68,8 +68,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NIIODA1001",
-      "name": "PRINCIPLESOFATATURKANDTHEHİSTORYOFTHEREFORMATIO",
+      "code": "IODA1001",
+      "name": "PRINCIPLES OF ATATURK AND THE HİSTORY OF THE REFORMATION I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -79,8 +79,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SIIHMS1011",
-      "name": "TURKISHLANGUAGEFORFOREIGNSTUDENT",
+      "code": "IHMS1011",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -90,8 +90,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "EIIOTD1001",
-      "name": "TURKISHLANGUAG",
+      "code": "IOTD1001",
+      "name": "TURKISH LANGUAGE I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -103,8 +103,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIIDOA1002",
-      "name": "ATATURKSPRINCIPLESANDHISTORYOFTURKISHREVOLUTION",
+      "code": "IDOA1002",
+      "name": "ATATURK S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -114,8 +114,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIIHMS1012",
-      "name": "ATATURK'SPRINCIPLESANDHISTORYOFTURKISHREVOLUTIONFORFOREIGNSTUDENTS",
+      "code": "IHMS1012",
+      "name": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -125,8 +125,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "NGODCP0001",
-      "name": "CAREER PLANNI",
+      "code": "ODCP0001",
+      "name": "CAREER PLANNING",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -136,8 +136,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONIHMS4049",
-      "name": "FUNDEMENTALSOFNURSINGIHEM1004UygulamalıDersZorunlu49410.5150FUTURESTUDIESANDARTIFICIALINTELLIGENCEINNURSINGEDUCATI",
+      "code": "IHMS4049",
+      "name": "FUNDEMENTALS OF NURSINGIHEM1004Uygulamalı DersZorunlu49410.5150 FUTURE STUDIES AND ARTIFICIAL INTELLIGENCE IN NURSING EDUCATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -147,8 +147,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYIHMS1006",
-      "name": "MIKROBIOLOGY-PARAZITOLO",
+      "code": "IHMS1006",
+      "name": "MIKROBIOLOGY-PARAZITOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -158,8 +158,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "GYIHMS1009",
-      "name": "PATHOLO",
+      "code": "IHMS1009",
+      "name": "PATHOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -169,8 +169,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "GYIHMS1003",
-      "name": "PHARMACOLO",
+      "code": "IHMS1003",
+      "name": "PHARMACOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -180,8 +180,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "HIIHMS3034",
-      "name": "PROFESSIONALENGLIS",
+      "code": "IHMS3034",
+      "name": "PROFESSIONAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -191,8 +191,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONIHMS2068",
-      "name": "RATIONAL DRUG ADMINISTRATI",
+      "code": "IHMS2068",
+      "name": "RATIONAL DRUG ADMINISTRATION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -202,8 +202,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIIHMS1013",
-      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS",
+      "code": "IHMS1013",
+      "name": "TURKISH LANGUAGE FOR FOREIGN STUDENTS II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -213,8 +213,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIIOTD1002",
-      "name": "TURKISH LANGUAGE",
+      "code": "IOTD1002",
+      "name": "TURKISH LANGUAGE II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -226,8 +226,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "NSIHMS2002",
-      "name": "ADDICTIO",
+      "code": "IHMS2002",
+      "name": "ADDICTIONS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -237,8 +237,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ESIHMS2000",
-      "name": "COMPLEMENTARY AND INTEGRATIVE THERAPI",
+      "code": "IHMS2000",
+      "name": "COMPLEMENTARY AND INTEGRATIVE THERAPIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -248,8 +248,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERIHMS2056",
-      "name": "COMPUT",
+      "code": "IHMS2056",
+      "name": "COMPUTER",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -281,8 +281,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "NGIHMS2012",
-      "name": "ETHICS IN NURSI",
+      "code": "IHMS2012",
+      "name": "ETHICS IN NURSING",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -292,8 +292,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIIODG0001",
-      "name": "FINEART",
+      "code": "IODG0001",
+      "name": "FINE ARTS I",
       "type": "Ortak Ders",
       "required": true,
       "T": 1,
@@ -303,8 +303,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "NTIHMS2013",
-      "name": "HEALTH ASSESSME",
+      "code": "IHMS2013",
+      "name": "HEALTH ASSESSMENT",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -336,8 +336,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONIHMS2011",
-      "name": "PATIENT EDUCATI",
+      "code": "IHMS2011",
+      "name": "PATIENT EDUCATION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -347,8 +347,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONIHMS2064",
-      "name": "PRINCIPLES OF NUTRITI",
+      "code": "IHMS2064",
+      "name": "PRINCIPLES OF NUTRITION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -358,8 +358,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIIHMS3039",
-      "name": "PROFESSIONAL ENGLISH",
+      "code": "IHMS3039",
+      "name": "PROFESSIONAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -371,8 +371,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "LSIHMS2014",
-      "name": "COMMUNICATION SKIL",
+      "code": "IHMS2014",
+      "name": "COMMUNICATION SKILLS",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -393,8 +393,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIIODG0002",
-      "name": "FINE ARTS",
+      "code": "IODG0002",
+      "name": "FINE ARTS II",
       "type": "Ortak Ders",
       "required": true,
       "T": 1,
@@ -404,8 +404,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IDIHMS2018",
-      "name": "FIRST A",
+      "code": "IHMS2018",
+      "name": "FIRST AID",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -415,8 +415,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ONIHMS2019",
-      "name": "HEALTH PROMOTI",
+      "code": "IHMS2019",
+      "name": "HEALTH PROMOTION",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -448,8 +448,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "REIHMS2001",
-      "name": "PALLIATIVE CA",
+      "code": "IHMS2001",
+      "name": "PALLIATIVE CARE",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -459,8 +459,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIIHMS4043",
-      "name": "PROFESSIONAL ENGLISH I",
+      "code": "IHMS4043",
+      "name": "PROFESSIONAL ENGLISH III",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -492,8 +492,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYIHMS2017",
-      "name": "SOCIOLO",
+      "code": "IHMS2017",
+      "name": "SOCIOLOGY",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -503,8 +503,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTIHMS4048",
-      "name": "STRESS MANAGEME",
+      "code": "IHMS4048",
+      "name": "STRESS MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -514,8 +514,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGIHMS4069",
-      "name": "UROLOGY NURSI",
+      "code": "IHMS4069",
+      "name": "UROLOGY NURSING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -527,8 +527,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "IVIHMS4055",
-      "name": "MENTAL HEALTH AND PSYCHIATRIC NURSINGIHEM3035Uygulamalı DersZorunlu49410.5150 NURSING EDUCATIONIHEM4041Uygulamalı DersZorunlu3907.5100 PROFESSIONAL ENGLISH",
+      "code": "IHMS4055",
+      "name": "MENTAL HEALTH AND PSYCHIATRIC NURSINGIHEM3035Uygulamalı DersZorunlu49410.5150 NURSING EDUCATIONIHEM4041Uygulamalı DersZorunlu3907.5100 PROFESSIONAL ENGLISH IV",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -538,8 +538,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "NGIHMS3038",
-      "name": "RESEARCH IN NURSI",
+      "code": "IHMS3038",
+      "name": "RESEARCH IN NURSING",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -551,8 +551,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ESIHMS4000",
-      "name": "ARTICLE CRITIQUE IN HEALTH SCIENC",
+      "code": "IHMS4000",
+      "name": "ARTICLE CRITIQUE IN HEALTH SCIENCES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -562,8 +562,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RTIHMS4052",
-      "name": "BASIC LIFE SUPPO",
+      "code": "IHMS4052",
+      "name": "BASIC LIFE SUPPORT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -573,8 +573,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSIHMS3037",
-      "name": "BIOISTATISTI",
+      "code": "IHMS3037",
+      "name": "BIOISTATISTICS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -584,8 +584,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NTIHMS4068",
-      "name": "INTERPERSONAL VIOLENCE MANAGEME",
+      "code": "IHMS4068",
+      "name": "INTERPERSONAL VIOLENCE MANAGEMENT",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -595,8 +595,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IDIHMS4066",
-      "name": "PEDIATRIC NURSINGIHEM3033Uygulamalı DersZorunlu49410.5150 PSCYHOLOGICAL FIRST A",
+      "code": "IHMS4066",
+      "name": "PEDIATRIC NURSINGIHEM3033Uygulamalı DersZorunlu49410.5150 PSCYHOLOGICAL FIRST AID",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -606,8 +606,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NGIHMS4065",
-      "name": "REHABILITATION NURSI",
+      "code": "IHMS4065",
+      "name": "REHABILITATION NURSING",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -617,8 +617,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "THIHMS4067",
-      "name": "WOMEN HEALTH AND DISEASES NURSINGIHEM3032Uygulamalı DersZorunlu49410.5150 WOMEN'S MENTAL HEAL",
+      "code": "IHMS4067",
+      "name": "WOMEN HEALTH AND DISEASES NURSINGIHEM3032Uygulamalı DersZorunlu49410.5150 WOMEN'S MENTAL HEALTH",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -630,8 +630,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "NGIHMS4042",
-      "name": "CLINICALPRACTICEIIHEM4053İşletmedeMeslekiEğitimZorunlu227015.5260INTRODUCTIONTOEPIDEMIOLOGYANDINFECTIOUSDISEASESNURSI",
+      "code": "IHMS4042",
+      "name": "CLINICAL PRACTICE IIHEM4053 İşletmede Mesleki Eğitim Zorunlu227015.5260 INTRODUCTION TO EPIDEMIOLOGY AND INFECTIOUS DISEASES NURSING",
       "type": "Ders",
       "required": true,
       "T": 2,

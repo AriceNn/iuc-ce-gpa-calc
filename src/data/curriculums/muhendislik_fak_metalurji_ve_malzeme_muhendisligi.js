@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İŞMEMM1920",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "MEMM1920",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "KIMEMM1900",
-      "name": "FİZİ",
+      "code": "MEMM1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RYMEMM1096",
-      "name": "GENERAL CHEMIST",
+      "code": "MEMM1096",
+      "name": "GENERAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "SIMEMM1095",
-      "name": "MATHEMATIC",
+      "code": "MEMM1095",
+      "name": "MATHEMATICS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "İŞMEMM1076",
-      "name": "METALURJİ VE MALZEME MÜHENDİSLİĞİNE GİR",
+      "code": "MEMM1076",
+      "name": "METALURJİ VE MALZEME MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMEMM1901",
-      "name": "FİZİK",
+      "code": "MEMM1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAMEMM1071",
-      "name": "FİZİKSEL KİM",
+      "code": "MEMM1071",
+      "name": "FİZİKSEL KİMYA",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIMEMM1099",
-      "name": "MATHEMATICS",
+      "code": "MEMM1099",
+      "name": "MATHEMATICS II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODTD0002",
-      "name": "TEKNİK RESİMMEMM1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TEKNİK RESİMMEMM1919Uygulamalı DersZorunlu3103.550 TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -216,8 +216,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "MAMEMM2011",
-      "name": "CEVHER HAZIRLA",
+      "code": "MEMM2011",
+      "name": "CEVHER HAZIRLAMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -227,8 +227,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NSMEMM2925",
-      "name": "DIFFERANTIAL EQUATIO",
+      "code": "MEMM2925",
+      "name": "DIFFERANTIAL EQUATIONS",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MAMEMM2059",
-      "name": "GÖRSEL PROGRAMLA",
+      "code": "MEMM2059",
+      "name": "GÖRSEL PROGRAMLAMA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "EIMEMM2078",
-      "name": "MATERIALSSCIENC",
+      "code": "MEMM2078",
+      "name": "MATERIALS SCIENCE I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İIMEMM2006",
-      "name": "METALURJİMÜHENDİSLİĞİTERMODİNAMİĞ",
+      "code": "MEMM2006",
+      "name": "METALURJİ MÜHENDİSLİĞİ TERMODİNAMİĞİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -315,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİMEMM3021",
-      "name": "ÖLÇME TEKNİ",
+      "code": "MEMM3021",
+      "name": "ÖLÇME TEKNİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -326,8 +326,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MSMEMM2926",
-      "name": "PHASE DIAGRA",
+      "code": "MEMM2926",
+      "name": "PHASE DIAGRAMS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -337,8 +337,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İZMEMM2010",
-      "name": "SAYISAL ANAL",
+      "code": "MEMM2010",
+      "name": "SAYISAL ANALİZ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -348,8 +348,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RSMEMM2927",
-      "name": "STATICS FOR METALLURGICAL ENGINEE",
+      "code": "MEMM2927",
+      "name": "STATICS FOR METALLURGICAL ENGINEERS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -359,8 +359,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIMEMM2002",
-      "name": "TAŞINIMOLAYLAR",
+      "code": "MEMM2002",
+      "name": "TAŞINIM OLAYLARI I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "ESMEMM2930",
-      "name": "ACADEMICWRITINGANDPRESENTATIONTECHNIQU",
+      "code": "MEMM2930",
+      "name": "ACADEMIC WRITING AND PRESENTATION TECHNIQUES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HİMEMM2012",
-      "name": "BİLİM TARİ",
+      "code": "MEMM2012",
+      "name": "BİLİM TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -405,8 +405,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "KUMEMM2924",
-      "name": "Sayfa 1/3 24.06.2026 20:37:24 İŞ HUKU",
+      "code": "MEMM2924",
+      "name": "Sayfa 1/3 24.06.2026 20:37:24 İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -416,8 +416,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİMEMM2904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "MEMM2904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -427,8 +427,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LİODID0001",
-      "name": "İŞARET Dİ",
+      "code": "ODID0001",
+      "name": "İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -438,8 +438,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -449,8 +449,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RİMEMM4039",
-      "name": "MALZEMELERİN ELEKTRONİK ÖZELLİKLE",
+      "code": "MEMM4039",
+      "name": "MALZEMELERİN ELEKTRONİK ÖZELLİKLERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -460,8 +460,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MSMEMM2931",
-      "name": "MANAGEMENT INFORMATION SYSTE",
+      "code": "MEMM2931",
+      "name": "MANAGEMENT INFORMATION SYSTEMS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -471,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMEMM2928",
-      "name": "MATERIALS SCIENCE",
+      "code": "MEMM2928",
+      "name": "MATERIALS SCIENCE II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -482,8 +482,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İKMEMM2932",
-      "name": "METALURJİ MÜHENDİSLERİ İÇİN MATEMAT",
+      "code": "MEMM2932",
+      "name": "METALURJİ MÜHENDİSLERİ İÇİN MATEMATİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -493,8 +493,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIMEMM2005",
-      "name": "METALURJİ MÜHENDİSLİĞİ TERMODİNAMİĞİ",
+      "code": "MEMM2005",
+      "name": "METALURJİ MÜHENDİSLİĞİ TERMODİNAMİĞİ II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -548,8 +548,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AJMEMM2934",
-      "name": "ST",
+      "code": "MEMM2934",
+      "name": "STAJ",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -559,8 +559,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RSMEMM2929",
-      "name": "STRENGTH FOR METALLURGICAL ENGINEE",
+      "code": "MEMM2929",
+      "name": "STRENGTH FOR METALLURGICAL ENGINEERS",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -570,8 +570,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIMEMM2009",
-      "name": "TAŞINIM OLAYLARI",
+      "code": "MEMM2009",
+      "name": "TAŞINIM OLAYLARI II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -581,8 +581,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİMEMM3063",
-      "name": "YÖNETİM BİLİŞİM SİSTEMLE",
+      "code": "MEMM3063",
+      "name": "YÖNETİM BİLİŞİM SİSTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -594,8 +594,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "ESMEMM3077",
-      "name": "ALUMINIUM FORMING TECHNOLOGI",
+      "code": "MEMM3077",
+      "name": "ALUMINIUM FORMING TECHNOLOGIES",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -605,8 +605,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİMEMM3083",
-      "name": "ARKEOMETALUR",
+      "code": "MEMM3083",
+      "name": "ARKEOMETALURJİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -616,8 +616,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİMEMM3070",
-      "name": "CAM BİLİMİ VE TEKNOLOJİ",
+      "code": "MEMM3070",
+      "name": "CAM BİLİMİ VE TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -627,8 +627,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ARMEMM3022",
-      "name": "ENDÜSTRİYEL FIRINL",
+      "code": "MEMM3022",
+      "name": "ENDÜSTRİYEL FIRINLAR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -638,8 +638,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YIMEMM3076",
-      "name": "EXTRACTIVEMETALLURG",
+      "code": "MEMM3076",
+      "name": "EXTRACTIVE METALLURGY I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -649,8 +649,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIMEMM3062",
-      "name": "KÜTLE VE ENERJİ HESAPLAMALA",
+      "code": "MEMM3062",
+      "name": "KÜTLE VE ENERJİ HESAPLAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -660,8 +660,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIMEMM3017",
-      "name": "MALZEMELERİNMEKANİKÖZELLİKLER",
+      "code": "MEMM3017",
+      "name": "MALZEMELERİN MEKANİK ÖZELLİKLERİ I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -671,8 +671,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİMEMM3015",
-      "name": "METALLERİN ISIL İŞLEMLE",
+      "code": "MEMM3015",
+      "name": "METALLERİN ISIL İŞLEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -682,8 +682,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CSMEMM3078",
-      "name": "METALLURGICAL ENGINEERING KINETI",
+      "code": "MEMM3078",
+      "name": "METALLURGICAL ENGINEERING KINETICS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -693,8 +693,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "REMEMM3020",
-      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IMEMM3018Uygulamalı DersZorunlu0031.550 METALURJİK ATIK VE ÇEV",
+      "code": "MEMM3020",
+      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IMEMM3018Uygulamalı DersZorunlu0031.550 METALURJİK ATIK VE ÇEVRE",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -704,8 +704,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERMEMM3016",
-      "name": "SERAMİK MALZEMEL",
+      "code": "MEMM3016",
+      "name": "SERAMİK MALZEMELER",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -717,8 +717,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "ERMEMM3064",
-      "name": "BİYOMALZEMEL",
+      "code": "MEMM3064",
+      "name": "BİYOMALZEMELER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -728,8 +728,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONMEMM3081",
-      "name": "CORROSION AND PROTECTION FROM CORROSI",
+      "code": "MEMM3081",
+      "name": "CORROSION AND PROTECTION FROM CORROSION",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -739,8 +739,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "LSMEMM4090",
-      "name": "ENERGYCONVERSIONANDSTORAGEAPPLICATIONSOFMATERIA",
+      "code": "MEMM4090",
+      "name": "ENERGY CONVERSION AND STORAGE APPLICATIONS OF MATERIALS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -750,8 +750,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ONMEMM3079",
-      "name": "IRON-STEEL PRODUCTI",
+      "code": "MEMM3079",
+      "name": "IRON-STEEL PRODUCTION",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -761,8 +761,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ERMEMM3019",
-      "name": "KOMPOZİT MALZEMEL",
+      "code": "MEMM3019",
+      "name": "KOMPOZİT MALZEMELER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -772,8 +772,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIMEMM3028",
-      "name": "MALZEMELERİN MEKANİK ÖZELLİKLERİ",
+      "code": "MEMM3028",
+      "name": "MALZEMELERİN MEKANİK ÖZELLİKLERİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -783,8 +783,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "FİMEMM3026",
-      "name": "METALOGRA",
+      "code": "MEMM3026",
+      "name": "METALOGRAFİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -794,8 +794,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ERMEMM4057",
-      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IIMEMM3029Uygulamalı DersZorunlu0031.550 ÖZEL ÇELİKL",
+      "code": "MEMM4057",
+      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IIMEMM3029Uygulamalı DersZorunlu0031.550 ÖZEL ÇELİKLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -805,8 +805,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERMEMM3033",
-      "name": "POLİMER MALZEMEL",
+      "code": "MEMM3033",
+      "name": "POLİMER MALZEMELER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -816,8 +816,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERMEMM3032",
-      "name": "REFRAKTER MALZEMEL",
+      "code": "MEMM3032",
+      "name": "REFRAKTER MALZEMELER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -827,8 +827,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "OLMEMM3082",
-      "name": "STATISTICAL PROCESS CONTR",
+      "code": "MEMM3082",
+      "name": "STATISTICAL PROCESS CONTROL",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -838,8 +838,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİMEMM3034",
-      "name": "TALAŞLI İMALAT TEKNOLOJİ",
+      "code": "MEMM3034",
+      "name": "TALAŞLI İMALAT TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -849,8 +849,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIMEMM3075",
-      "name": "ÜRETİM METALURJİSİ",
+      "code": "MEMM3075",
+      "name": "ÜRETİM METALURJİSİ II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -862,8 +862,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "GYMEMM4081",
-      "name": "BIOMEDICAL IMPLANT TECHNOLO",
+      "code": "MEMM4081",
+      "name": "BIOMEDICAL IMPLANT TECHNOLOGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -873,8 +873,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "RİMEMM4092",
-      "name": "BİYOMEDİKALEKİPMANLARVESTANDARDİZASYONSÜREÇLE",
+      "code": "MEMM4092",
+      "name": "BİYOMEDİKAL EKİPMANLAR VE STANDARDİZASYON SÜREÇLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -884,8 +884,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIMEMM4036",
-      "name": "DEMİRDIŞIMETALÜRETİM",
+      "code": "MEMM4036",
+      "name": "DEMİR DIŞI METAL ÜRETİMİ I",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -895,8 +895,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIMEMM4042",
-      "name": "DEMİR VE DEMİRDIŞI METAL ALAŞIMLA",
+      "code": "MEMM4042",
+      "name": "DEMİR VE DEMİRDIŞI METAL ALAŞIMLARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -906,8 +906,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİMEMM4044",
-      "name": "KAYNAK METALURJİSİ VE TEKNOLOJİ",
+      "code": "MEMM4044",
+      "name": "KAYNAK METALURJİSİ VE TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -917,8 +917,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MIMEMM4065",
-      "name": "MALZEME SEÇİMİ VE TASARI",
+      "code": "MEMM4065",
+      "name": "MALZEME SEÇİMİ VE TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -928,8 +928,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIMEMM4043",
-      "name": "METALLERİN YENİDEN KAZANILMA",
+      "code": "MEMM4043",
+      "name": "METALLERİN YENİDEN KAZANILMASI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -939,8 +939,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "GYMEMM4082",
-      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IIIMEMM4039Uygulamalı DersZorunlu0031.550 POWDER METALLUR",
+      "code": "MEMM4082",
+      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IIIMEMM4039Uygulamalı DersZorunlu0031.550 POWDER METALLURGY",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -950,8 +950,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "NGMEMM4080",
-      "name": "PRINCIPLES OF CASTI",
+      "code": "MEMM4080",
+      "name": "PRINCIPLES OF CASTING",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -961,8 +961,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MIMEMM4088",
-      "name": "PROJE TASARI",
+      "code": "MEMM4088",
+      "name": "PROJE TASARIMI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -972,8 +972,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİMEMM4046",
-      "name": "TAHRİBATSIZ MUAYENE YÖNTEMLE",
+      "code": "MEMM4046",
+      "name": "TAHRİBATSIZ MUAYENE YÖNTEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -983,8 +983,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIMEMM4037",
-      "name": "ÜRETİM TASARIMI VE MALİYET HESAPLAMALA",
+      "code": "MEMM4037",
+      "name": "ÜRETİM TASARIMI VE MALİYET HESAPLAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -996,8 +996,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "JİMEMM4069",
-      "name": "ADLİ METALUR",
+      "code": "MEMM4069",
+      "name": "ADLİ METALURJİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1007,8 +1007,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "SİMEMM4089",
-      "name": "BİTİRME PROJE",
+      "code": "MEMM4089",
+      "name": "BİTİRME PROJESİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -1018,8 +1018,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERMEMM4093",
-      "name": "Sayfa 2/3 24.06.2026 20:37:24 BİYONANOTEKNOLOJİK SİSTEML",
+      "code": "MEMM4093",
+      "name": "Sayfa 2/3 24.06.2026 20:37:24 BİYONANOTEKNOLOJİK SİSTEMLER",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1029,8 +1029,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "IIMEMM4055",
-      "name": "DEMİRDIŞI METAL ÜRETİMİ",
+      "code": "MEMM4055",
+      "name": "DEMİRDIŞI METAL ÜRETİMİ II",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1040,8 +1040,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİMEMM4054",
-      "name": "DÖKÜM TEKNOLOJİLE",
+      "code": "MEMM4054",
+      "name": "DÖKÜM TEKNOLOJİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1051,8 +1051,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERMEMM4067",
-      "name": "FONKSİYONEL SERAMİKL",
+      "code": "MEMM4067",
+      "name": "FONKSİYONEL SERAMİKLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1062,8 +1062,19 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NUMEMM4086",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 MALZEME KARAKTERİZASYO",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "MEMM4086",
+      "name": "MALZEME KARAKTERİZASYONU",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1073,8 +1084,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİMEMM4049",
-      "name": "MALZEMELERİN YÜZEY İŞLEMLE",
+      "code": "MEMM4049",
+      "name": "MALZEMELERİN YÜZEY İŞLEMLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1084,8 +1095,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONMEMM4083",
-      "name": "MATERIALS CHARACTERIZATI",
+      "code": "MEMM4083",
+      "name": "MATERIALS CHARACTERIZATION",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -1106,8 +1117,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİMEMM4091",
-      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IVMEMM4052Uygulamalı DersZorunlu0031.550 MÜHENDİSLİK PLASTİKLE",
+      "code": "MEMM4091",
+      "name": "METALURJİ MÜHENDİSLİĞİ LABORATUARI IVMEMM4052Uygulamalı DersZorunlu0031.550 MÜHENDİSLİK PLASTİKLERİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -1117,8 +1128,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YSMEMM4084",
-      "name": "PRODUCTION OF FERROALLO",
+      "code": "MEMM4084",
+      "name": "PRODUCTION OF FERROALLOYS",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1128,8 +1139,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "ALMEMM4085",
-      "name": "PRODUCTIONPROCESSESANDCHARACTERISTICSOFNANOSTRUCTUREDMATERI",
+      "code": "MEMM4085",
+      "name": "PRODUCTION PROCESSES AND CHARACTERISTICS OF NANOSTRUCTURED MATERIAL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -1139,8 +1150,8 @@ export const CURRICULUM = {
       "AKTS": 31
     },
     {
-      "code": "MİMEMM4051",
-      "name": "TOPLAM KALİTE YÖNETİ",
+      "code": "MEMM4051",
+      "name": "TOPLAM KALİTE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 3,
@@ -1150,8 +1161,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,

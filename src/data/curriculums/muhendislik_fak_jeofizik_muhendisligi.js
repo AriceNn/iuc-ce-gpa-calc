@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIODBE0001",
-      "name": "BEDENEĞİTİM",
+      "code": "ODBE0001",
+      "name": "BEDEN EĞİTİMİ I",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "KIJFMU1900",
-      "name": "FİZİ",
+      "code": "JFMU1900",
+      "name": "FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "RYJFMU1923",
-      "name": "GENERAL CHEMIST",
+      "code": "JFMU1923",
+      "name": "GENERAL CHEMISTRY",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞJFMU1925",
-      "name": "JEOFİZİK MÜHENDİSLİĞİNE GİR",
+      "code": "JFMU1925",
+      "name": "JEOFİZİK MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "SIJFMU1931",
-      "name": "MATHEMATIC",
+      "code": "JFMU1931",
+      "name": "MATHEMATICS I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 4,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "HIJFMU1924",
-      "name": "TECHNICALENGLIS",
+      "code": "JFMU1924",
+      "name": "TECHNICAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODBE0002",
-      "name": "BEDEN EĞİTİMİ",
+      "code": "ODBE0002",
+      "name": "BEDEN EĞİTİMİ II",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞJFMU1929",
-      "name": "BİLGİSAYARTEMELLERİVEPROGRAMLAMAYAGİR",
+      "code": "JFMU1929",
+      "name": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIJFMU1901",
-      "name": "FİZİK",
+      "code": "JFMU1901",
+      "name": "FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "GYJFMU1927",
-      "name": "GENERAL GEOLO",
+      "code": "JFMU1927",
+      "name": "GENERAL GEOLOGY",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "IIJFMU1926",
-      "name": "MATHEMATICS",
+      "code": "JFMU1926",
+      "name": "MATHEMATICS II",
       "type": "Ders",
       "required": true,
       "T": 4,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIJFMU1930",
-      "name": "TECHNICAL ENGLISH",
+      "code": "JFMU1930",
+      "name": "TECHNICAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -225,8 +225,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -236,8 +236,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -247,8 +247,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "CSJFMU2925",
-      "name": "DESIGN IN EARTH SCIENCEJFMU2927Uygulamalı DersZorunlu2102.540 ENGINEERING MATHEMATI",
+      "code": "JFMU2925",
+      "name": "DESIGN IN EARTH SCIENCEJFMU2927Uygulamalı DersZorunlu2102.540 ENGINEERING MATHEMATICS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MAJFMU2931",
-      "name": "JEOFİZİKTE POTANSİYEL TEORİJFMU2924İNG.Uygulamalı DersZorunlu2102.540 JEOFİZİKTE VERİ İŞLEMJFMU2926Uygulamalı DersZorunlu2102.540 MİNEROLOJİ VE PETROGRAFİJFMU2929Uygulamalı DersZorunlu2102.540 STATISTICS AND PROBABILITYJFMU2928Uygulamalı DersZorunlu2102.540 YERBİLİMLERİNDE FORTRAN UYGULA",
+      "code": "JFMU2931",
+      "name": "JEOFİZİKTE POTANSİYEL TEORİJFMU2924İNG.Uygulamalı DersZorunlu2102.540 JEOFİZİKTE VERİ İŞLEMJFMU2926Uygulamalı DersZorunlu2102.540 MİNEROLOJİ VE PETROGRAFİJFMU2929Uygulamalı DersZorunlu2102.540 STATISTICS AND PROBABILITYJFMU2928Uygulamalı DersZorunlu2102.540 YERBİLİMLERİNDE FORTRAN UYGULAMA",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ABJFMU2930",
-      "name": "YERBİLİMLERİNDE MATL",
+      "code": "JFMU2930",
+      "name": "YERBİLİMLERİNDE MATLAB",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -295,8 +295,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "RÜJFMU2941",
-      "name": "AFET KÜLTÜ",
+      "code": "JFMU2941",
+      "name": "AFET KÜLTÜRÜ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -306,8 +306,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİJFMU2950",
-      "name": "AFET YÖNETİ",
+      "code": "JFMU2950",
+      "name": "AFET YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -317,8 +317,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HİJFMU2939",
-      "name": "BİLİM FELSEFESİ VE TARİ",
+      "code": "JFMU2939",
+      "name": "BİLİM FELSEFESİ VE TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -328,8 +328,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKJFMU2937",
-      "name": "BİLİMSEL YAZIM KURALLARI VE ET",
+      "code": "JFMU2937",
+      "name": "BİLİMSEL YAZIM KURALLARI VE ETİK",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -339,8 +339,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NSJFMU2935",
-      "name": "DIFFERANTIAL EQUATIO",
+      "code": "JFMU2935",
+      "name": "DIFFERANTIAL EQUATIONS",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 2,
@@ -350,8 +350,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "MİJFMU2940",
-      "name": "ELASTİK DALGA YAYINIMIJFMU2933Uygulamalı DersZorunlu2102.540 JEODİNAMİKJFMU2944Uygulamalı DersSeçmeli2102.545 Sayfa 1/3 24.06.2026 20:35:56 JEOFİZİK VE TARİHSEL GELİŞİ",
+      "code": "JFMU2940",
+      "name": "ELASTİK DALGA YAYINIMIJFMU2933Uygulamalı DersZorunlu2102.540 JEODİNAMİKJFMU2944Uygulamalı DersSeçmeli2102.545 Sayfa 1/3 24.06.2026 20:35:56 JEOFİZİK VE TARİHSEL GELİŞİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAODKP0001",
-      "name": "JEOFİZİKTE ELEKTROMANYETİK ALANJFMU2934Uygulamalı DersZorunlu2102.540 KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "JEOFİZİKTE ELEKTROMANYETİK ALANJFMU2934Uygulamalı DersZorunlu2102.540 KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "SİJFMU2938",
-      "name": "ÖLÇME BİLGİ",
+      "code": "JFMU2938",
+      "name": "ÖLÇME BİLGİSİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ULJFMU2942",
-      "name": "PALEOİKLİM VE ATMOSFER FİZİĞİJFMU2949Uygulamalı DersSeçmeli2102.545 ŞEHİR VE KÜLTÜR-İSTANB",
+      "code": "JFMU2942",
+      "name": "PALEOİKLİM VE ATMOSFER FİZİĞİJFMU2949Uygulamalı DersSeçmeli2102.545 ŞEHİR VE KÜLTÜR-İSTANBUL",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -396,8 +396,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "ONJFMU3925",
-      "name": "ELEKTRİK PROSPEKSİYONJFMU3941-INGUygulamalı DersZorunlu320460 ENGİNEERİNG GEOLOGYJFMU3926Uygulamalı DersZorunlu2102.550 GRAVİMETRİJFMU3928Uygulamalı DersSeçmeli2102.546 GRAVİTE PROSPEKSİY",
+      "code": "JFMU3925",
+      "name": "ELEKTRİK PROSPEKSİYONJFMU3941-INGUygulamalı DersZorunlu320460 ENGİNEERİNG GEOLOGYJFMU3926Uygulamalı DersZorunlu2102.550 GRAVİMETRİJFMU3928Uygulamalı DersSeçmeli2102.546 GRAVİTE PROSPEKSİYON",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -409,8 +409,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "GYJFMU3940",
-      "name": "APPLIED SEISMOLO",
+      "code": "JFMU3940",
+      "name": "APPLIED SEISMOLOGY",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -420,8 +420,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIJFMU3939",
-      "name": "ÇEVRE MANYETİZMA",
+      "code": "JFMU3939",
+      "name": "ÇEVRE MANYETİZMASI",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -431,8 +431,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ONJFMU3945",
-      "name": "ELEKTROMANYETİK PROSPEKSİY",
+      "code": "JFMU3945",
+      "name": "ELEKTROMANYETİK PROSPEKSİYON",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -442,8 +442,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "KUJFMU3935",
-      "name": "İŞ HUKU",
+      "code": "JFMU3935",
+      "name": "İŞ HUKUKU",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -453,8 +453,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ĞİJFMU3904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "JFMU3904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -464,8 +464,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JIJFMU2946",
-      "name": "KAMP STA",
+      "code": "JFMU2946",
+      "name": "KAMP STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -475,8 +475,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JIJFMU3947",
-      "name": "KURUM STA",
+      "code": "JFMU3947",
+      "name": "KURUM STAJI",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -486,8 +486,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONJFMU3944",
-      "name": "MANYETİK PROSPEKSİY",
+      "code": "JFMU3944",
+      "name": "MANYETİK PROSPEKSİYON",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -497,8 +497,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "SİJFMU3937",
-      "name": "MÜHENDİSLİK EKONOMİ",
+      "code": "JFMU3937",
+      "name": "MÜHENDİSLİK EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -508,8 +508,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İZJFMU3946",
-      "name": "SAYISAL ANAL",
+      "code": "JFMU3946",
+      "name": "SAYISAL ANALİZ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -521,8 +521,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "İIJFMU4051",
-      "name": "ACADEMICREADINGJFMU4059UygulamalıDersSeçmeli2102.5411ARTIFICIALINTELLIGENCEINGEOPHYSICSJFMU4071DersSeçmeli2102.5411BİTİRMEPROJES",
+      "code": "JFMU4051",
+      "name": "ACADEMIC READINGJFMU4059Uygulamalı DersSeçmeli2102.5411 ARTIFICIAL INTELLIGENCE IN GEOPHYSICSJFMU4071DersSeçmeli2102.5411 BİTİRME PROJESİ I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -534,8 +534,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "IIJFMU4048",
-      "name": "ACADEMIC WRITINGJFMU4068Uygulamalı DersSeçmeli2102.5414 BİTİRME PROJESİ",
+      "code": "JFMU4048",
+      "name": "ACADEMIC WRITINGJFMU4068Uygulamalı DersSeçmeli2102.5414 BİTİRME PROJESİ II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -545,8 +545,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ĞİJFMU9090",
-      "name": "ÇEVRE VE MÜHENDİSLİK JEOFİZİ",
+      "code": "JFMU9090",
+      "name": "ÇEVRE VE MÜHENDİSLİK JEOFİZİĞİ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -556,8 +556,19 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "SİJFMU1931",
-      "name": "GEOPHYSICAL IMAGING IN ARCHEOLOGYJFMU4070Uygulamalı DersSeçmeli2102.5414 GEORADARJFMU4069Uygulamalı DersSeçmeli2102.5414 HİDRAKARBON ARAMA JEOFİZİĞİJFMU4065Uygulamalı DersSeçmeli2102.5512 HİDROGRAFİ VE OŞİNOGRAFİJFMU4063Uygulamalı DersSeçmeli2102.5512 KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 MÜHENDİSLİK SİSMOLOJİ",
+      "code": "MUHORT01",
+      "name": "GEOPHYSICAL IMAGING IN ARCHEOLOGYJFMU4070Uygulamalı DersSeçmeli2102.5414 GEORADARJFMU4069Uygulamalı DersSeçmeli2102.5414 HİDRAKARBON ARAMA JEOFİZİĞİJFMU4065Uygulamalı DersSeçmeli2102.5512 HİDROGRAFİ VE OŞİNOGRAFİJFMU4063Uygulamalı DersSeçmeli2102.5512 KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "JFMU1931",
+      "name": "MÜHENDİSLİK SİSMOLOJİSİ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -567,8 +578,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "İKJFMU4067",
-      "name": "SİSMİK STRATİGRAFİJFMU4064Uygulamalı DersSeçmeli2102.5512 UYGULAMALI GİRİŞİMCİL",
+      "code": "JFMU4067",
+      "name": "SİSMİK STRATİGRAFİJFMU4064Uygulamalı DersSeçmeli2102.5512 UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -578,8 +589,8 @@ export const CURRICULUM = {
       "AKTS": 61
     },
     {
-      "code": "ĞİJFMU4062",
-      "name": "YAPILARDA JEOFİZİK UYGULAMALARJFMU4066Uygulamalı DersSeçmeli2102.5512 YERFİZİ",
+      "code": "JFMU4062",
+      "name": "YAPILARDA JEOFİZİK UYGULAMALARJFMU4066Uygulamalı DersSeçmeli2102.5512 YERFİZİĞİ",
       "type": "Ders",
       "required": true,
       "T": 2,

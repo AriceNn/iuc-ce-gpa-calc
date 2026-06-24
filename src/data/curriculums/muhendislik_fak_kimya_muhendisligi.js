@@ -14,8 +14,8 @@ export const CURRICULUM = {
   ],
   "1": [
     {
-      "code": "İIODAI0001",
-      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -25,8 +25,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "KIKIMU1900",
-      "name": "CALCULUSIKIMU1084UygulamalıDersZorunlu2102.560FİZİ",
+      "code": "KIMU1900",
+      "name": "CALCULUS IKIMU1084Uygulamalı DersZorunlu2102.560 FİZİK I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -36,8 +36,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "YAKIMU1082",
-      "name": "GENEL VE ANORGANİK KİM",
+      "code": "KIMU1082",
+      "name": "GENEL VE ANORGANİK KİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -47,8 +47,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIKIMU1083",
-      "name": "GENEL VE ANORGANİK KİMYA LABORATUVA",
+      "code": "KIMU1083",
+      "name": "GENEL VE ANORGANİK KİMYA LABORATUVARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -58,8 +58,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -69,8 +69,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İŞKIMU1006",
-      "name": "KİMYA MÜHENDİSLİĞİNE GİR",
+      "code": "KIMU1006",
+      "name": "KİMYA MÜHENDİSLİĞİNE GİRİŞ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -80,8 +80,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "HIKIMU1003",
-      "name": "TECHNICALENGLIS",
+      "code": "KIMU1003",
+      "name": "TECHNICAL ENGLISH I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -91,8 +91,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -102,8 +102,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUAI0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "YUAI0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIYUTD0001",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "YUTD0001",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -126,8 +126,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -137,8 +137,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIKIMU1901",
-      "name": "CALCULUS IIKIMU1087Uygulamalı DersZorunlu2102.560 FİZİK",
+      "code": "KIMU1901",
+      "name": "CALCULUS IIKIMU1087Uygulamalı DersZorunlu2102.560 FİZİK II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -148,8 +148,8 @@ export const CURRICULUM = {
       "AKTS": 6
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -159,8 +159,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MAKIMU1086",
-      "name": "KİMYAMÜHENDİSLİĞİNDEBİLGİSAYARPROGRAMLA",
+      "code": "KIMU1086",
+      "name": "KİMYA MÜHENDİSLİĞİNDE BİLGİSAYAR PROGRAMLAMA",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -170,8 +170,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "İMKIMU1085",
-      "name": "KİMYA MÜHENDİSLİĞİNDE TEKNİK RES",
+      "code": "KIMU1085",
+      "name": "KİMYA MÜHENDİSLİĞİNDE TEKNİK RESİM",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 1,
@@ -181,8 +181,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIKIMU1008",
-      "name": "TECHNICAL ENGLISH",
+      "code": "KIMU1008",
+      "name": "TECHNICAL ENGLISH II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -192,8 +192,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -203,8 +203,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUAI0002",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "YUAI0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -214,8 +214,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIYUTD0002",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "YUTD0002",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -227,8 +227,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "SİKIMU2017",
-      "name": "CALCULUS IIIKIMU2090Uygulamalı DersZorunlu2102.560 ÇEVRE TEKNOLOJİ",
+      "code": "KIMU2017",
+      "name": "CALCULUS IIIKIMU2090Uygulamalı DersZorunlu2102.560 ÇEVRE TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -260,8 +260,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RİKIMU2025",
-      "name": "ENERJİ TEKNOLOJİLE",
+      "code": "KIMU2025",
+      "name": "ENERJİ TEKNOLOJİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -271,8 +271,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YAKIMU2088",
-      "name": "FİZİKOKİM",
+      "code": "KIMU2088",
+      "name": "FİZİKOKİMYA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -282,8 +282,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIKIMU2089",
-      "name": "FİZİKOKİMYA LABORATUVA",
+      "code": "KIMU2089",
+      "name": "FİZİKOKİMYA LABORATUVARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -293,8 +293,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MİKIMU2093",
-      "name": "İŞLETME YÖNETİ",
+      "code": "KIMU2093",
+      "name": "İŞLETME YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -304,8 +304,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AIKIMU2011",
-      "name": "NUMERICALANALYSISKIMU2115UygulamalıDersZorunlu2102.550ORGANİKKİMY",
+      "code": "KIMU2011",
+      "name": "NUMERICAL ANALYSISKIMU2115Uygulamalı DersZorunlu2102.550 ORGANİK KİMYA I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -315,8 +315,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IIKIMU3028",
-      "name": "ORGANİKKİMYALABORATUVAR",
+      "code": "KIMU3028",
+      "name": "ORGANİK KİMYA LABORATUVARI I",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -348,8 +348,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YAKIMU2094",
-      "name": "YEŞİL KİM",
+      "code": "KIMU2094",
+      "name": "YEŞİL KİMYA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -361,8 +361,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "RIKIMU2015",
-      "name": "ANALİTİK KİMYAKIMU2014Uygulamalı DersZorunlu2102.540 ANALİTİK KİMYA LABORATUVA",
+      "code": "KIMU2015",
+      "name": "ANALİTİK KİMYAKIMU2014Uygulamalı DersZorunlu2102.540 ANALİTİK KİMYA LABORATUVARI",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -372,8 +372,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "HİKIMU2096",
-      "name": "Sayfa 1/3 24.06.2026 20:36:23 BİLİM VE KİMYA TARİ",
+      "code": "KIMU2096",
+      "name": "Sayfa 1/3 24.06.2026 20:36:23 BİLİM VE KİMYA TARİHİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -383,8 +383,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NSKIMU3032",
-      "name": "CHEMICAL PROCESS CALCULATIO",
+      "code": "KIMU3032",
+      "name": "CHEMICAL PROCESS CALCULATIONS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -394,8 +394,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "NSKIMU2013",
-      "name": "DIFFERENTIAL EQUATIO",
+      "code": "KIMU2013",
+      "name": "DIFFERENTIAL EQUATIONS",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -416,8 +416,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "ĞİKIMU2904",
-      "name": "İŞ SAĞLIĞI VE GÜVENLİ",
+      "code": "KIMU2904",
+      "name": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -427,8 +427,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LİODID0001",
-      "name": "İŞARET Dİ",
+      "code": "ODID0001",
+      "name": "İŞARET DİLİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -438,8 +438,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "MAODKP0001",
-      "name": "KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -449,8 +449,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İKKIMU2119",
-      "name": "MESLEKİ ET",
+      "code": "KIMU2119",
+      "name": "MESLEKİ ETİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -460,8 +460,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİKIMU2095",
-      "name": "MÜHENDİSLİK EKONOMİ",
+      "code": "KIMU2095",
+      "name": "MÜHENDİSLİK EKONOMİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -471,8 +471,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIKIMU2019",
-      "name": "ORGANİK KİMYA",
+      "code": "KIMU2019",
+      "name": "ORGANİK KİMYA II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -482,8 +482,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIKIMU3038",
-      "name": "ORGANİK KİMYA LABORATUVARI",
+      "code": "KIMU3038",
+      "name": "ORGANİK KİMYA LABORATUVARI II",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -537,8 +537,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "AJKIMU2907",
-      "name": "ST",
+      "code": "KIMU2907",
+      "name": "STAJ",
       "type": "Staj",
       "required": true,
       "T": 0,
@@ -551,8 +551,8 @@ export const CURRICULUM = {
   "5": [],
   "6": [
     {
-      "code": "ERKIMU4049",
-      "name": "ANORGANİK TEKNOLOJİL",
+      "code": "KIMU4049",
+      "name": "ANORGANİK TEKNOLOJİLER",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -562,8 +562,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "CEKIMU3041",
-      "name": "BESİN KİMYASI IIKIMU3044Uygulamalı DersSeçmeli2012.5411 BOYA ÜRETİMİKIMU3101Uygulamalı DersSeçmeli2102.5411 ELECTROCHEMİSTRYKIMU3028Uygulamalı DersSeçmeli2102.5412 ENDÜSTRİYEL MİKROBİYOLOJİKIMU3045Uygulamalı DersSeçmeli2012.5410 İLAÇ ÜRETİM TEKNOLOJİLERİKIMU3122Uygulamalı DersSeçmeli2102.5411 KİMYA MÜHENDİSLİĞİ TERMODİNAMİĞİ IIKIMU3042Uygulamalı DersZorunlu2102.540 KİMYASAL REAKSİYON MÜHENDİSLİĞİKIMU3027Uygulamalı DersZorunlu2102.530 KOMPOZİT MALZEMELERKIMU3102Uygulamalı DersSeçmeli2102.5411 KÜTLE TRANSFERİKIMU3039DersZorunlu2102.540 MATERIALS SCIEN",
+      "code": "KIMU3041",
+      "name": "BESİN KİMYASI IIKIMU3044Uygulamalı DersSeçmeli2012.5411 BOYA ÜRETİMİKIMU3101Uygulamalı DersSeçmeli2102.5411 ELECTROCHEMİSTRYKIMU3028Uygulamalı DersSeçmeli2102.5412 ENDÜSTRİYEL MİKROBİYOLOJİKIMU3045Uygulamalı DersSeçmeli2012.5410 İLAÇ ÜRETİM TEKNOLOJİLERİKIMU3122Uygulamalı DersSeçmeli2102.5411 KİMYA MÜHENDİSLİĞİ TERMODİNAMİĞİ IIKIMU3042Uygulamalı DersZorunlu2102.540 KİMYASAL REAKSİYON MÜHENDİSLİĞİKIMU3027Uygulamalı DersZorunlu2102.530 KOMPOZİT MALZEMELERKIMU3102Uygulamalı DersSeçmeli2102.5411 KÜTLE TRANSFERİKIMU3039DersZorunlu2102.540 MATERIALS SCIENCE",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 3,
@@ -575,8 +575,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "GNKIMU4053",
-      "name": "BESİN TEKNOLOJİSİKIMU4054Uygulamalı DersSeçmeli2012.5414 BİOREAKTÖR TASARIMIKIMU4055Uygulamalı DersSeçmeli2102.5413 BOYA TEST YÖNTEMLERİKIMU4106Uygulamalı DersSeçmeli2012.5414 FACTORY ORGANIZATIONKIMU4109Uygulamalı DersSeçmeli2102.5415 INSTRUMENTAL ANALYSİSKIMU4108Uygulamalı DersSeçmeli2012.5415 İLAÇ ÜRETİMİNDE KALİTE YÖNETİMİKIMU4117Uygulamalı DersSeçmeli2102.5414 KİMYA MÜHENDİSLİĞİ LABORATUVARI IKIMU4105Uygulamalı DersZorunlu0052.530 KİMYA MÜHENDİSLİĞİ TASARIMIKIMU4115Dönem ProjesiZorunlu040240 METAL MALZEMELER VE KOROZYONKIMU4107Uygulamalı DersSeçmeli2102.5414 ORGANİK TEKNOLOJİLERKIMU4059Uygulamalı DersZorunlu2102.530 POLİMER ÜRETİM TEKNOLOJİLERİKIMU4056Uygulamalı DersSeçmeli2012.5413 REACTOR DESİ",
+      "code": "KIMU4053",
+      "name": "BESİN TEKNOLOJİSİKIMU4054Uygulamalı DersSeçmeli2012.5414 BİOREAKTÖR TASARIMIKIMU4055Uygulamalı DersSeçmeli2102.5413 BOYA TEST YÖNTEMLERİKIMU4106Uygulamalı DersSeçmeli2012.5414 FACTORY ORGANIZATIONKIMU4109Uygulamalı DersSeçmeli2102.5415 INSTRUMENTAL ANALYSİSKIMU4108Uygulamalı DersSeçmeli2012.5415 İLAÇ ÜRETİMİNDE KALİTE YÖNETİMİKIMU4117Uygulamalı DersSeçmeli2102.5414 KİMYA MÜHENDİSLİĞİ LABORATUVARI IKIMU4105Uygulamalı DersZorunlu0052.530 KİMYA MÜHENDİSLİĞİ TASARIMIKIMU4115Dönem ProjesiZorunlu040240 METAL MALZEMELER VE KOROZYONKIMU4107Uygulamalı DersSeçmeli2102.5414 ORGANİK TEKNOLOJİLERKIMU4059Uygulamalı DersZorunlu2102.530 POLİMER ÜRETİM TEKNOLOJİLERİKIMU4056Uygulamalı DersSeçmeli2012.5413 REACTOR DESİGN",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -586,8 +586,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RIKIMU4048",
-      "name": "TEKSTİLBOYAMATEKNOLOJİSİKIMU4057UygulamalıDersSeçmeli2012.5413TEMELİŞLEMLE",
+      "code": "KIMU4048",
+      "name": "TEKSTİL BOYAMA TEKNOLOJİSİKIMU4057Uygulamalı DersSeçmeli2012.5413 TEMEL İŞLEMLER I",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -599,8 +599,8 @@ export const CURRICULUM = {
   ],
   "8": [
     {
-      "code": "SİKIMU4061",
-      "name": "BİTİRME PROJE",
+      "code": "KIMU4061",
+      "name": "BİTİRME PROJESİ",
       "type": "Uygulamalı Ders",
       "required": true,
       "T": 0,
@@ -610,8 +610,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "ONKIMU4114",
-      "name": "FUNDAMENTALS OF BİOTECHNOLOGYKIMU4112Uygulamalı DersSeçmeli2102.5416 Sayfa 2/3 24.06.2026 20:36:23 İYON DEĞİŞTİRME VE EKSTRAKSİY",
+      "code": "KIMU4114",
+      "name": "FUNDAMENTALS OF BİOTECHNOLOGYKIMU4112Uygulamalı DersSeçmeli2102.5416 Sayfa 2/3 24.06.2026 20:36:23 İYON DEĞİŞTİRME VE EKSTRAKSİYON",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -621,8 +621,19 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "GNKIMU4051",
-      "name": "KARMAŞIK MÜHENDİSLİK TASARIMIMUHORT01Uygulamalı DersZorunlu020120 KİMYA MÜHENDİSLİĞİ LABORATUVARI IIKIMU4110Uygulamalı DersZorunlu0052.530 PROCESS DESI",
+      "code": "MUHORT01",
+      "name": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+      "type": "Uygulamalı Ders",
+      "required": true,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "KIMU4051",
+      "name": "KİMYA MÜHENDİSLİĞİ LABORATUVARI IIKIMU4110Uygulamalı DersZorunlu0052.530 PROCESS DESIGN",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -632,8 +643,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİKIMU4064",
-      "name": "PROCESS SAFETYKIMU4111Uygulamalı DersSeçmeli2102.5416 PROSES KONTROLKIMU4109Uygulamalı DersZorunlu2102.540 SU ARITMA TEKNOLOJİLE",
+      "code": "KIMU4064",
+      "name": "PROCESS SAFETYKIMU4111Uygulamalı DersSeçmeli2102.5416 PROSES KONTROLKIMU4109Uygulamalı DersZorunlu2102.540 SU ARITMA TEKNOLOJİLERİ",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -643,8 +654,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "IIKIMU4058",
-      "name": "TEMEL İŞLEMLER",
+      "code": "KIMU4058",
+      "name": "TEMEL İŞLEMLER II",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -654,8 +665,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ERKIMU3037",
-      "name": "TEMEL PROSESL",
+      "code": "KIMU3037",
+      "name": "TEMEL PROSESLER",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -665,8 +676,8 @@ export const CURRICULUM = {
       "AKTS": 21
     },
     {
-      "code": "İKMUHG0001",
-      "name": "UYGULAMALI GİRİŞİMCİL",
+      "code": "MUHG0001",
+      "name": "UYGULAMALI GİRİŞİMCİLİK",
       "type": "Uygulamalı Ders",
       "required": false,
       "T": 2,
@@ -676,8 +687,8 @@ export const CURRICULUM = {
       "AKTS": 51
     },
     {
-      "code": "RIKIMU4113",
-      "name": "YAKIT HÜCRELERİ TEORİSİ VE UYGULAMALA",
+      "code": "KIMU4113",
+      "name": "YAKIT HÜCRELERİ TEORİSİ VE UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,

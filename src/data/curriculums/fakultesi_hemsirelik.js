@@ -1,8 +1,8 @@
 export const CURRICULUM = {
   "1": [
     {
-      "code": "MİHMSR1005",
-      "name": "ANATO",
+      "code": "HMSR1005",
+      "name": "ANATOMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -12,8 +12,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIODAI0001",
-      "name": "ATATÜRKİLKEVEİNKİLAPLAR",
+      "code": "ODAI0001",
+      "name": "ATATÜRK İLKE VE İNKİLAPLARI I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -23,8 +23,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "YAHMSR1007",
-      "name": "BİYOKİM",
+      "code": "HMSR1007",
+      "name": "BİYOKİMYA",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -34,8 +34,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİHMSR1001",
-      "name": "FİZYOLO",
+      "code": "HMSR1001",
+      "name": "FİZYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -45,8 +45,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "RİHMSR1006",
-      "name": "HEMŞİRELİKFELSEFESİTEMELKAVRAMVEİLKELE",
+      "code": "HMSR1006",
+      "name": "HEMŞİRELİK FELSEFESİ TEMEL KAVRAM VE İLKELERİ",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -56,8 +56,8 @@ export const CURRICULUM = {
       "AKTS": 8
     },
     {
-      "code": "ERHMSR1008",
-      "name": "İNSAN DAVRANIŞI VE İLİŞKİL",
+      "code": "HMSR1008",
+      "name": "İNSAN DAVRANIŞI VE İLİŞKİLER",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -67,8 +67,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İIODTD0001",
-      "name": "TÜRKDİL",
+      "code": "ODTD0001",
+      "name": "TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -78,8 +78,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "LIODYD0001",
-      "name": "YABANCIDİ",
+      "code": "ODYD0001",
+      "name": "YABANCI DİL I",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -89,8 +89,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIHMSR1010",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "code": "HMSR1010",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -100,8 +100,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "İIHMSR1011",
-      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "code": "HMSR1011",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -113,8 +113,8 @@ export const CURRICULUM = {
   ],
   "2": [
     {
-      "code": "RIHMSR2068",
-      "name": "AKILCI İLAÇ UYGULAMALA",
+      "code": "HMSR2068",
+      "name": "AKILCI İLAÇ UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -124,8 +124,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIODAI0002",
-      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "code": "ODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -135,8 +135,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "JİHMSR1003",
-      "name": "FARMAKOLO",
+      "code": "HMSR1003",
+      "name": "FARMAKOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -146,8 +146,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "EKHMSR4079",
-      "name": "HEMŞİRELİKEĞİTİMİNDEYAPAYZEKAVEGELEC",
+      "code": "HMSR4079",
+      "name": "HEMŞİRELİK EĞİTİMİNDE YAPAY ZEKA VE GELECEK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -157,8 +157,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MAODKP0001",
-      "name": "HEMŞİRELİK ESASLARIHEMR1004Uygulamalı DersZorunlu49410.5150 KARİYER PLANLA",
+      "code": "ODKP0001",
+      "name": "HEMŞİRELİK ESASLARIHEMR1004Uygulamalı DersZorunlu49410.5150 KARİYER PLANLAMA",
       "type": "Ders",
       "required": false,
       "T": 1,
@@ -168,8 +168,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "EIHMSR3034",
-      "name": "MESLEKİİNGİLİZC",
+      "code": "HMSR3034",
+      "name": "MESLEKİ İNGİLİZCE I",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -179,8 +179,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "JİHMSR1006",
-      "name": "MİKROBİYOLOJİ-PARAZİTOLO",
+      "code": "HMSR1006",
+      "name": "MİKROBİYOLOJİ-PARAZİTOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -190,8 +190,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "JİHMSR1009",
-      "name": "PATOLO",
+      "code": "HMSR1009",
+      "name": "PATOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -201,8 +201,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "CİHMSR2066",
-      "name": "SOSYAL SORUMLULUK BİLİN",
+      "code": "HMSR2066",
+      "name": "SOSYAL SORUMLULUK BİLİNCİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -212,8 +212,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIODTD0002",
-      "name": "TÜRK DİLİ",
+      "code": "ODTD0002",
+      "name": "TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -223,8 +223,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIODYD0002",
-      "name": "YABANCI DİL",
+      "code": "ODYD0002",
+      "name": "YABANCI DİL II",
       "type": "Ortak Ders",
       "required": true,
       "T": 2,
@@ -234,8 +234,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIHMSR1012",
-      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "code": "HMSR1012",
+      "name": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -245,8 +245,8 @@ export const CURRICULUM = {
       "AKTS": 2
     },
     {
-      "code": "IIHMSR1013",
-      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "code": "HMSR1013",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
       "type": "Ortak Ders",
       "required": false,
       "T": 2,
@@ -258,8 +258,8 @@ export const CURRICULUM = {
   ],
   "3": [
     {
-      "code": "RİHMSR2064",
-      "name": "BESLENME İLKELE",
+      "code": "HMSR2064",
+      "name": "BESLENME İLKELERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -269,8 +269,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ARHMSR2056",
-      "name": "BİLGİSAY",
+      "code": "HMSR2056",
+      "name": "BİLGİSAYAR",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -302,8 +302,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "RIODGS0001",
-      "name": "GÜZELSANATLA",
+      "code": "ODGS0001",
+      "name": "GÜZEL SANATLAR I",
       "type": "Ortak Ders",
       "required": true,
       "T": 1,
@@ -313,8 +313,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "İKHMSR2012",
-      "name": "HEMŞİRELİKTE ET",
+      "code": "HMSR2012",
+      "name": "HEMŞİRELİKTE ETİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -324,8 +324,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IKHMSR4076",
-      "name": "İÇ HASTALIKLARI HEMŞİRELİĞİHEMR2010Uygulamalı DersZorunlu49410.5150 İKLİM DEĞİŞİKLİĞİ VE SAĞL",
+      "code": "HMSR4076",
+      "name": "İÇ HASTALIKLARI HEMŞİRELİĞİHEMR2010Uygulamalı DersZorunlu49410.5150 İKLİM DEĞİŞİKLİĞİ VE SAĞLIK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -335,8 +335,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİHMSR2014",
-      "name": "İLETİŞİM BECERİLE",
+      "code": "HMSR2014",
+      "name": "İLETİŞİM BECERİLERİ",
       "type": "Ders",
       "required": true,
       "T": 0,
@@ -346,8 +346,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR4067",
-      "name": "İNOVASYON VE HEMŞİREL",
+      "code": "HMSR4067",
+      "name": "İNOVASYON VE HEMŞİRELİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -357,8 +357,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİHMSR2027",
-      "name": "KULAK BURUN BOĞAZ HEMŞİRELİ",
+      "code": "HMSR2027",
+      "name": "KULAK BURUN BOĞAZ HEMŞİRELİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -368,8 +368,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIHMSR3039",
-      "name": "MESLEKİ İNGİLİZCE",
+      "code": "HMSR3039",
+      "name": "MESLEKİ İNGİLİZCE II",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -401,8 +401,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "LÜHMSR4082",
-      "name": "PERİOPERATİFENFEKSİYONLARINÖNLENMESİVEKONTRO",
+      "code": "HMSR4082",
+      "name": "PERİOPERATİF ENFEKSİYONLARIN ÖNLENMESİ VE KONTROLÜ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -412,8 +412,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SIHMSR2013",
-      "name": "SAĞLIK TANILAMA",
+      "code": "HMSR2013",
+      "name": "SAĞLIK TANILAMASI",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -423,8 +423,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "LODBSK001",
-      "name": "ŞEHİR VE KÜLTÜR-İSTANBU",
+      "code": "ODBSK001",
+      "name": "ŞEHİR VE KÜLTÜR-İSTANBUL",
       "type": "Ortak Ders",
       "required": false,
       "T": 1,
@@ -436,8 +436,8 @@ export const CURRICULUM = {
   ],
   "4": [
     {
-      "code": "ARHMSR4075",
-      "name": "BAĞIMLILIKL",
+      "code": "HMSR4075",
+      "name": "BAĞIMLILIKLAR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -447,8 +447,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IKHMSR2028",
-      "name": "CERRAHİ HEMŞİRELİĞİHEMR2016Uygulamalı DersZorunlu49410.5150 CİNSEL SAĞL",
+      "code": "HMSR2028",
+      "name": "CERRAHİ HEMŞİRELİĞİHEMR2016Uygulamalı DersZorunlu49410.5150 CİNSEL SAĞLIK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -469,8 +469,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MEHMSR2029",
-      "name": "ELEŞTİREL DÜŞÜN",
+      "code": "HMSR2029",
+      "name": "ELEŞTİREL DÜŞÜNME",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -480,8 +480,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR2070",
-      "name": "ENGELLİLİK VE HEMŞİREL",
+      "code": "HMSR2070",
+      "name": "ENGELLİLİK VE HEMŞİRELİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -491,8 +491,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RİHMSR2067",
-      "name": "ETKİLİ SUNUM BECERİLE",
+      "code": "HMSR2067",
+      "name": "ETKİLİ SUNUM BECERİLERİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -502,8 +502,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR4078",
-      "name": "GİRİŞİMCİL",
+      "code": "HMSR4078",
+      "name": "GİRİŞİMCİLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -513,8 +513,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IIODGS0002",
-      "name": "GÜZEL SANATLAR",
+      "code": "ODGS0002",
+      "name": "GÜZEL SANATLAR II",
       "type": "Ortak Ders",
       "required": true,
       "T": 1,
@@ -524,8 +524,8 @@ export const CURRICULUM = {
       "AKTS": 1
     },
     {
-      "code": "MİHMSR2011",
-      "name": "HASTA EĞİTİ",
+      "code": "HMSR2011",
+      "name": "HASTA EĞİTİMİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -535,8 +535,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİHMSR2023",
-      "name": "HEMŞİRELİK BİLİŞİ",
+      "code": "HMSR2023",
+      "name": "HEMŞİRELİK BİLİŞİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -546,8 +546,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MIHMSR4080",
-      "name": "HEMŞİRELİKEĞİTİMİNDEÖĞRETİMTEKNOLOJİLERİVEMATERYALTASARI",
+      "code": "HMSR4080",
+      "name": "HEMŞİRELİK EĞİTİMİNDE ÖĞRETİM TEKNOLOJİLERİ VE MATERYAL TASARIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -557,8 +557,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IMHMSR2018",
-      "name": "İLK YARD",
+      "code": "HMSR2018",
+      "name": "İLK YARDIM",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -568,8 +568,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "IIHMSR4043",
-      "name": "MESLEKİ İNGİLİZCE I",
+      "code": "HMSR4043",
+      "name": "MESLEKİ İNGİLİZCE III",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -579,8 +579,8 @@ export const CURRICULUM = {
       "AKTS": 5
     },
     {
-      "code": "ETHMSR4083",
-      "name": "MOBBİNG-İŞYERİNDE PSİKOLOJİK ŞİDD",
+      "code": "HMSR4083",
+      "name": "MOBBİNG-İŞYERİNDE PSİKOLOJİK ŞİDDET",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -623,8 +623,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "MEHMSR2019",
-      "name": "SAĞLIĞI GELİŞTİR",
+      "code": "HMSR2019",
+      "name": "SAĞLIĞI GELİŞTİRME",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -634,8 +634,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "YAHMSR2026",
-      "name": "SAĞLIK VE MED",
+      "code": "HMSR2026",
+      "name": "SAĞLIK VE MEDYA",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -645,8 +645,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İZHMSR2025",
-      "name": "SAĞLIKLI YAŞAM İÇİN EGZERS",
+      "code": "HMSR2025",
+      "name": "SAĞLIKLI YAŞAM İÇİN EGZERSİZ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -667,8 +667,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "JİHMSR2017",
-      "name": "SOSYOLO",
+      "code": "HMSR2017",
+      "name": "SOSYOLOJİ",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -678,8 +678,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİHMSR4048",
-      "name": "STRES YÖNETİ",
+      "code": "HMSR4048",
+      "name": "STRES YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -689,8 +689,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİHMSR2069",
-      "name": "ÜROLOJİ HEMŞİRELİ",
+      "code": "HMSR2069",
+      "name": "ÜROLOJİ HEMŞİRELİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -702,8 +702,8 @@ export const CURRICULUM = {
   ],
   "5": [
     {
-      "code": "MAHMSR3038",
-      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİHEMR2033Uygulamalı DersZorunlu49410.5150 HEMŞİRELİKTE ARAŞTIR",
+      "code": "HMSR3038",
+      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİHEMR2033Uygulamalı DersZorunlu49410.5150 HEMŞİRELİKTE ARAŞTIRMA",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -713,8 +713,8 @@ export const CURRICULUM = {
       "AKTS": 4
     },
     {
-      "code": "IVHMSR4055",
-      "name": "KADIN SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİHEMR2032Uygulamalı DersZorunlu49410.5150 MESLEKİ İNGİLİZCE",
+      "code": "HMSR4055",
+      "name": "KADIN SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİHEMR2032Uygulamalı DersZorunlu49410.5150 MESLEKİ İNGİLİZCE IV",
       "type": "Ders",
       "required": true,
       "T": 3,
@@ -726,8 +726,8 @@ export const CURRICULUM = {
   ],
   "6": [
     {
-      "code": "İKHMSR3037",
-      "name": "BİOİSTATİST",
+      "code": "HMSR3037",
+      "name": "BİOİSTATİSTİK",
       "type": "Ders",
       "required": true,
       "T": 2,
@@ -737,8 +737,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİHMSR4058",
-      "name": "DOĞURGANLIĞIN DÜZENLENME",
+      "code": "HMSR4058",
+      "name": "DOĞURGANLIĞIN DÜZENLENMESİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -748,8 +748,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONHMSR4069",
-      "name": "FİZİKSELHASTALIKLARDAPSİKOLOJİKETKENLERVELİYEZ",
+      "code": "HMSR4069",
+      "name": "FİZİKSEL HASTALIKLARDA PSİKOLOJİK ETKENLER VE LİYEZON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -759,8 +759,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİHMSR4077",
-      "name": "GERİATRİ HEMŞİRELİ",
+      "code": "HMSR4077",
+      "name": "GERİATRİ HEMŞİRELİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -770,8 +770,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "SİHMSR4044",
-      "name": "HEMŞİRELİKTE BAKIM TEKNOLOJİ",
+      "code": "HMSR4044",
+      "name": "HEMŞİRELİKTE BAKIM TEKNOLOJİSİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -781,8 +781,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİHMSR4045",
-      "name": "HEMŞİRELİKTE EĞİTİMHEMR4041Uygulamalı DersZorunlu3907.5100 İNSAN KAYNAKLARI YÖNETİ",
+      "code": "HMSR4045",
+      "name": "HEMŞİRELİKTE EĞİTİMHEMR4041Uygulamalı DersZorunlu3907.5100 İNSAN KAYNAKLARI YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -792,8 +792,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ÜRHMSR4063",
-      "name": "KADIN SAĞLIĞI VE KÜLT",
+      "code": "HMSR4063",
+      "name": "KADIN SAĞLIĞI VE KÜLTÜR",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -803,8 +803,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MİHMSR4047",
-      "name": "KİŞİLERARASI ŞİDDET VE YÖNETİ",
+      "code": "HMSR4047",
+      "name": "KİŞİLERARASI ŞİDDET VE YÖNETİMİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -814,8 +814,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR4046",
-      "name": "LİDERL",
+      "code": "HMSR4046",
+      "name": "LİDERLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -825,8 +825,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IMHMSR4068",
-      "name": "PALYATİF BAK",
+      "code": "HMSR4068",
+      "name": "PALYATİF BAKIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -836,8 +836,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "IMHMSR4071",
-      "name": "PSİKOLOJİK İLK YARD",
+      "code": "HMSR4071",
+      "name": "PSİKOLOJİK İLK YARDIM",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -847,8 +847,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ONHMSR4065",
-      "name": "REHABİLİTASY",
+      "code": "HMSR4065",
+      "name": "REHABİLİTASYON",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -858,8 +858,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR4050",
-      "name": "RUH SAĞLIĞI VE PSİKİYATRİ HEMŞİRELİĞİHEMR3035Uygulamalı DersZorunlu49410.5150 SAĞLIK HUKUKU VE HEMŞİREL",
+      "code": "HMSR4050",
+      "name": "RUH SAĞLIĞI VE PSİKİYATRİ HEMŞİRELİĞİHEMR3035Uygulamalı DersZorunlu49410.5150 SAĞLIK HUKUKU VE HEMŞİRELİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -869,8 +869,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "RIHMSR4070",
-      "name": "TAMAMLAYICIVEBÜTÜNLEŞİKSAĞLIKUYGULAMALA",
+      "code": "HMSR4070",
+      "name": "TAMAMLAYICI VE BÜTÜNLEŞİK SAĞLIK UYGULAMALARI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -880,8 +880,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "İKHMSR4073",
-      "name": "ÜREME SAĞLIĞI VE CİNSELL",
+      "code": "HMSR4073",
+      "name": "ÜREME SAĞLIĞI VE CİNSELLİK",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -891,8 +891,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "MIHMSR4072",
-      "name": "YENİDOĞANIN HEMŞİRELİK BAKI",
+      "code": "HMSR4072",
+      "name": "YENİDOĞANIN HEMŞİRELİK BAKIMI",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -902,8 +902,8 @@ export const CURRICULUM = {
       "AKTS": 3
     },
     {
-      "code": "ĞİHMSR4066",
-      "name": "YOĞUN BAKIM HEMŞİRELİ",
+      "code": "HMSR4066",
+      "name": "YOĞUN BAKIM HEMŞİRELİĞİ",
       "type": "Ders",
       "required": false,
       "T": 2,
@@ -915,8 +915,8 @@ export const CURRICULUM = {
   ],
   "7": [
     {
-      "code": "ĞİHMSR4042",
-      "name": "EPİDEMİYOLOJİYEGİRİŞVEBULAŞICIHASTALIKLARHEMŞİRELİ",
+      "code": "HMSR4042",
+      "name": "EPİDEMİYOLOJİYE GİRİŞ VE BULAŞICI HASTALIKLAR HEMŞİRELİĞİ",
       "type": "Ders",
       "required": true,
       "T": 2,
