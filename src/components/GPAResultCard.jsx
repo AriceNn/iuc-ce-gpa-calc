@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { GRADE_MAP } from '../data/constants';
+import { CURRICULUM, GRADE_MAP } from '../data/curriculum';
 
 function getGPAColor(gpa) {
   if (gpa >= 3.5) return 'linear-gradient(135deg, #22c55e, #4ade80)';
@@ -21,10 +21,10 @@ function getGPAText(gpa) {
   return '';
 }
 
-export default function GPAResultCard({ currentSemester, selections, curriculum }) {
+export default function GPAResultCard({ currentSemester, selections }) {
   // Calculate semester GPA
   const semesterStats = useMemo(() => {
-    const courses = curriculum[currentSemester] || [];
+    const courses = CURRICULUM[currentSemester] || [];
     let weightedSum = 0;
     let totalAkts = 0;
     let totalCredits = 0;
@@ -46,7 +46,7 @@ export default function GPAResultCard({ currentSemester, selections, curriculum 
 
     const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [currentSemester, selections, curriculum]);
+  }, [currentSemester, selections]);
 
   // Calculate cumulative GPA (all semesters)
   const cumulativeStats = useMemo(() => {
@@ -56,7 +56,7 @@ export default function GPAResultCard({ currentSemester, selections, curriculum 
     let selectedCount = 0;
     let gradedCount = 0;
 
-    Object.entries(curriculum).forEach(([, courses]) => {
+    Object.entries(CURRICULUM).forEach(([, courses]) => {
       courses.forEach((course) => {
         const sel = selections[course.code];
         if (!sel?.selected) return;
@@ -73,7 +73,7 @@ export default function GPAResultCard({ currentSemester, selections, curriculum 
 
     const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [selections, curriculum]);
+  }, [selections]);
 
   const semPercent = Math.min((semesterStats.gpa / 4) * 100, 100);
   const cumPercent = Math.min((cumulativeStats.gpa / 4) * 100, 100);

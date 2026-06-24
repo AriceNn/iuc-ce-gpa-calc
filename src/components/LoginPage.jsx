@@ -5,16 +5,16 @@ import { useAuth } from '../contexts/AuthContext';
 export default function LoginPage() {
   const { user, signIn, signUp, signInWithGoogle } = useAuth();
   
+  if (user) {
+    return <Navigate to="/app" replace />;
+  }
+
   const [isLogin, setIsLogin] = useState(true);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');
-
-  if (user) {
-    return <Navigate to="/app" replace />;
-  }
 
   const handleSubmit = async (e) => {
     e.preventDefault();
