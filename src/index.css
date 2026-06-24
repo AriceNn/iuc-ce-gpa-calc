@@ -1002,7 +1002,6 @@ body::before {
   position: relative;
   z-index: 10;
   max-width: 800px;
-  margin-bottom: 4rem;
   animation: fadeSlideUp 0.8s ease-out;
 }
 
@@ -1122,8 +1121,10 @@ body::before {
 }
 
 .landing-footer {
-  margin-top: auto;
-  padding: 2rem 0 0 0;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1.5rem;
   font-size: 0.85rem;
   color: var(--text-tertiary);
   letter-spacing: 0.05em;

@@ -22,13 +22,13 @@ export default function Header({ onReset }) {
     <header className="app-header">
       <div className="header-inner">
         <div className="logo-area">
-          <div className="logo-icon">
-            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-              <rect width="32" height="32" rx="8" fill="url(#hdr-grad)" />
-              <path d="M10 22V12l6-4 6 4v10" stroke="#d5a940" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-              <path d="M10 16h12" stroke="#d5a940" strokeWidth="1.5" strokeLinecap="round" opacity=".5"/>
-              <defs><linearGradient id="hdr-grad" x1="0" y1="0" x2="32" y2="32"><stop stopColor="#13263d"/><stop offset="1" stopColor="#0c1a2c"/></linearGradient></defs>
-            </svg>
+          <div className="logo-icon" style={{ display: 'flex', alignItems: 'center' }}>
+            <img 
+              src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
+              alt="İÜC Logo" 
+              width="36" 
+              height="36" 
+            />
           </div>
           <div>
             <h1 className="main-title">GPA Hesaplayıcı</h1>

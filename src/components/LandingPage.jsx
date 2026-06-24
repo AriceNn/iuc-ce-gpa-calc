@@ -1,9 +1,13 @@
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Navigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 
 export default function LandingPage() {
   const navigate = useNavigate();
   const { user } = useAuth();
+
+  if (user) {
+    return <Navigate to="/app" replace />;
+  }
 
   return (
     <div className="landing-page">
