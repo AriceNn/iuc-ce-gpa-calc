@@ -58,10 +58,12 @@ export default function LoginPage() {
       <div className="login-card">
         <div className="login-header">
           <div className="login-logo">
-            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
-              <path d="M10 22V12l6-4 6 4v10" stroke="#d5a940" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-              <path d="M10 16h12" stroke="#d5a940" strokeWidth="1.5" strokeLinecap="round" opacity=".5"/>
-            </svg>
+            <img 
+              src="https://upload.wikimedia.org/wikipedia/tr/b/be/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logosu.png" 
+              alt="İÜC Logo" 
+              width="60" 
+              height="60" 
+            />
           </div>
           <h1 className="login-title">GPA Hesaplayıcı</h1>
           <p className="login-subtitle">İÜC Bilgisayar Mühendisliği — 2025-2026</p>
