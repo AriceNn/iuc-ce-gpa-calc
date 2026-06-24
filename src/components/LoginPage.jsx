@@ -59,7 +59,7 @@ export default function LoginPage() {
         <div className="login-header">
           <div className="login-logo">
             <img 
-              src="https://upload.wikimedia.org/wikipedia/tr/b/be/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logosu.png" 
+              src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
               alt="İÜC Logo" 
               width="60" 
               height="60" 
