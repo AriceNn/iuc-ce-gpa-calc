@@ -2,7 +2,8 @@ import { useState, useEffect, useCallback } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { supabase, isSupabaseConfigured } from './lib/supabase';
-import { CURRICULUM } from './data/curriculum';
+import { getCurriculum } from './data/curriculums';
+import { getDepartmentName, getFacultyName } from './data/faculties';
 import LoginPage from './components/LoginPage';
 import ProtectedRoute from './components/ProtectedRoute';
 import Header from './components/Header';
@@ -10,9 +11,10 @@ import SemesterTabs from './components/SemesterTabs';
 import CoursesGrid from './components/CoursesGrid';
 import GPAResultCard from './components/GPAResultCard';
 import LandingPage from './components/LandingPage';
+import Onboarding from './components/Onboarding';
 
 function Dashboard() {
-  const { user } = useAuth();
+  const { user, userProfile } = useAuth();
   const [currentSemester, setCurrentSemester] = useState(1);
   const [selections, setSelections] = useState({});
   const [saving, setSaving] = useState(false);
@@ -117,6 +119,21 @@ function Dashboard() {
     });
   };
 
+  if (!userProfile?.department) {
+    return <Navigate to="/setup" replace />;
+  }
+
+  const CURRICULUM = getCurriculum(userProfile.department);
+
+  // If the user changes to a department with fewer semesters, reset to a valid semester.
+  useEffect(() => {
+    if (CURRICULUM && Object.keys(CURRICULUM).length > 0) {
+      if (!CURRICULUM[currentSemester]) {
+        setCurrentSemester(Number(Object.keys(CURRICULUM)[0]));
+      }
+    }
+  }, [CURRICULUM, currentSemester]);
+
   const handleSelectAll = () => {
     const courses = CURRICULUM[currentSemester] || [];
     setSelections((prev) => {
@@ -156,24 +173,36 @@ function Dashboard() {
       <SemesterTabs
         currentSemester={currentSemester}
         onSemesterChange={setCurrentSemester}
+        curriculum={CURRICULUM}
       />
       <main className="app-main">
-        <CoursesGrid
-          currentSemester={currentSemester}
-          selections={selections}
-          onToggle={handleToggle}
-          onGradeChange={handleGradeChange}
-          onSelectAll={handleSelectAll}
-          onDeselectAll={handleDeselectAll}
-        />
-        <GPAResultCard
-          currentSemester={currentSemester}
-          selections={selections}
-        />
+        {Object.keys(CURRICULUM).length === 0 ? (
+          <div className="empty-state" style={{ textAlign: 'center', padding: '4rem 1rem', color: 'var(--text-secondary)' }}>
+            <h2>Bu bölümün ders programı henüz eklenmedi.</h2>
+            <p>Çok yakında eklenecektir!</p>
+          </div>
+        ) : (
+          <>
+            <CoursesGrid
+              currentSemester={currentSemester}
+              selections={selections}
+              onToggle={handleToggle}
+              onGradeChange={handleGradeChange}
+              onSelectAll={handleSelectAll}
+              onDeselectAll={handleDeselectAll}
+              curriculum={CURRICULUM}
+            />
+            <GPAResultCard
+              currentSemester={currentSemester}
+              selections={selections}
+              curriculum={CURRICULUM}
+            />
+          </>
+        )}
       </main>
       <footer className="app-footer">
         <p>
-          İstanbul Üniversitesi-Cerrahpaşa · Bilgisayar Mühendisliği · Müfredat 2025-2026
+          {getFacultyName(userProfile.department ? userProfile.faculty : '')} · {getDepartmentName(userProfile.department)}
           {saving && <span style={{ marginLeft: '1rem', opacity: 0.6 }}>💾 Kaydediliyor...</span>}
         </p>
       </footer>
@@ -199,6 +228,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<LoginPage />} />
+          <Route path="/setup" element={<Onboarding />} />
           <Route
             path="/app"
             element={

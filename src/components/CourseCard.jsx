@@ -1,4 +1,4 @@
-import { GRADE_MAP } from '../data/curriculum';
+import { GRADE_MAP } from '../data/constants';
 
 export default function CourseCard({ course, selection, onToggle, onGradeChange, delay }) {
   const { selected, grade } = selection;

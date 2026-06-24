@@ -1,0 +1,1111 @@
+export const CURRICULUM = {
+  "0": [
+    {
+      "code": "PREP0004",
+      "name": "HAZIRLIK (İNG.)",
+      "type": "Hazırlık Dersi",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 0
+    }
+  ],
+  "1": [
+    {
+      "code": "İIODAI0001",
+      "name": "ATATÜRKİLKELERİVEİNKILAPTARİH",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "RICTFI1009",
+      "name": "CERRAHİROBOTİKSİSTEMLERVETIPTAUYGULAMALA",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "RIODGS0001",
+      "name": "GÜZELSANATLA",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "İICTFI1002",
+      "name": "HÜCREDOKUVEORGANSİSTEMLER",
+      "type": "Ders",
+      "required": true,
+      "T": 9,
+      "U": 8,
+      "L": 0,
+      "TK": 13,
+      "AKTS": 13
+    },
+    {
+      "code": "LODBSK001",
+      "name": "ŞEHİR VE KÜLTÜR-İSTANBU",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "JİCTFI1005",
+      "name": "TIBBİ TERMİNOLO",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "İŞCTFI1001",
+      "name": "TIP BİLİMLERİNE GİR",
+      "type": "Ders",
+      "required": true,
+      "T": 9,
+      "U": 8,
+      "L": 0,
+      "TK": 13,
+      "AKTS": 13
+    },
+    {
+      "code": "İIODTD0001",
+      "name": "TÜRKDİL",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "İICTFI1005",
+      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİH",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "İICTFI1007",
+      "name": "YABANCIÖĞRENCİLERİÇİNTÜRKDİL",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    }
+  ],
+  "2": [
+    {
+      "code": "IIODAI0002",
+      "name": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "IIODGS0002",
+      "name": "GÜZEL SANATLAR",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "IICTFI1003",
+      "name": "HÜCRE DOKU VE ORGAN SİSTEMLERİ",
+      "type": "Ders",
+      "required": true,
+      "T": 9,
+      "U": 8,
+      "L": 0,
+      "TK": 13,
+      "AKTS": 13
+    },
+    {
+      "code": "İODBİB001",
+      "name": "İLETİŞİM BECERİLER",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "İŞCTFI1004",
+      "name": "KLİNİK BİLİMLERE GİR",
+      "type": "Ders",
+      "required": true,
+      "T": 9,
+      "U": 8,
+      "L": 0,
+      "TK": 13,
+      "AKTS": 13
+    },
+    {
+      "code": "İMCTFI1006",
+      "name": "MEDİKAL RES",
+      "type": "Ders",
+      "required": false,
+      "T": 0,
+      "U": 2,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "IIODTD0002",
+      "name": "TÜRK DİLİ",
+      "type": "Ortak Ders",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "IICTFI1006",
+      "name": "YABANCIÖĞRENCİLERİÇİNATATÜRKİLKELERİVEİNKILAPTARİHİ",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "IICTFI1008",
+      "name": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ",
+      "type": "Ortak Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "KACTFI1007",
+      "name": "YAPAY ZE",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    }
+  ],
+  "3": [
+    {
+      "code": "EMCTFI2005",
+      "name": "KALP VE DAMAR SİSTEMİCTFI2006DersZorunlu108014140 LOKOMOTOR SİST",
+      "type": "Ders",
+      "required": true,
+      "T": 6,
+      "U": 4,
+      "L": 0,
+      "TK": 8,
+      "AKTS": 8
+    },
+    {
+      "code": "MİCTFI2007",
+      "name": "SOLUNUM SİSTE",
+      "type": "Ders",
+      "required": true,
+      "T": 6,
+      "U": 4,
+      "L": 0,
+      "TK": 8,
+      "AKTS": 8
+    }
+  ],
+  "4": [
+    {
+      "code": "JİCTFI2013",
+      "name": "ADLİ ANTROPOLO",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "LUCTFI2012",
+      "name": "GASTROİNTESTİNAL SİSTEMCTFI2009DersZorunlu108014140 HEMATOPOETİK SİSTEM, İMMÜNOLOJİ, MİKROBİYOLOJİ CTFI2008DersZorunlu128016160 İSTANBUL OKU",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "MACTFI2011",
+      "name": "KARİYER PLANLA",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "ERCTFI2010",
+      "name": "MOLEKÜLER TIPTA GELİŞMEL",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    }
+  ],
+  "5": [
+    {
+      "code": "RİCTFI3021",
+      "name": "ANKET TEKNİĞİ VE DEĞERLENDİRME YÖNTEMLE",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "İKCTFI3022",
+      "name": "BİYONFORMAT",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "İŞCTFI3015",
+      "name": "DAHİLİ TIP PRATİĞİNE GİR",
+      "type": "Ders",
+      "required": true,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "EMCTFI3011",
+      "name": "Sayfa 1/4 24.06.2026 20:32:56 GENİTOÜRİNER SİST",
+      "type": "Ders",
+      "required": true,
+      "T": 9,
+      "U": 8,
+      "L": 0,
+      "TK": 13,
+      "AKTS": 13
+    },
+    {
+      "code": "SİCTFI3018",
+      "name": "SAĞLIK SOSYOLOJİ",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "RICTFI3019",
+      "name": "SİNİR SİSTEMİ VE DUYU ORGANLARICTFI3010DersZorunlu912015150 TIBBİ MESLEKİ BECERİ UYGULAMALA",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    }
+  ],
+  "6": [
+    {
+      "code": "IRCTFI3017",
+      "name": "BİLİMSELPROJENASILTASARLANIRNASILYAPIL",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "MACTFI3023",
+      "name": "BİYOETİK VE SİNE",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "MACTFI3013",
+      "name": "ENDOKRİN SİSTEM VE METABOLİZ",
+      "type": "Ders",
+      "required": true,
+      "T": 8,
+      "U": 8,
+      "L": 0,
+      "TK": 12,
+      "AKTS": 12
+    },
+    {
+      "code": "LUCTFI3016",
+      "name": "KANITA DAYALI TIP OKU",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "RICTFI3014",
+      "name": "KLİNİKMİKROBİYOLOJİVEENFEKSİYONHASTALIKLA",
+      "type": "Ders",
+      "required": true,
+      "T": 7,
+      "U": 6,
+      "L": 0,
+      "TK": 10,
+      "AKTS": 10
+    },
+    {
+      "code": "İKCTFI3024",
+      "name": "SAĞLIKTALİDERLİKİNOVASYONVEGİRİŞİMCİL",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 2
+    },
+    {
+      "code": "RİCTFI3020",
+      "name": "TIPTADİSİPLİNLERARASIARAŞTIRMAVETEKNOLOJİTRANSFE",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "JİCTFI3012",
+      "name": "TOPOGRAFİKANATOMİ-BİYOİSTATİSTİK-DEONTOLO",
+      "type": "Ders",
+      "required": true,
+      "T": 5,
+      "U": 6,
+      "L": 0,
+      "TK": 8,
+      "AKTS": 8
+    }
+  ],
+  "7": [
+    {
+      "code": "URCTFI4065",
+      "name": "AKUPUNKT",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "ONCTFI4060",
+      "name": "ANESTEZİYOLOJİ VE REANİMASY",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "HİCTFI4061",
+      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLARICTFI4016StajZorunlu1010015150 GENEL CERRA",
+      "type": "Staj",
+      "required": true,
+      "T": 7,
+      "U": 6,
+      "L": 0,
+      "TK": 10,
+      "AKTS": 10
+    },
+    {
+      "code": "IMCTFI4066",
+      "name": "GENOMİKTIPVENADİRHASTALIKLARAYAKLAŞ",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "RICTFI4067",
+      "name": "HASTALIKLARINEPİGENETİKTEMELLERİVEKİŞİSELLEŞTİRİLMİŞTIPUYGULAMALA",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "UMCTFI4062",
+      "name": "İÇ HASTALIKLARICTFI4015StajZorunlu1010015150 KADIN HASTALIKLARI VE DOĞ",
+      "type": "Staj",
+      "required": true,
+      "T": 7,
+      "U": 6,
+      "L": 0,
+      "TK": 10,
+      "AKTS": 10
+    },
+    {
+      "code": "IMCTFI4068",
+      "name": "KANSERSİTOGENETİĞİVEOLGUTEMELLİYAKLAŞ",
+      "type": "Ders",
+      "required": false,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "İKCTFI4063",
+      "name": "RADYODİAGNOST",
+      "type": "Staj",
+      "required": true,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "JİCTFI4064",
+      "name": "ÜROLO",
+      "type": "Staj",
+      "required": true,
+      "T": 3,
+      "U": 4,
+      "L": 0,
+      "TK": 5,
+      "AKTS": 5
+    }
+  ],
+  "9": [
+    {
+      "code": "IPCTFI5082",
+      "name": "ACİL T",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "IPCTFI5067",
+      "name": "ADLİ T",
+      "type": "Staj",
+      "required": true,
+      "T": 3,
+      "U": 2,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "ĞİCTFI5080",
+      "name": "AİLE HEKİMLİ",
+      "type": "Staj",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "SİCTFI5068",
+      "name": "ÇOCUK CERRAHİ",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "SİCTFI5079",
+      "name": "ÇOCUK PSİKİYATRİ",
+      "type": "Staj",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "JİCTFI5069",
+      "name": "DERMATOLO",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "RICTFI5070",
+      "name": "ENFEKSİYON HASTALIKLA",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "ONCTFI5026",
+      "name": "FİZİKSEL TIP VE REHABİLİTASY",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "SİCTFI5071",
+      "name": "GÖĞÜS CERRAHİ",
+      "type": "Staj",
+      "required": true,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "RICTFI5032",
+      "name": "GÖĞÜS HASTALIKLA",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "RICTFI5031",
+      "name": "GÖZ HASTALIKLA",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "ĞICTFI5072",
+      "name": "HALK SAĞLI",
+      "type": "Staj",
+      "required": true,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "SİCTFI5073",
+      "name": "KALP DAMAR CERRAHİ",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "JİCTFI5074",
+      "name": "KARDİYOLO",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "MICTFI5081",
+      "name": "KLİNİKBİYOKİMYADAAKILCILABORATUVARKULLANI",
+      "type": "Ders",
+      "required": false,
+      "T": 1,
+      "U": 2,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "RICTFI5031",
+      "name": "KULAK BURUN BOĞAZ HASTALIKLA",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI5027",
+      "name": "NÖROLO",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 4,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI5028",
+      "name": "NÖROŞİRUR",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 0,
+      "L": 0,
+      "TK": 2,
+      "AKTS": 2
+    },
+    {
+      "code": "IPCTFI5075",
+      "name": "NÜKLEER T",
+      "type": "Staj",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "JİCTFI5025",
+      "name": "ORTOPEDİ VE TRAVMATOLO",
+      "type": "Staj",
+      "required": true,
+      "T": 3,
+      "U": 2,
+      "L": 0,
+      "TK": 4,
+      "AKTS": 4
+    },
+    {
+      "code": "HİCTFI5076",
+      "name": "PLASTİK CERRA",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "RİCTFI5029",
+      "name": "PSİKİYAT",
+      "type": "Staj",
+      "required": true,
+      "T": 2,
+      "U": 2,
+      "L": 0,
+      "TK": 3,
+      "AKTS": 3
+    },
+    {
+      "code": "SİCTFI5077",
+      "name": "RADYASYON ONKOLOJİ",
+      "type": "Staj",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    },
+    {
+      "code": "İKCTFI5078",
+      "name": "TIBBİ GENET",
+      "type": "Staj",
+      "required": false,
+      "T": 1,
+      "U": 0,
+      "L": 0,
+      "TK": 1,
+      "AKTS": 1
+    }
+  ],
+  "11": [
+    {
+      "code": "IPCTFI6001",
+      "name": "ACİL T",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 9
+    },
+    {
+      "code": "ĞİCTFI6047",
+      "name": "AİLE HEKİMLİ",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "ONCTFI6025",
+      "name": "ANESTEZİYOLOJİ VE REANİMASY",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "SİCTFI6041",
+      "name": "Sayfa 2/4 24.06.2026 20:32:56 ÇOCUK CERRAHİ",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "SİCTFI6051",
+      "name": "ÇOCUK PSİKİYATRİ",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "RICTFI6003",
+      "name": "ÇOCUK SAĞLIĞI VE HASTALIKLA",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 9
+    },
+    {
+      "code": "JİCTFI6005",
+      "name": "DERMATOLO",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 2
+    },
+    {
+      "code": "RICTFI6045",
+      "name": "ENFEKSİYON HASTALIKLA",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "ONCTFI6043",
+      "name": "FİZİKSEL TIP VE REHABİLİTASY",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "HİCTFI6007",
+      "name": "GENEL CERRA",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 7
+    },
+    {
+      "code": "SİCTFI6035",
+      "name": "GÖĞÜS CERRAHİ",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "RICTFI6023",
+      "name": "GÖĞÜS HASTALIKLA",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "RICTFI6009",
+      "name": "İÇ HASTALIKLA",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 9
+    },
+    {
+      "code": "UMCTFI6011",
+      "name": "KADIN HASTALIKLARI VE DOĞ",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "SİCTFI6033",
+      "name": "KALP DAMAR CERRAHİ",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI6021",
+      "name": "KARDİYOLO",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "RICTFI6031",
+      "name": "KULAK BURUN BOĞAZ HASTALIKLA",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI6013",
+      "name": "NÖROLO",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI6027",
+      "name": "ORTOPEDİ VE TRAVMATOLO",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "HİCTFI6037",
+      "name": "PLASTİK CERRA",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "RİCTFI6015",
+      "name": "PSİKİYAT",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "LİCTFI6017",
+      "name": "SEÇME",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "İKCTFI6053",
+      "name": "TIBBİ GENET",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "ĞİCTFI6019",
+      "name": "TOPLUM HEKİMLİ",
+      "type": "Mesleki Eğitim",
+      "required": true,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    },
+    {
+      "code": "JİCTFI6039",
+      "name": "ÜROLO",
+      "type": "Mesleki Eğitim",
+      "required": false,
+      "T": 0,
+      "U": 0,
+      "L": 0,
+      "TK": 0,
+      "AKTS": 4
+    }
+  ]
+};

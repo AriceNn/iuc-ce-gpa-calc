@@ -1,16 +1,16 @@
-import { SEMESTER_LABELS } from '../data/curriculum';
+export default function SemesterTabs({ currentSemester, onSemesterChange, curriculum }) {
+  const semesters = curriculum ? Object.keys(curriculum).map(Number).sort((a,b) => a - b) : [];
 
-export default function SemesterTabs({ currentSemester, onSemesterChange }) {
   return (
-    <nav className="semester-tabs" aria-label="Yarıyıl seçimi">
-      {Object.entries(SEMESTER_LABELS).map(([sem, label]) => (
+    <nav className="semester-tabs" aria-label="Yarıyıl seçimi" style={{ flexWrap: semesters.length > 8 ? 'wrap' : 'nowrap' }}>
+      {semesters.map((sem) => (
         <button
           key={sem}
-          className={`semester-tab ${Number(sem) === currentSemester ? 'active' : ''}`}
-          onClick={() => onSemesterChange(Number(sem))}
-          aria-pressed={Number(sem) === currentSemester}
+          className={`semester-tab ${currentSemester === sem ? 'active' : ''}`}
+          onClick={() => onSemesterChange(sem)}
+          aria-pressed={currentSemester === sem}
         >
-          {label}
+          {sem}. Dönem
         </button>
       ))}
     </nav>

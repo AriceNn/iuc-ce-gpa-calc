@@ -5,9 +5,16 @@ const AuthContext = createContext({});
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
+  const [localProfile, setLocalProfile] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    // Load local profile for unauthenticated users
+    const savedProfile = localStorage.getItem('gpa-local-profile');
+    if (savedProfile) {
+      try { setLocalProfile(JSON.parse(savedProfile)); } catch { /* ignore */ }
+    }
+
     if (!isSupabaseConfigured) {
       // Supabase not configured — skip auth, go straight to app
       setLoading(false);
@@ -62,14 +69,32 @@ export function AuthProvider({ children }) {
     return { error };
   };
 
+  const updateProfile = async (facultyId, departmentId) => {
+    const profileData = { faculty: facultyId, department: departmentId };
+    if (isSupabaseConfigured && user) {
+      const { data, error } = await supabase.auth.updateUser({
+        data: profileData
+      });
+      if (error) throw error;
+      setUser(data.user);
+    } else {
+      setLocalProfile(profileData);
+      localStorage.setItem('gpa-local-profile', JSON.stringify(profileData));
+    }
+  };
+
+  const userProfile = user?.user_metadata || localProfile;
+
   const value = {
     user,
+    userProfile,
     loading,
     isConfigured: isSupabaseConfigured,
     signUp,
     signIn,
     signInWithGoogle,
     signOut,
+    updateProfile,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
