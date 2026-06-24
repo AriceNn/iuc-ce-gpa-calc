@@ -23,9 +23,9 @@
   /* Dark Theme (default) */
   --bg-primary: #0a1120;
   --bg-secondary: #0f1a2e;
-  --bg-card: rgba(15, 26, 46, 0.8);
-  --bg-card-hover: rgba(22, 37, 62, 0.9);
-  --bg-glass: rgba(255, 255, 255, 0.03);
+  --bg-card: rgba(15, 26, 46, 0.98);
+  --bg-card-hover: rgba(22, 37, 62, 0.98);
+  --bg-glass: rgba(255, 255, 255, 0.05);
   --border: rgba(255, 255, 255, 0.08);
   --border-active: rgba(213, 169, 64, 0.5);
 
@@ -774,8 +774,8 @@ body::before {
 }
 
 .result-card.cumulative-card {
-  border-color: rgba(19, 38, 61, 0.3);
-  background: linear-gradient(135deg, rgba(19, 38, 61, 0.4), var(--bg-card));
+  border-color: rgba(19, 38, 61, 0.6);
+  background: linear-gradient(135deg, rgba(23, 44, 71, 0.98), var(--bg-card));
 }
 
 .result-header {

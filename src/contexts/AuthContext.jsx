@@ -50,7 +50,7 @@ export function AuthProvider({ children }) {
     const { data, error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: {
-        redirectTo: window.location.origin, // Oturum açıldıktan sonra ana sayfaya (localhost/yayınlanan site) dönecek
+        redirectTo: window.location.origin + '/app', // Oturum açıldıktan sonra doğrudan uygulamaya dönecek
       }
     });
     return { data, error };
