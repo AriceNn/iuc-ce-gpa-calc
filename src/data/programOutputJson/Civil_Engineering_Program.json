@@ -291,7 +291,31 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 İNŞAAT MÜHENDİSLİĞİNDE DİNAMİK",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İNŞAAT MÜHENDİSLİĞİNDE DİNAMİK",
           "ders_kodu": "INMU2109",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -351,7 +375,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli   2   0     0        2          3        0 PROFESSIONAL PRACTICE AND ETHICS IN ENGINEERING",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PROFESSIONAL PRACTICE AND ETHICS IN ENGINEERING",
           "ders_kodu": "INMU2075",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -408,7 +456,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 FLUID MECHANICS",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FLUID MECHANICS",
           "ders_kodu": "INMU2076",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -480,7 +540,43 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]             PFOD0006     Formasyon Dersi   Seçmeli   3   0     0       3          4       0 REHBERLİK VE ÖZEL EĞİTİM [PF]            PFOD0007     Formasyon Dersi   Seçmeli   3   0     0       3          4       0 SINIF YÖNETİMİ [PF]                      PFOD0005     Formasyon Dersi   Seçmeli   2   0     0       2          3       0 SOIL MECHANICS I",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SOIL MECHANICS I",
           "ders_kodu": "INMU2077",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -738,7 +834,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÇELİK YAPILAR I                          INMU3121-İ   Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0 FOUNDATION ENGINEERING I",
+          "ders_adi": "ÇELİK YAPILAR I",
+          "ders_kodu": "INMU3121-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 1,
+          "L": 0,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FOUNDATION ENGINEERING I",
           "ders_kodu": "INMU3084",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -834,7 +942,19 @@
           "GRUP": 8
         },
         {
-          "ders_adi": "SU KAYNAKLARI MÜHENDİSLİĞİ               INMU4050-İ        Ders         Seçmeli   3   0     0       3         4        7 YAPI MALİYET ANALİZİ",
+          "ders_adi": "SU KAYNAKLARI MÜHENDİSLİĞİ",
+          "ders_kodu": "INMU4050-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "YAPI MALİYET ANALİZİ",
           "ders_kodu": "INMU3025",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -1152,7 +1272,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "BİTİRME PROJESİ II                         INMU4045-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         6        0 COMPUTATIONAL METHODS IN STRUCTURAL SYSTEM ANALYSIS",
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "INMU4045-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "COMPUTATIONAL METHODS IN STRUCTURAL SYSTEM ANALYSIS",
           "ders_kodu": "INMU4101",
           "ders_turu": "Ders",
           "tip": "Seçmeli",

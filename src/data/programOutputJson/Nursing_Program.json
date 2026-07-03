@@ -342,7 +342,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi   Seçmeli   3   0     0         3          4       0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi   Seçmeli   3   0     0         3          4       0 GÜZEL SANATLAR I",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR I",
           "ders_kodu": "ODGS0001",
           "ders_turu": "Ortak Ders",
           "tip": "Zorunlu",
@@ -438,7 +462,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi   Seçmeli   3   0     0         3          4       0 ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi   Seçmeli   2   0     0         2          3       0 PERİOPERATİF ENFEKSİYONLARIN ÖNLENMESİ VE KONTROLÜ",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PERİOPERATİF ENFEKSİYONLARIN ÖNLENMESİ VE KONTROLÜ",
           "ders_kodu": "HMSR4082",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -519,7 +567,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008    Formasyon Dersi   Seçmeli   3   0      0        3         4       0 ELEŞTİREL DÜŞÜNME",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ELEŞTİREL DÜŞÜNME",
           "ders_kodu": "HMSR2029",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -663,7 +723,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]                PFOD0006    Formasyon Dersi   Seçmeli   3   0      0       3          4       0 REHBERLİK VE ÖZEL EĞİTİM [PF]               PFOD0007    Formasyon Dersi   Seçmeli   3   0      0       3          4       0 SAĞLIĞI GELİŞTİRME",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SAĞLIĞI GELİŞTİRME",
           "ders_kodu": "HMSR2019",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -699,7 +783,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "SINIF YÖNETİMİ [PF]                         PFOD0005    Formasyon Dersi   Seçmeli   2   0      0       2          3       0 SOSYOLOJİ",
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SOSYOLOJİ",
           "ders_kodu": "HMSR2017",
           "ders_turu": "Ders",
           "tip": "Zorunlu",

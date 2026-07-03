@@ -69,7 +69,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "GENEL KİMYA LAB. I                         KIMY1040-İ    Uygulamalı Ders   Zorunlu   0   0     4        2          3        0 GÜZEL SANATLAR I",
+          "ders_adi": "GENEL KİMYA LAB. I",
+          "ders_kodu": "KIMY1040-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 4,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR I",
           "ders_kodu": "ODGS0001",
           "ders_turu": "Ortak Ders",
           "tip": "Seçmeli",
@@ -93,7 +105,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "TECHNICAL ENGLISH I                           935              Ders        Zorunlu   3   0     0        3          5        0 TÜRK DİLİ I",
+          "ders_adi": "TECHNICAL ENGLISH I",
+          "ders_kodu": "935",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ I",
           "ders_kodu": "ODTD0001",
           "ders_turu": "Ortak Ders",
           "tip": "Zorunlu",
@@ -162,7 +186,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "GENEL KİMYA LAB. II                        KIMY1041-İ    Uygulamalı Ders   Zorunlu   0   0     4        2          3        0 GENERAL CHEMISTRY II                          125              Ders        Zorunlu   4   0     0        4          6        0 GÜZEL SANATLAR II",
+          "ders_adi": "GENEL KİMYA LAB. II",
+          "ders_kodu": "KIMY1041-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 4,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL CHEMISTRY II",
+          "ders_kodu": "125",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 0,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR II",
           "ders_kodu": "ODGS0002",
           "ders_turu": "Ortak Ders",
           "tip": "Seçmeli",
@@ -174,7 +222,31 @@
           "GRUP": 2
         },
         {
-          "ders_adi": "MATHEMATICS II                                203              Ders        Zorunlu   4   0     0        4          5        0 TECHNICAL ENGLISH II                          222              Ders        Zorunlu   3   0     0        3          5        0 TÜRK DİLİ II",
+          "ders_adi": "MATHEMATICS II",
+          "ders_kodu": "203",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 0,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH II",
+          "ders_kodu": "222",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ II",
           "ders_kodu": "ODTD0002",
           "ders_turu": "Ortak Ders",
           "tip": "Zorunlu",
@@ -219,7 +291,19 @@
       "yariyil_no": 3,
       "dersler": [
         {
-          "ders_adi": "ANALİTİK KİMYA LAB. I                      KIMY2095-İ    Uygulamalı Ders   Zorunlu   0   0     6        3          3        0 ANALYTICAL CHEMISTRY I",
+          "ders_adi": "ANALİTİK KİMYA LAB. I",
+          "ders_kodu": "KIMY2095-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 6,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ANALYTICAL CHEMISTRY I",
           "ders_kodu": "KIMY2094",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -267,7 +351,31 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi   Seçmeli   3   0     0        3          4        0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi   Seçmeli   3   0     0        3          4        0 FİZİKSEL KİMYA LABORATUARI I",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİKSEL KİMYA LABORATUARI I",
           "ders_kodu": "KIMY2017",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -315,7 +423,19 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "KURUM STAJI                                   500              Staj        Zorunlu   0   0     0        0          5        0 MİNEROLOJİ",
+          "ders_adi": "KURUM STAJI",
+          "ders_kodu": "500",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MİNEROLOJİ",
           "ders_kodu": "KIMY2044",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Seçmeli",
@@ -327,7 +447,31 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi   Seçmeli   3   0     0        3          4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi   Seçmeli   2   0     0        2          3        0 PHYSICAL CHEMISTRY I",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHYSICAL CHEMISTRY I",
           "ders_kodu": "KIMY2096",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -348,7 +492,31 @@
       "yariyil_no": 4,
       "dersler": [
         {
-          "ders_adi": "ANALİTİK KİMYA LABORATUARI II              KIMY2004-İ    Uygulamalı Ders   Zorunlu   0   0     6        3          4        0 ANALYTICAL CHEMISTRY II                       219              Ders        Zorunlu   3   0     0        3          5        0 ANORGANİK KİMYA II",
+          "ders_adi": "ANALİTİK KİMYA LABORATUARI II",
+          "ders_kodu": "KIMY2004-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 6,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ANALYTICAL CHEMISTRY II",
+          "ders_kodu": "219",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ANORGANİK KİMYA II",
           "ders_kodu": "KIMY3061",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -384,7 +552,19 @@
           "GRUP": 4
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]    PFOD0008     Formasyon Dersi   Seçmeli   3   0     0      3           4       0 EKONOMİ",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EKONOMİ",
           "ders_kodu": "KIMY2923",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -504,7 +684,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]            PFOD0006     Formasyon Dersi   Seçmeli   3   0     0      3           4       0 PHYSICAL CHEMISTRY II",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHYSICAL CHEMISTRY II",
           "ders_kodu": "KIMY2099",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -516,7 +708,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]           PFOD0007     Formasyon Dersi   Seçmeli   3   0     0      3           4       0 SINIF YÖNETİMİ [PF]                     PFOD0005     Formasyon Dersi   Seçmeli   2   0     0      2           3       0 YENİLENEBİLİR ENERJİ KİMYASI",
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YENİLENEBİLİR ENERJİ KİMYASI",
           "ders_kodu": "KIMY2927",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -657,7 +873,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ORGANİK KİMYA LAB. I                    KIMY3101-İ   Uygulamalı Ders   Zorunlu   0   0     6      3          4        0 YEŞİL VE SÜRDÜRÜLEBİLİR KİMYA",
+          "ders_adi": "ORGANİK KİMYA LAB. I",
+          "ders_kodu": "KIMY3101-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 6,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YEŞİL VE SÜRDÜRÜLEBİLİR KİMYA",
           "ders_kodu": "KIMY3017",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -678,7 +906,19 @@
       "yariyil_no": 6,
       "dersler": [
         {
-          "ders_adi": "BİYOKİMYA I                                101             Ders        Zorunlu   3   0     0      3          5        0 BİYOKİMYA LAB. I",
+          "ders_adi": "BİYOKİMYA I",
+          "ders_kodu": "101",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİYOKİMYA LAB. I",
           "ders_kodu": "KIMY3107",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -798,7 +1038,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ORGANİK KİMYA LAB. II                   KIMY3105-İ   Uygulamalı Ders   Zorunlu   0   0     6      3          4        0 ORGANİK REAKSİYON MEKANİZMASI",
+          "ders_adi": "ORGANİK KİMYA LAB. II",
+          "ders_kodu": "KIMY3105-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 6,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ORGANİK REAKSİYON MEKANİZMASI",
           "ders_kodu": "KIMY3025",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -867,7 +1119,31 @@
           "GRUP": 9
         },
         {
-          "ders_adi": "BİTİRME PROJESİ I                       KIMY4080İ    Uygulamalı Ders   Zorunlu   0   4     0      2          9        0 BİYOKİMYA II                               206             Ders        Zorunlu   2   0     0      2          3        0 BİYOKİMYA LAB. II",
+          "ders_adi": "BİTİRME PROJESİ I",
+          "ders_kodu": "KIMY4080İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 9,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİYOKİMYA II",
+          "ders_kodu": "206",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİYOKİMYA LAB. II",
           "ders_kodu": "KIMY4110",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -1056,7 +1332,19 @@
           "GRUP": 12
         },
         {
-          "ders_adi": "BİTİRME PROJESİ II                          KIMY4081İ    Uygulamalı Ders   Zorunlu   0       4          0    2         9         0 BİTKİ KİMYASI",
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "KIMY4081İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 9,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİTKİ KİMYASI",
           "ders_kodu": "KIMY4067",
           "ders_turu": "Ders",
           "tip": "Seçmeli",

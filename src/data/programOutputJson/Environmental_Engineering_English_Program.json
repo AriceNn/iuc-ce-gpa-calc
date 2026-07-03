@@ -1176,7 +1176,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "GRADUATION PROJECT II                       CEMI4019      Dönem Projesi   Zorunlu   0       4          0     2         3           0 INDUSTRIAL WASTEWATER CONTROL",
+          "ders_adi": "GRADUATION PROJECT II",
+          "ders_kodu": "CEMI4019",
+          "ders_turu": "Dönem Projesi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INDUSTRIAL WASTEWATER CONTROL",
           "ders_kodu": "CEMI4018",
           "ders_turu": "Ders",
           "tip": "Zorunlu",

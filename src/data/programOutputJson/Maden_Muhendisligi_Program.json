@@ -258,7 +258,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "TEKNİK RESİM                               MAMU1275-Y          Ders           Zorunlu    3   1     0       3.5         2        0 TÜRK DİLİ II",
+          "ders_adi": "TEKNİK RESİM",
+          "ders_kodu": "MAMU1275-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 1,
+          "L": 0,
+          "TK": 3.5,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ II",
           "ders_kodu": "ODTD0002",
           "ders_turu": "Ortak Ders",
           "tip": "Zorunlu",
@@ -315,7 +327,19 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA MAMU2199-Y          Ders           Zorunlu    2   0     2        3          2        0 GİRİŞ CHEMISTRY FOR MINING",
+          "ders_adi": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA",
+          "ders_kodu": "MAMU2199-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GİRİŞ CHEMISTRY FOR MINING",
           "ders_kodu": "MAMU2190",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -339,7 +363,43 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "DİNAMİK                                     MAMU2192-Y         Ders           Zorunlu    2   0     0        2          2        0 EĞİTİM PSİKOLOJİSİ [PF]                      PFOD0003    Formasyon Dersi      Seçmeli    3   0     0        3          4        0 EĞİTİME GİRİŞ [PF]                           PFOD0001    Formasyon Dersi      Seçmeli    3   0     0        3          4        0 JEOİSTATİSTİK",
+          "ders_adi": "DİNAMİK",
+          "ders_kodu": "MAMU2192-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOİSTATİSTİK",
           "ders_kodu": "MAMU2191",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -351,7 +411,19 @@
           "GRUP": 4
         },
         {
-          "ders_adi": "KURUM STAJI                                    417             Staj           Zorunlu    0   0     0        0          5        0 MADENLERDE HAZIRLIK VE KAZI",
+          "ders_adi": "KURUM STAJI",
+          "ders_kodu": "417",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MADENLERDE HAZIRLIK VE KAZI",
           "ders_kodu": "MAMU2183",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -363,7 +435,31 @@
           "GRUP": 4
         },
         {
-          "ders_adi": "MAKİNE ELEMANLARI                          MAMU21102-İ         Ders           Seçmeli    3   0     0        3          4        4 MALZEME                                    MAMU21103-İ         Ders           Seçmeli    3   0     0        3          4        4 MINE VALUATION",
+          "ders_adi": "MAKİNE ELEMANLARI",
+          "ders_kodu": "MAMU21102-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "MALZEME",
+          "ders_kodu": "MAMU21103-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "MINE VALUATION",
           "ders_kodu": "MAMU2180",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -375,7 +471,43 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "MİNERALOJİ-PETROGRAFİ                       MAMU2196-Y         Ders           Zorunlu    2   0     1       2.5         3        0 ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]              PFOD0002    Formasyon Dersi      Seçmeli    3   0     0        3          4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                   PFOD0004    Formasyon Dersi      Seçmeli    2   0     0        2          3        0 STATİK",
+          "ders_adi": "MİNERALOJİ-PETROGRAFİ",
+          "ders_kodu": "MAMU2196-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 1,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STATİK",
           "ders_kodu": "MAMU2181",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -396,7 +528,19 @@
       "yariyil_no": 4,
       "dersler": [
         {
-          "ders_adi": "AÇIK İŞLETME YÖNTEMLERİ                   MAMU2123-Y          Ders        Zorunlu   2   0     0       2          4       0 DRILLING TECHNIQUES",
+          "ders_adi": "AÇIK İŞLETME YÖNTEMLERİ",
+          "ders_kodu": "MAMU2123-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DRILLING TECHNIQUES",
           "ders_kodu": "MAMU22101",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -408,7 +552,19 @@
           "GRUP": 5
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008     Formasyon Dersi   Seçmeli   3   0     0       3          4       0 ENERGY SOURCES",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENERGY SOURCES",
           "ders_kodu": "MAMU22100",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -420,7 +576,19 @@
           "GRUP": 5
         },
         {
-          "ders_adi": "HARİTA BİLGİSİ                            MAMU2092-Y          Ders        Zorunlu   2   1     0      2.5         3       0 İŞ HUKUKU",
+          "ders_adi": "HARİTA BİLGİSİ",
+          "ders_kodu": "MAMU2092-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞ HUKUKU",
           "ders_kodu": "MAMU22105",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -444,7 +612,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "MADEN YATAKLARI                           MAMU2085-Y          Ders        Seçmeli   2   0     0       2          2       6 MADENCİLİKTE NANOTEKNOLOJİ UYGULAMALARI",
+          "ders_adi": "MADEN YATAKLARI",
+          "ders_kodu": "MAMU2085-Y",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "MADENCİLİKTE NANOTEKNOLOJİ UYGULAMALARI",
           "ders_kodu": "MAMU2203",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -480,7 +660,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006     Formasyon Dersi   Seçmeli   3   0     0       3          4       0 REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007     Formasyon Dersi   Seçmeli   3   0     0       3          4       0 SAYISAL ANALİZ",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SAYISAL ANALİZ",
           "ders_kodu": "MAMU2201",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -492,7 +696,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "SINIF YÖNETİMİ [PF]                        PFOD0005     Formasyon Dersi   Seçmeli   2   0     0       2          3       0 SÜRDÜRÜLEBİLİR MADENCİLİK VE ETİK",
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SÜRDÜRÜLEBİLİR MADENCİLİK VE ETİK",
           "ders_kodu": "MAMU2202",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -714,7 +930,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "İSTATİSTİK                                MAMU3279-Y         Ders         Zorunlu   2   0     0       2         6         0 KAZI MEKANİZASYONU                        MAMU3283-Y         Ders         Zorunlu   2   1     0      2.5        4         0 KRİTİK HAMMADDELER",
+          "ders_adi": "İSTATİSTİK",
+          "ders_kodu": "MAMU3279-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KAZI MEKANİZASYONU",
+          "ders_kodu": "MAMU3283-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KRİTİK HAMMADDELER",
           "ders_kodu": "MAMU3009",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -762,7 +1002,19 @@
           "GRUP": 9
         },
         {
-          "ders_adi": "ÖĞÜTME TEKNOLOJİLERİ                      MAMU3285-İ         Ders         Seçmeli   3   0     0       3         4        10 ŞEV STABİLİTESİ",
+          "ders_adi": "ÖĞÜTME TEKNOLOJİLERİ",
+          "ders_kodu": "MAMU3285-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "ŞEV STABİLİTESİ",
           "ders_kodu": "MAMU3287",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -774,7 +1026,19 @@
           "GRUP": 10
         },
         {
-          "ders_adi": "TAHKİMAT                                  MAMU3281-Y         Ders         Zorunlu   2   1     0      2.5        3         0 WASTE MANAGEMENT",
+          "ders_adi": "TAHKİMAT",
+          "ders_kodu": "MAMU3281-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "WASTE MANAGEMENT",
           "ders_kodu": "MAMU3284",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -831,7 +1095,67 @@
           "GRUP": 11
         },
         {
-          "ders_adi": "KÖMÜR HAZIRLAMA                            MAMU4196-Y        Ders         Zorunlu   2   0     1      2.5        3         0 MADEN MAKİNELERİ                           MAMU4197-Y        Ders         Zorunlu   2   2     0       3         3         0 MADENLERDE HAVALANDIRMA                    MAMU4198-İ        Ders         Zorunlu   2   2     0       3         3         0 MERMER TEKNOLOJİSİ                        MAMU41103-İ        Ders         Seçmeli   3   0     0       3         4        12 METALİK CEVHERLERİ ZENGİNLEŞTİRME MAMU41102-İ        Ders         Seçmeli   3   0     0       3         4        12 YÖNTEMLERİ MINING AND ENVIRONMENT",
+          "ders_adi": "KÖMÜR HAZIRLAMA",
+          "ders_kodu": "MAMU4196-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 1,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MADEN MAKİNELERİ",
+          "ders_kodu": "MAMU4197-Y",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MADENLERDE HAVALANDIRMA",
+          "ders_kodu": "MAMU4198-İ",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MERMER TEKNOLOJİSİ",
+          "ders_kodu": "MAMU41103-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "METALİK CEVHERLERİ ZENGİNLEŞTİRME",
+          "ders_kodu": "MAMU41102-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "YÖNTEMLERİ MINING AND ENVIRONMENT",
           "ders_kodu": "MAMU4103",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -843,7 +1167,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "MÜHENDİSLİK ETİĞİ                         MAMU41104-İ         Ders        Seçmeli   3   0     0       3         4        12 ORGANIZATION AND MANAGEMENT IN MINES",
+          "ders_adi": "MÜHENDİSLİK ETİĞİ",
+          "ders_kodu": "MAMU41104-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "ORGANIZATION AND MANAGEMENT IN MINES",
           "ders_kodu": "MAMU4301",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -900,7 +1236,19 @@
           "GRUP": 15
         },
         {
-          "ders_adi": "BİTİRME PROJESİ II                         MAMU4025-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         4            0 COMPUTER APPLICATIONS IN MINING",
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "MAMU4025-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "COMPUTER APPLICATIONS IN MINING",
           "ders_kodu": "MAMU4203",
           "ders_turu": "Ders",
           "tip": "Seçmeli",

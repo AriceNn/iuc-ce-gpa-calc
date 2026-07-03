@@ -339,7 +339,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "JEOFİZİKTE POTANSİYEL TEORİ                JFMU2924İNG.   Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0 JEOFİZİKTE VERİ İŞLEM",
+          "ders_adi": "JEOFİZİKTE POTANSİYEL TEORİ",
+          "ders_kodu": "JFMU2924İNG.",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOFİZİKTE VERİ İŞLEM",
           "ders_kodu": "JFMU2926",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -597,7 +609,19 @@
       "yariyil_no": 5,
       "dersler": [
         {
-          "ders_adi": "ELEKTRİK PROSPEKSİYON                    JFMU3941-ING   Uygulamalı Ders   Zorunlu   3   2     0       4         6        0 ENGİNEERİNG GEOLOGY",
+          "ders_adi": "ELEKTRİK PROSPEKSİYON",
+          "ders_kodu": "JFMU3941-ING",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENGİNEERİNG GEOLOGY",
           "ders_kodu": "JFMU3926",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -669,7 +693,19 @@
           "GRUP": 6
         },
         {
-          "ders_adi": "SİSMOLOJİ                               JFMU3942-İNG.         Ders        Zorunlu   3   0     0       3         5        0 SONDAJ TEKNİĞİ",
+          "ders_adi": "SİSMOLOJİ",
+          "ders_kodu": "JFMU3942-İNG.",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SONDAJ TEKNİĞİ",
           "ders_kodu": "JFMU3931",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Seçmeli",
@@ -834,7 +870,31 @@
           "GRUP": 9
         },
         {
-          "ders_adi": "SİSMİK PROSPEKSİYON                      JFMU3949İNG    Uygulamalı Ders   Zorunlu   3   2     0       4         5        0 SİSMİK PROSPEKSİYON                     JFMU3016TÜRK.   Uygulamalı Ders   Zorunlu   2   2     0       3         6        0 ZEMİN MEKANİĞİ",
+          "ders_adi": "SİSMİK PROSPEKSİYON",
+          "ders_kodu": "JFMU3949İNG",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SİSMİK PROSPEKSİYON",
+          "ders_kodu": "JFMU3016TÜRK.",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ZEMİN MEKANİĞİ",
           "ders_kodu": "JFMU3934",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -891,7 +951,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "DENİZ JEOFİZİĞİ                             100         Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10 DENİZ JEOFİZİĞİNE GİRİŞ",
+          "ders_adi": "DENİZ JEOFİZİĞİ",
+          "ders_kodu": "100",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "DENİZ JEOFİZİĞİNE GİRİŞ",
           "ders_kodu": "JFMU3042",
           "ders_turu": "Ders",
           "tip": "Seçmeli",

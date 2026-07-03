@@ -81,7 +81,19 @@
           "GRUP": 1
         },
         {
-          "ders_adi": "JEOLOJİYE GİRİŞ                            JEMU1009-İ    Uygulamalı Ders      Zorunlu   3   0     2        4          6        0 MATHEMATICS I",
+          "ders_adi": "JEOLOJİYE GİRİŞ",
+          "ders_kodu": "JEMU1009-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MATHEMATICS I",
           "ders_kodu": "JEMU1115",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -315,7 +327,19 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE MALZEME BİLGİSİ    JEMU2122-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0 MINERALOGY",
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE MALZEME BİLGİSİ",
+          "ders_kodu": "JEMU2122-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MINERALOGY",
           "ders_kodu": "JEMU2100",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -372,7 +396,19 @@
       "yariyil_no": 4,
       "dersler": [
         {
-          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ                    JEMU2904-İ          Ders           Seçmeli   2   0     0        2          2        4 KARİYER PLANLAMA",
+          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
+          "ders_kodu": "JEMU2904-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "KARİYER PLANLAMA",
           "ders_kodu": "ODKP0001",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -384,7 +420,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "KAYA MEKANİĞİ                              JEMU2014-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0 KURUM STAJI                                   500              Staj           Zorunlu   0   0     0        0          2        0 MÜHENDİSLİK EKONOMİSİ",
+          "ders_adi": "KAYA MEKANİĞİ",
+          "ders_kodu": "JEMU2014-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KURUM STAJI",
+          "ders_kodu": "500",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MÜHENDİSLİK EKONOMİSİ",
           "ders_kodu": "JEMU2132",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -489,7 +549,19 @@
           "GRUP": 9
         },
         {
-          "ders_adi": "HİDROJEOLOJİ                               JEMU3029-İ    Uygulamalı Ders   Zorunlu   2       2          0    3         4        0 HYDROLOGY",
+          "ders_adi": "HİDROJEOLOJİ",
+          "ders_kodu": "JEMU3029-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "HYDROLOGY",
           "ders_kodu": "JEMU3111",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -573,7 +645,19 @@
           "GRUP": 5
         },
         {
-          "ders_adi": "SONDAJ BİLGİSİ                             JEMU3136-İ    Uygulamalı Ders   Zorunlu   1       2          0    2         3        0 ZEMİN MEKANİĞİ",
+          "ders_adi": "SONDAJ BİLGİSİ",
+          "ders_kodu": "JEMU3136-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ZEMİN MEKANİĞİ",
           "ders_kodu": "JEMU3022",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -690,7 +774,19 @@
           "GRUP": 6
         },
         {
-          "ders_adi": "JEOLOJİK HARİTA KAMPI                         329              Staj        Zorunlu   0       0          0    0         3         0 MÜHENDİSLİK JEOLOJİSİ",
+          "ders_adi": "JEOLOJİK HARİTA KAMPI",
+          "ders_kodu": "329",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MÜHENDİSLİK JEOLOJİSİ",
           "ders_kodu": "JEMU3031",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -714,7 +810,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "SAHA JEOLOJİSİ                             JEMU3139-İ    Uygulamalı Ders   Zorunlu   2       3          0   3.5        6         0 SUBSURFACE GEOLOGY",
+          "ders_adi": "SAHA JEOLOJİSİ",
+          "ders_kodu": "JEMU3139-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 3,
+          "L": 0,
+          "TK": 3.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SUBSURFACE GEOLOGY",
           "ders_kodu": "JEMU3110",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -735,7 +843,115 @@
       "yariyil_no": 7,
       "dersler": [
         {
-          "ders_adi": "BARAJ JEOLOJİSİ                            JEMU4043-İ          Ders        Seçmeli   3       0          0    3         5         7 BİTİRME PROJESİ I                          JEMU4063-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         4         0 ÇEVRE JEOLOJİSİ                            JEMU4036-İ          Ders        Zorunlu   2       0          0    2         3         0 FOSİL YAKITLAR JEOLOJİSİ                   JEMU4144-İ          Ders        Zorunlu   2       0          0    2         3         0 HEYELAN JEOLOJİSİ                          JEMU4039-İ          Ders        Seçmeli   3       0          0    3         5         7 HİDROJEOKİMYA                              JEMU4042-İ          Ders        Seçmeli   3       0          0    3         5         7 JEOLOJİK HARİTALARIN YORUMLANMASI          JEMU4041-İ          Ders        Seçmeli   3       0          0    3         5         7 MADENCİLİK BİLGİSİ                         JEMU4040-İ          Ders        Seçmeli   3       0          0    3         5         7 MİKROPALEONTOLOJİ                          JEMU4045-İ    Uygulamalı Ders   Seçmeli   2       0          2    3         5         7 MORPHOTECTONICS",
+          "ders_adi": "BARAJ JEOLOJİSİ",
+          "ders_kodu": "JEMU4043-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "BİTİRME PROJESİ I",
+          "ders_kodu": "JEMU4063-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÇEVRE JEOLOJİSİ",
+          "ders_kodu": "JEMU4036-İ",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FOSİL YAKITLAR JEOLOJİSİ",
+          "ders_kodu": "JEMU4144-İ",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "HEYELAN JEOLOJİSİ",
+          "ders_kodu": "JEMU4039-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "HİDROJEOKİMYA",
+          "ders_kodu": "JEMU4042-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "JEOLOJİK HARİTALARIN YORUMLANMASI",
+          "ders_kodu": "JEMU4041-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "MADENCİLİK BİLGİSİ",
+          "ders_kodu": "JEMU4040-İ",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "MİKROPALEONTOLOJİ",
+          "ders_kodu": "JEMU4045-İ",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "MORPHOTECTONICS",
           "ders_kodu": "JEMU4114",
           "ders_turu": "Ders",
           "tip": "Seçmeli",

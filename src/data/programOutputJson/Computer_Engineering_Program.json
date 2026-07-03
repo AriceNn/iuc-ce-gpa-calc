@@ -315,7 +315,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 LOJİK DEVRE TASARIMI",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "LOJİK DEVRE TASARIMI",
           "ders_kodu": "BIMU2005",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -351,7 +375,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli   3   0     0        3          4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli   2   0     0        2          3        0 VERİ YAPILARI",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "VERİ YAPILARI",
           "ders_kodu": "BIMU2057",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -384,7 +432,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli   3   0     0        3           4       0 FILE ORGANIZATION",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FILE ORGANIZATION",
           "ders_kodu": "BIMU2061",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -456,7 +516,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3   0     0      3          4        0 RANDOM AND STOCHASTIC PROCESSES",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "RANDOM AND STOCHASTIC PROCESSES",
           "ders_kodu": "BIMU2081",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -468,7 +540,19 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3   0     0      3          4        0 SAYISAL METOTLAR",
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SAYISAL METOTLAR",
           "ders_kodu": "BIMU2002",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Zorunlu",
@@ -480,7 +564,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2   0     0      2          3        0 SOFTWARE DEVELOPMENT DESIGN AND PRACTICE",
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SOFTWARE DEVELOPMENT DESIGN AND PRACTICE",
           "ders_kodu": "BIMU2093",
           "ders_turu": "Ders",
           "tip": "Zorunlu",

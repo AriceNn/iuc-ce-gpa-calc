@@ -327,7 +327,31 @@
           "GRUP": 3
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli    3   0     0        3          4        0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli    3   0     0        3          4        0 ENERJİ TEKNOLOJİLERİ",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENERJİ TEKNOLOJİLERİ",
           "ders_kodu": "KIMU2025",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -411,7 +435,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli    3   0     0        3          4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli    2   0     0        2          3        0 YEŞİL KİMYA",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YEŞİL KİMYA",
           "ders_kodu": "KIMU2094",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -492,7 +540,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]      PFOD0008    Formasyon Dersi   Seçmeli   3   0     0       3          4       0 İŞ SAĞLIĞI VE GÜVENLİĞİ",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
           "ders_kodu": "KIMU2904",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -588,7 +648,43 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]              PFOD0006    Formasyon Dersi   Seçmeli   3   0     0       3          4       0 REHBERLİK VE ÖZEL EĞİTİM [PF]             PFOD0007    Formasyon Dersi   Seçmeli   3   0     0       3          4       0 SINIF YÖNETİMİ [PF]                       PFOD0005    Formasyon Dersi   Seçmeli   2   0     0       2          3       0 STAJ",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STAJ",
           "ders_kodu": "KIMU2907",
           "ders_turu": "Staj",
           "tip": "Zorunlu",
@@ -1047,7 +1143,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "KİMYA MÜHENDİSLİĞİ TASARIMI               KIMU4115     Dönem Projesi    Zorunlu   0   4     0       2         4         0 METAL MALZEMELER VE KOROZYON",
+          "ders_adi": "KİMYA MÜHENDİSLİĞİ TASARIMI",
+          "ders_kodu": "KIMU4115",
+          "ders_turu": "Dönem Projesi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "METAL MALZEMELER VE KOROZYON",
           "ders_kodu": "KIMU4107",
           "ders_turu": "Uygulamalı Ders",
           "tip": "Seçmeli",

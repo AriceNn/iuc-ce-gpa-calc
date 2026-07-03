@@ -209,7 +209,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "BEDEN YETERLİLİĞİ                          DUIM1922-G    Uygulamalı Ders      Zorunlu         0      2     0        1          1        0 DENİZ ÖRF VE ADETLERİ VE LİDERLİK",
+          "ders_adi": "BEDEN YETERLİLİĞİ",
+          "ders_kodu": "DUIM1922-G",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 2,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 1,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DENİZ ÖRF VE ADETLERİ VE LİDERLİK",
           "ders_kodu": "DUIM1907",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -422,7 +434,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli         3      0     0        3          4        0 EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli         3      0     0        3          4        0 EKONOMİ",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EKONOMİ",
           "ders_kodu": "DUIM2923",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -530,7 +566,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]            PFOD0002    Formasyon Dersi   Seçmeli   3   0      0       3         4        0 ÖĞRETİM TEKNOLOJİLERİ [PF]                 PFOD0004    Formasyon Dersi   Seçmeli   2   0      0       2         3        0 TERMODİNAMİK",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TERMODİNAMİK",
           "ders_kodu": "DUIM2072",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -623,7 +683,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008    Formasyon Dersi   Seçmeli   3   0      0       3          4       0 EKONOMİK COĞRAFYA",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EKONOMİK COĞRAFYA",
           "ders_kodu": "DUIM2015",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -695,7 +767,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "İŞLETME STAJI                                 428            Staj        Zorunlu   0   0      0       0          2       0 KARİYER PLANLAMA",
+          "ders_adi": "İŞLETME STAJI",
+          "ders_kodu": "428",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KARİYER PLANLAMA",
           "ders_kodu": "ODKP0001",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -743,7 +827,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3   0      0       3          4       0 PAZARLAMA İLKELERİ",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PAZARLAMA İLKELERİ",
           "ders_kodu": "DUIM2028",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -755,7 +851,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3   0      0       3          4       0 SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2   0      0       2          3       0 TEMEL HUKUK",
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TEMEL HUKUK",
           "ders_kodu": "DUIM2079",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -1193,7 +1313,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "LİMAN STAJI                                   429             Staj         Zorunlu   0       0          0     0         3        0 LİMANLAR VE TERMİNALLER",
+          "ders_adi": "LİMAN STAJI",
+          "ders_kodu": "429",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "LİMANLAR VE TERMİNALLER",
           "ders_kodu": "DUIM3033",
           "ders_turu": "Ders",
           "tip": "Zorunlu",

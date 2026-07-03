@@ -582,7 +582,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]                    PFOD0003    Formasyon Dersi   Seçmeli   3   0      0      3          4        17 EĞİTİME GİRİŞ [PF]                         PFOD0001    Formasyon Dersi   Seçmeli   3   0      0      3          4        17 FİZİKSEL MODALİTELER VE ELEKTROTERAPİ I",
+          "ders_adi": "EĞİTİM PSİKOLOJİSİ [PF]",
+          "ders_kodu": "PFOD0003",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 17
+        },
+        {
+          "ders_adi": "EĞİTİME GİRİŞ [PF]",
+          "ders_kodu": "PFOD0001",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 17
+        },
+        {
+          "ders_adi": "FİZİKSEL MODALİTELER VE ELEKTROTERAPİ I",
           "ders_kodu": "FITR2019",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -666,7 +690,31 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]            PFOD0002    Formasyon Dersi   Seçmeli   3   0      0      3          4        17 ÖĞRETİM TEKNOLOJİLERİ [PF]                 PFOD0004    Formasyon Dersi   Seçmeli   2   0      0      2          3        17 REHABİLİTASYONDA PSİKOLOJİ",
+          "ders_adi": "ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0002",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 17
+        },
+        {
+          "ders_adi": "ÖĞRETİM TEKNOLOJİLERİ [PF]",
+          "ders_kodu": "PFOD0004",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 17
+        },
+        {
+          "ders_adi": "REHABİLİTASYONDA PSİKOLOJİ",
           "ders_kodu": "FITR2049",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
@@ -723,7 +771,19 @@
           "GRUP": 10
         },
         {
-          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008    Formasyon Dersi   Seçmeli   3   0      0      3          4        18 FİZİKSEL MODALİTELER VE ELEKTROTERAPİ II",
+          "ders_adi": "EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]",
+          "ders_kodu": "PFOD0008",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 18
+        },
+        {
+          "ders_adi": "FİZİKSEL MODALİTELER VE ELEKTROTERAPİ II",
           "ders_kodu": "FITR2026",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -807,7 +867,19 @@
           "GRUP": 18
         },
         {
-          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3    0     0      3           4       18 PATOLOJİK KİNEZYOLOJİ",
+          "ders_adi": "ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]",
+          "ders_kodu": "PFOD0006",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 18
+        },
+        {
+          "ders_adi": "PATOLOJİK KİNEZYOLOJİ",
           "ders_kodu": "FITR2031",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -819,7 +891,19 @@
           "GRUP": 0
         },
         {
-          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3    0     0      3           4       18 ROMATOLOJİ",
+          "ders_adi": "REHBERLİK VE ÖZEL EĞİTİM [PF]",
+          "ders_kodu": "PFOD0007",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 18
+        },
+        {
+          "ders_adi": "ROMATOLOJİ",
           "ders_kodu": "FITR2028",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -855,7 +939,19 @@
           "GRUP": 10
         },
         {
-          "ders_adi": "SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2    0     0      2           3       18 SPORCU SAĞLIĞI",
+          "ders_adi": "SINIF YÖNETİMİ [PF]",
+          "ders_kodu": "PFOD0005",
+          "ders_turu": "Formasyon Dersi",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 18
+        },
+        {
+          "ders_adi": "SPORCU SAĞLIĞI",
           "ders_kodu": "FITR2050",
           "ders_turu": "Ders",
           "tip": "Zorunlu",
@@ -1455,7 +1551,19 @@
       "yariyil_no": 8,
       "dersler": [
         {
-          "ders_adi": "BİTİRME PROJESİ                             FITR4080      Dönem Projesi   Zorunlu   4       0          0    4         6        0 EL CERRAHİSİ VE ROMATOLOJİK REHABİLİTASYON - KLİNİK UYGULAMA",
+          "ders_adi": "BİTİRME PROJESİ",
+          "ders_kodu": "FITR4080",
+          "ders_turu": "Dönem Projesi",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 0,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EL CERRAHİSİ VE ROMATOLOJİK REHABİLİTASYON - KLİNİK UYGULAMA",
           "ders_kodu": "FITR4162",
           "ders_turu": "Ders",
           "tip": "Zorunlu",

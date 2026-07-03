@@ -900,7 +900,19 @@
           "GRUP": 10
         },
         {
-          "ders_adi": "BİTİRME PROJESİ II                          ENMU4030      Dönem Projesi    Zorunlu   0       4          0    2         8         0 DENEY TASARIMI",
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "ENMU4030",
+          "ders_turu": "Dönem Projesi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 8,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DENEY TASARIMI",
           "ders_kodu": "ENMU4056",
           "ders_turu": "Ders",
           "tip": "Seçmeli",
