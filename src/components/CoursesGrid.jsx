@@ -24,10 +24,10 @@ export default function CoursesGrid({ currentSemester, courses, selections, onTo
 
   return (
     <section aria-label="Ders seçimi ve not girişi">
-      <div className="panel-header" style={{ flexWrap: 'wrap', gap: '1rem' }}>
+      <div className="panel-header">
         <h2 className="panel-title">{currentSemester}. Yarıyıl Dersleri</h2>
-        <div className="panel-actions" style={{ flexWrap: 'wrap' }}>
-          <div style={{ display: 'flex', gap: '0.25rem', marginRight: '0.5rem', alignItems: 'center' }}>
+        <div className="panel-actions">
+          <div className="filter-group">
             <button 
               className={`chip-btn ${filterType === 'all' ? '' : 'outline'}`} 
               onClick={() => setFilterType('all')}
@@ -46,12 +46,11 @@ export default function CoursesGrid({ currentSemester, courses, selections, onTo
             >
               Seçmeli
             </button>
-            
-            <div style={{ width: '1px', height: '24px', background: 'var(--border)', margin: '0 0.5rem' }}></div>
-            
+          </div>
+          
+          <div className="sort-group">
             <select 
-              className="chip-btn outline" 
-              style={{ padding: '0.25rem 0.5rem', cursor: 'pointer', appearance: 'auto', background: 'var(--bg-lighter)' }}
+              className="chip-btn outline sort-select" 
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
             >
@@ -60,7 +59,8 @@ export default function CoursesGrid({ currentSemester, courses, selections, onTo
               <option value="akts-asc">En Düşük AKTS</option>
             </select>
           </div>
-          <div style={{ display: 'flex', gap: '0.5rem' }}>
+          
+          <div className="action-group">
             <button className="chip-btn" onClick={onSelectAll}>Tümünü Seç</button>
             <button className="chip-btn outline" onClick={onDeselectAll}>Temizle</button>
           </div>
