@@ -4,7 +4,7 @@ import { Navigate } from 'react-router-dom';
 export default function ProtectedRoute({ children }) {
   const { user, loading, isConfigured } = useAuth();
 
-  // If Supabase is not configured, allow access without auth
+  // If Backend (Appwrite) is not configured, allow access without auth
   if (!isConfigured) {
     return children;
   }

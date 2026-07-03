@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useEffect } from 'react';
-import { supabase, isSupabaseConfigured } from '../lib/supabase';
+import { account, isAppwriteConfigured, ID } from '../lib/appwrite';
 
 const AuthContext = createContext({});
 
@@ -7,65 +7,77 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
+  // Oturumu yenilemek için yardımcı fonksiyon
+  const checkSession = async () => {
+    try {
+      const currentAccount = await account.get();
+      setUser(currentAccount);
+    } catch (err) {
+      setUser(null);
+    } finally {
+      setLoading(false);
+    }
+  };
+
   useEffect(() => {
-    if (!isSupabaseConfigured) {
-      // Supabase not configured — skip auth, go straight to app
+    if (!isAppwriteConfigured) {
       setLoading(false);
       return;
     }
-
-    // Get initial session
-    supabase.auth.getSession()
-      .then(({ data: { session } }) => {
-        setUser(session?.user ?? null);
-        setLoading(false);
-      })
-      .catch(() => {
-        setLoading(false);
-      });
-
-    // Listen for auth changes
-    const { data: { subscription } } = supabase.auth.onAuthStateChange(
-      (_event, session) => {
-        setUser(session?.user ?? null);
-        setLoading(false);
-      }
-    );
-
-    return () => subscription.unsubscribe();
+    checkSession();
   }, []);
 
   const signUp = async (email, password) => {
-    const { data, error } = await supabase.auth.signUp({ email, password });
-    return { data, error };
+    try {
+      await account.create(ID.unique(), email, password);
+      // Appwrite'da kayıt olduktan sonra otomatik giriş yapılmaz, biz yapıyoruz
+      const session = await account.createEmailPasswordSession(email, password);
+      await checkSession();
+      return { data: session, error: null };
+    } catch (error) {
+      return { data: null, error };
+    }
   };
 
   const signIn = async (email, password) => {
-    const { data, error } = await supabase.auth.signInWithPassword({ email, password });
-    return { data, error };
+    try {
+      const session = await account.createEmailPasswordSession(email, password);
+      await checkSession();
+      return { data: session, error: null };
+    } catch (error) {
+      return { data: null, error };
+    }
   };
 
   // Google OAuth
   const signInWithGoogle = async () => {
-    const { data, error } = await supabase.auth.signInWithOAuth({
-      provider: 'google',
-      options: {
-        redirectTo: window.location.origin + '/app', // Oturum açıldıktan sonra doğrudan uygulamaya dönecek
-      }
-    });
-    return { data, error };
+    try {
+      account.createOAuth2Session(
+        'google',
+        window.location.origin + '/app', // Success URL
+        window.location.origin + '/login' // Failure URL
+      );
+      // OAuth yönlendirme yaptığı için buradaki kod çalışmayabilir ama return ekliyoruz
+      return { data: true, error: null };
+    } catch (error) {
+      return { data: null, error };
+    }
   };
 
   const signOut = async () => {
-    const { error } = await supabase.auth.signOut();
-    setUser(null);
-    return { error };
+    try {
+      await account.deleteSession('current');
+      setUser(null);
+      return { error: null };
+    } catch (error) {
+      return { error };
+    }
   };
 
   const value = {
     user,
     loading,
-    isConfigured: isSupabaseConfigured,
+    isConfigured: isAppwriteConfigured,
     signUp,
     signIn,
     signInWithGoogle,

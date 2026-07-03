@@ -1,10 +1,11 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { supabase, isSupabaseConfigured } from '../lib/supabase';
+import { databases, databaseId, gradesCollectionId, overridesCollectionId, prefCollectionId, isAppwriteConfigured } from '../lib/appwrite';
+import { Query, ID } from 'appwrite';
 
 /**
- * Supabase + localStorage senkronizasyon hook'u.
+ * Appwrite + localStorage senkronizasyon hook'u.
  * Offline-first: localStorage her zaman güncellenir,
- * Supabase async olarak senkronize edilir.
+ * Appwrite async olarak senkronize edilir.
  *
  * Bölüm bazlı izolasyon: Her bölümün verileri program_id ile ayrılır.
  */
@@ -16,9 +17,12 @@ export function useSync(user, programId) {
   const debounceRef = useRef(null);
   const overrideDebounceRef = useRef(null);
 
+  // Appwrite user objesinde id '$id' altındadır
+  const userId = user?.$id;
+
   // ── LocalStorage helpers ──
-  const lsGradesKey = user ? `gpa-v2-${user.id}-${programId}` : `gpa-v2-local-${programId}`;
-  const lsOverridesKey = user ? `overrides-v2-${user.id}-${programId}` : `overrides-v2-local-${programId}`;
+  const lsGradesKey = userId ? `gpa-v2-${userId}-${programId}` : `gpa-v2-local-${programId}`;
+  const lsOverridesKey = userId ? `overrides-v2-${userId}-${programId}` : `overrides-v2-local-${programId}`;
 
   // ── Load data ──
   useEffect(() => {
@@ -38,33 +42,33 @@ export function useSync(user, programId) {
       try { localOverrides = JSON.parse(savedOverrides); } catch { /* ignore */ }
     }
 
-    if (!isSupabaseConfigured || !user) {
+    if (!isAppwriteConfigured || !userId) {
       setSelections(localSelections);
       setCourseOverrides(localOverrides);
       setLoaded(true);
       return;
     }
 
-    // Load from Supabase
-    const loadFromSupabase = async () => {
+    // Load from Appwrite
+    const loadFromAppwrite = async () => {
       try {
         const [gradesRes, overridesRes] = await Promise.all([
-          supabase
-            .from('user_grades')
-            .select('course_code, grade, selected')
-            .eq('user_id', user.id)
-            .eq('program_id', programId),
-          supabase
-            .from('course_overrides')
-            .select('course_code, original_semester, target_semester')
-            .eq('user_id', user.id)
-            .eq('program_id', programId),
+          databases.listDocuments(databaseId, gradesCollectionId, [
+            Query.equal('user_id', userId),
+            Query.equal('program_id', programId),
+            Query.limit(150)
+          ]),
+          databases.listDocuments(databaseId, overridesCollectionId, [
+            Query.equal('user_id', userId),
+            Query.equal('program_id', programId),
+            Query.limit(100)
+          ]),
         ]);
 
         // Grades
-        if (!gradesRes.error && gradesRes.data?.length > 0) {
+        if (gradesRes.documents.length > 0) {
           const sel = {};
-          gradesRes.data.forEach((row) => {
+          gradesRes.documents.forEach((row) => {
             sel[row.course_code] = { selected: row.selected, grade: row.grade || '' };
           });
           setSelections(sel);
@@ -74,9 +78,9 @@ export function useSync(user, programId) {
         }
 
         // Overrides
-        if (!overridesRes.error && overridesRes.data?.length > 0) {
+        if (overridesRes.documents.length > 0) {
           const ov = {};
-          overridesRes.data.forEach((row) => {
+          overridesRes.documents.forEach((row) => {
             ov[row.course_code] = {
               originalSemester: row.original_semester,
               targetSemester: row.target_semester,
@@ -87,7 +91,8 @@ export function useSync(user, programId) {
         } else {
           setCourseOverrides(localOverrides);
         }
-      } catch {
+      } catch (err) {
+        console.error('Appwrite load error:', err);
         // Fallback to localStorage
         setSelections(localSelections);
         setCourseOverrides(localOverrides);
@@ -96,33 +101,50 @@ export function useSync(user, programId) {
       }
     };
 
-    loadFromSupabase();
-  }, [user, programId]); // eslint-disable-line react-hooks/exhaustive-deps
+    loadFromAppwrite();
+  }, [userId, programId, lsGradesKey, lsOverridesKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // ── Save grades (debounced) ──
   const saveGrades = useCallback(
     (newSelections) => {
       localStorage.setItem(lsGradesKey, JSON.stringify(newSelections));
 
-      if (!isSupabaseConfigured || !user) return;
+      if (!isAppwriteConfigured || !userId) return;
 
       if (debounceRef.current) clearTimeout(debounceRef.current);
       debounceRef.current = setTimeout(async () => {
         setSaving(true);
         try {
-          const rows = Object.entries(newSelections).map(([code, sel]) => ({
-            user_id: user.id,
-            program_id: programId,
-            course_code: code,
-            grade: sel.grade || null,
-            selected: sel.selected,
-            updated_at: new Date().toISOString(),
-          }));
+          // Appwrite bulk upsert desteklemediği için önce mevcut kayıtları buluyoruz
+          const existing = await databases.listDocuments(databaseId, gradesCollectionId, [
+             Query.equal('user_id', userId),
+             Query.equal('program_id', programId),
+             Query.limit(150)
+          ]);
+          
+          const existingMap = {};
+          existing.documents.forEach(doc => {
+             existingMap[doc.course_code] = doc.$id;
+          });
 
-          if (rows.length > 0) {
-            await supabase
-              .from('user_grades')
-              .upsert(rows, { onConflict: 'user_id,program_id,course_code' });
+          const promises = Object.entries(newSelections).map(([code, sel]) => {
+             const data = {
+                user_id: userId,
+                program_id: programId,
+                course_code: code,
+                grade: sel.grade || null,
+                selected: sel.selected
+             };
+             
+             if (existingMap[code]) {
+                return databases.updateDocument(databaseId, gradesCollectionId, existingMap[code], data);
+             } else {
+                return databases.createDocument(databaseId, gradesCollectionId, ID.unique(), data);
+             }
+          });
+
+          if (promises.length > 0) {
+            await Promise.all(promises);
           }
         } catch (err) {
           console.error('Error saving grades:', err);
@@ -131,7 +153,7 @@ export function useSync(user, programId) {
         }
       }, 800);
     },
-    [user, programId, lsGradesKey]
+    [userId, programId, lsGradesKey]
   );
 
   // ── Save overrides (debounced) ──
@@ -139,36 +161,44 @@ export function useSync(user, programId) {
     (newOverrides) => {
       localStorage.setItem(lsOverridesKey, JSON.stringify(newOverrides));
 
-      if (!isSupabaseConfigured || !user) return;
+      if (!isAppwriteConfigured || !userId) return;
 
       if (overrideDebounceRef.current) clearTimeout(overrideDebounceRef.current);
       overrideDebounceRef.current = setTimeout(async () => {
         try {
-          // Delete all existing overrides for this program, then insert new ones
-          await supabase
-            .from('course_overrides')
-            .delete()
-            .eq('user_id', user.id)
-            .eq('program_id', programId);
+          // Önce bu programdaki eski override'ları bul ve sil
+          const existing = await databases.listDocuments(databaseId, overridesCollectionId, [
+            Query.equal('user_id', userId),
+            Query.equal('program_id', programId),
+            Query.limit(100)
+          ]);
 
-          const rows = Object.entries(newOverrides).map(([code, ov]) => ({
-            user_id: user.id,
-            program_id: programId,
-            course_code: code,
-            original_semester: ov.originalSemester,
-            target_semester: ov.targetSemester,
-            updated_at: new Date().toISOString(),
-          }));
+          if (existing.documents.length > 0) {
+            await Promise.all(existing.documents.map(doc => 
+              databases.deleteDocument(databaseId, overridesCollectionId, doc.$id)
+            ));
+          }
 
-          if (rows.length > 0) {
-            await supabase.from('course_overrides').insert(rows);
+          // Yeni override'ları ekle
+          const promises = Object.entries(newOverrides).map(([code, ov]) => {
+             return databases.createDocument(databaseId, overridesCollectionId, ID.unique(), {
+                user_id: userId,
+                program_id: programId,
+                course_code: code,
+                original_semester: ov.originalSemester,
+                target_semester: ov.targetSemester
+             });
+          });
+
+          if (promises.length > 0) {
+            await Promise.all(promises);
           }
         } catch (err) {
           console.error('Error saving overrides:', err);
         }
       }, 800);
     },
-    [user, programId, lsOverridesKey]
+    [userId, programId, lsOverridesKey]
   );
 
   // ── Mutation helpers ──
@@ -201,13 +231,32 @@ export function useSync(user, programId) {
     localStorage.removeItem(lsGradesKey);
     localStorage.removeItem(lsOverridesKey);
 
-    if (isSupabaseConfigured && user) {
-      await Promise.all([
-        supabase.from('user_grades').delete().eq('user_id', user.id).eq('program_id', programId),
-        supabase.from('course_overrides').delete().eq('user_id', user.id).eq('program_id', programId),
-      ]);
+    if (isAppwriteConfigured && userId) {
+      try {
+        const [gradesRes, overridesRes] = await Promise.all([
+          databases.listDocuments(databaseId, gradesCollectionId, [
+            Query.equal('user_id', userId),
+            Query.equal('program_id', programId),
+            Query.limit(150)
+          ]),
+          databases.listDocuments(databaseId, overridesCollectionId, [
+            Query.equal('user_id', userId),
+            Query.equal('program_id', programId),
+            Query.limit(100)
+          ])
+        ]);
+
+        const deletePromises = [
+          ...gradesRes.documents.map(d => databases.deleteDocument(databaseId, gradesCollectionId, d.$id)),
+          ...overridesRes.documents.map(d => databases.deleteDocument(databaseId, overridesCollectionId, d.$id))
+        ];
+
+        await Promise.all(deletePromises);
+      } catch (err) {
+        console.error('Reset error:', err);
+      }
     }
-  }, [user, programId, lsGradesKey, lsOverridesKey]);
+  }, [userId, programId, lsGradesKey, lsOverridesKey]);
 
   return {
     selections,
@@ -226,8 +275,9 @@ export function useSync(user, programId) {
 export function useProgramPreference(user) {
   const [activeProgramId, setActiveProgramId] = useState(null);
   const [prefsLoaded, setPrefsLoaded] = useState(false);
-
-  const lsKey = user ? `pref-program-${user.id}` : 'pref-program-local';
+  
+  const userId = user?.$id;
+  const lsKey = userId ? `pref-program-${userId}` : 'pref-program-local';
 
   useEffect(() => {
     // localStorage'dan hemen yükle
@@ -236,42 +286,45 @@ export function useProgramPreference(user) {
       setActiveProgramId(saved);
     }
 
-    if (!isSupabaseConfigured || !user) {
+    if (!isAppwriteConfigured || !userId) {
       setPrefsLoaded(true);
       return;
     }
 
-    // Supabase'den yükle
-    supabase
-      .from('user_preferences')
-      .select('active_program')
-      .eq('user_id', user.id)
-      .single()
-      .then(({ data }) => {
-        if (data?.active_program) {
-          setActiveProgramId(data.active_program);
-          localStorage.setItem(lsKey, data.active_program);
-        }
-      })
-      .finally(() => setPrefsLoaded(true));
-  }, [user, lsKey]);
+    // Appwrite'dan yükle
+    databases.listDocuments(databaseId, prefCollectionId, [
+      Query.equal('user_id', userId),
+      Query.limit(1)
+    ]).then((res) => {
+      if (res.documents.length > 0) {
+        const program = res.documents[0].active_program;
+        setActiveProgramId(program);
+        localStorage.setItem(lsKey, program);
+      }
+    })
+    .catch(err => console.error('Pref load error:', err))
+    .finally(() => setPrefsLoaded(true));
+  }, [userId, lsKey]);
 
   const setProgram = useCallback(
     (programId) => {
       setActiveProgramId(programId);
       localStorage.setItem(lsKey, programId);
 
-      if (isSupabaseConfigured && user) {
-        supabase
-          .from('user_preferences')
-          .upsert(
-            { user_id: user.id, active_program: programId, updated_at: new Date().toISOString() },
-            { onConflict: 'user_id' }
-          )
-          .then();
+      if (isAppwriteConfigured && userId) {
+        databases.listDocuments(databaseId, prefCollectionId, [
+          Query.equal('user_id', userId),
+          Query.limit(1)
+        ]).then(res => {
+          if (res.documents.length > 0) {
+            return databases.updateDocument(databaseId, prefCollectionId, res.documents[0].$id, { active_program: programId });
+          } else {
+            return databases.createDocument(databaseId, prefCollectionId, ID.unique(), { user_id: userId, active_program: programId });
+          }
+        }).catch(err => console.error('Pref save error:', err));
       }
     },
-    [user, lsKey]
+    [userId, lsKey]
   );
 
   return { activeProgramId, setProgram, prefsLoaded };
