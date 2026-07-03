@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iuc-ce-gpa-calc.vercel.app/sitemap.xml
