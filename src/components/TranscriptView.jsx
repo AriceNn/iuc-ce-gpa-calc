@@ -256,6 +256,11 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
           </div>
         </div>
       </div>
+      
+      {/* Uyarı Mesajı */}
+      <div className="transcript-disclaimer">
+        * Bu veriler kesin transkript yerine geçmez. Kesin veriler için Öğrenci İşleri'ne başvurun.
+      </div>
     </div>
   );
 }

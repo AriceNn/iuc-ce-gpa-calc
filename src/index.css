@@ -2084,13 +2084,46 @@ body.is-landing-page {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
   }
 }
 
 /* ==========================================================================
-   PRINT / PDF EXPORT STYLES
+   PRINT / PDF EXPORT STYLES & UI
    ========================================================================== */
+
+.print-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--iuc-gold);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(213, 169, 64, 0.2);
+}
+
+.print-btn:hover {
+  background: #c29938;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(213, 169, 64, 0.3);
+}
+
+.transcript-disclaimer {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: var(--bg-lighter);
+  border-radius: 8px;
+  border-left: 4px solid var(--iuc-gold);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
 @media print {
   body {
     background: #fff !important;
