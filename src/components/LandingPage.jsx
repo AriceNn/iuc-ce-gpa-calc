@@ -32,7 +32,7 @@ export default function LandingPage() {
             <img 
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
               alt="İÜC Logo" 
-              className="landing-logo-small"
+              className="landing-logo-large"
             />
             <span className="motto-tag">"To be The best"</span>
           </div>

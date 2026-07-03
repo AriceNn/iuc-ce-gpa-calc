@@ -14,7 +14,7 @@ function getGPAText(gpa) {
   if (gpa >= 3.50) return '🎓 Yüksek Onur';
   if (gpa >= 3.00) return '⭐ Onur Öğrencisi';
   if (gpa >= 2.50) return '✅ Başarılı';
-  if (gpa >= 2.00) return '📘 Orta';
+  if (gpa >= 2.00) return '📘 Koşullu Orta';
   if (gpa >= 1.50) return '⚠️ Koşullu';
   if (gpa >= 1.00) return '🔻 Düşük';
   if (gpa > 0) return '❌ Başarısız';
@@ -94,7 +94,7 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
           <div className="result-header">
             <div className="result-icon gold">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" />
               </svg>
             </div>
             <span className="result-label">Dönem Ortalaması (AGO)</span>
@@ -136,7 +136,7 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
           <div className="result-header">
             <div className="result-icon gold">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/>
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 3 10 3 12 0v-5" />
               </svg>
             </div>
             <span className="result-label">Genel Not Ortalaması (AGNO)</span>

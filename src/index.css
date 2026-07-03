@@ -1028,15 +1028,21 @@ body.is-landing-page {
 
 .landing-logo-wrapper {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 1rem;
   margin-bottom: 2rem;
 }
 
-.landing-logo-small {
-  width: 48px;
-  height: 48px;
-  filter: drop-shadow(0 0 10px rgba(213, 169, 64, 0.3));
+.landing-logo-large {
+  width: 100px;
+  height: 100px;
+  filter: drop-shadow(0 0 16px rgba(213, 169, 64, 0.4));
+  transition: transform 0.3s ease;
+}
+
+.landing-logo-large:hover {
+  transform: scale(1.05);
 }
 
 .motto-tag {
