@@ -13,4 +13,7 @@ export const GRADE_MAP = {
   'DD': { point: 1.00, label: 'DD (1.00)' },
   'FD': { point: 0.50, label: 'FD (0.50)' },
   'FF': { point: 0.00, label: 'FF (0.00)' },
+  'G': { point: null, label: 'G (Geçti)' },
+  'M': { point: null, label: 'M (Muaf)' },
+  'K': { point: null, label: 'K (Kaldı)' },
 };

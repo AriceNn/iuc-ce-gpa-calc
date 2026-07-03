@@ -64,6 +64,36 @@ export function AuthProvider({ children }) {
     }
   };
 
+  const sendPasswordReset = async (email) => {
+    try {
+      const url = window.location.origin + '/reset-password';
+      await account.createRecovery(email, url);
+      return { error: null };
+    } catch (error) {
+      return { error };
+    }
+  };
+
+  const resetPassword = async (userId, secret, password) => {
+    try {
+      await account.updateRecovery(userId, secret, password);
+      return { error: null };
+    } catch (error) {
+      return { error };
+    }
+  };
+
+  const deleteAccount = async () => {
+    try {
+      await account.updateStatus(); // Block user
+      await account.deleteSession('current');
+      setUser(null);
+      return { error: null };
+    } catch (error) {
+      return { error };
+    }
+  };
+
   const signOut = async () => {
     try {
       await account.deleteSession('current');
@@ -82,6 +112,9 @@ export function AuthProvider({ children }) {
     signIn,
     signInWithGoogle,
     signOut,
+    sendPasswordReset,
+    resetPassword,
+    deleteAccount,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

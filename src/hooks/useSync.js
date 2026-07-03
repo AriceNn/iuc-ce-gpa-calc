@@ -13,6 +13,7 @@ export function useSync(user, programId) {
   const [selections, setSelections] = useState({});
   const [courseOverrides, setCourseOverrides] = useState({});
   const [saving, setSaving] = useState(false);
+  const [syncError, setSyncError] = useState(null);
   const [loaded, setLoaded] = useState(false);
   const debounceRef = useRef(null);
   const overrideDebounceRef = useRef(null);
@@ -111,9 +112,11 @@ export function useSync(user, programId) {
 
       if (!isAppwriteConfigured || !userId) return;
 
+      setSaving(true);
+      setSyncError(null);
+
       if (debounceRef.current) clearTimeout(debounceRef.current);
       debounceRef.current = setTimeout(async () => {
-        setSaving(true);
         try {
           // Appwrite bulk upsert desteklemediği için önce mevcut kayıtları buluyoruz
           const existing = await databases.listDocuments(databaseId, gradesCollectionId, [
@@ -148,6 +151,7 @@ export function useSync(user, programId) {
           }
         } catch (err) {
           console.error('Error saving grades:', err);
+          setSyncError(err.message || 'Senkronizasyon hatası');
         } finally {
           setSaving(false);
         }
@@ -162,6 +166,9 @@ export function useSync(user, programId) {
       localStorage.setItem(lsOverridesKey, JSON.stringify(newOverrides));
 
       if (!isAppwriteConfigured || !userId) return;
+
+      setSaving(true);
+      setSyncError(null);
 
       if (overrideDebounceRef.current) clearTimeout(overrideDebounceRef.current);
       overrideDebounceRef.current = setTimeout(async () => {
@@ -195,6 +202,9 @@ export function useSync(user, programId) {
           }
         } catch (err) {
           console.error('Error saving overrides:', err);
+          setSyncError(err.message || 'Senkronizasyon hatası');
+        } finally {
+          setSaving(false);
         }
       }, 800);
     },
@@ -265,6 +275,7 @@ export function useSync(user, programId) {
     updateOverrides,
     resetAll,
     saving,
+    syncError,
     loaded,
   };
 }

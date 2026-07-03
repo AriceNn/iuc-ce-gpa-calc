@@ -13,6 +13,7 @@ import GPAResultCard from './components/GPAResultCard';
 import TranscriptView from './components/TranscriptView';
 import ProgramPicker from './components/ProgramPicker';
 import LandingPage from './components/LandingPage';
+import ResetPasswordPage from './components/ResetPasswordPage';
 
 function Dashboard() {
   const { user } = useAuth();
@@ -25,6 +26,7 @@ function Dashboard() {
     updateOverrides,
     resetAll,
     saving,
+    syncError,
     loaded: dataLoaded,
   } = useSync(user, activeProgramId);
 
@@ -246,6 +248,7 @@ function Dashboard() {
         <p>
           İstanbul Üniversitesi-Cerrahpaşa · {meta?.diploma_program_adi || 'Müfredat'} · {meta?.akademik_yil || '2025-2026'}
           {saving && <span style={{ marginLeft: '1rem', opacity: 0.6 }}>💾 Kaydediliyor...</span>}
+          {syncError && <span style={{ marginLeft: '1rem', color: 'var(--danger)' }}>⚠️ {syncError}</span>}
         </p>
       </footer>
     </>
@@ -270,6 +273,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<LoginPage />} />
+          <Route path="/reset-password" element={<ResetPasswordPage />} />
           <Route
             path="/app"
             element={

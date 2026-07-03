@@ -3,13 +3,14 @@ import { Navigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 
 export default function LoginPage() {
-  const { user, signIn, signUp, signInWithGoogle } = useAuth();
+  const { user, signIn, signUp, signInWithGoogle, sendPasswordReset } = useAuth();
   
   if (user) {
     return <Navigate to="/app" replace />;
   }
 
   const [isLogin, setIsLogin] = useState(true);
+  const [isForgot, setIsForgot] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
@@ -23,7 +24,11 @@ export default function LoginPage() {
     setLoading(true);
 
     try {
-      if (isLogin) {
+      if (isForgot) {
+        const { error } = await sendPasswordReset(email);
+        if (error) throw error;
+        setSuccess('Şifre sıfırlama bağlantısı e-posta adresinize gönderildi.');
+      } else if (isLogin) {
         const { error } = await signIn(email, password);
         if (error) throw error;
       } else {
@@ -71,14 +76,14 @@ export default function LoginPage() {
 
         <div className="auth-tabs">
           <button
-            className={`auth-tab ${isLogin ? 'active' : ''}`}
-            onClick={() => { setIsLogin(true); setError(''); setSuccess(''); }}
+            className={`auth-tab ${isLogin && !isForgot ? 'active' : ''}`}
+            onClick={() => { setIsLogin(true); setIsForgot(false); setError(''); setSuccess(''); }}
           >
             Giriş Yap
           </button>
           <button
-            className={`auth-tab ${!isLogin ? 'active' : ''}`}
-            onClick={() => { setIsLogin(false); setError(''); setSuccess(''); }}
+            className={`auth-tab ${!isLogin && !isForgot ? 'active' : ''}`}
+            onClick={() => { setIsLogin(false); setIsForgot(false); setError(''); setSuccess(''); }}
           >
             Kayıt Ol
           </button>
@@ -98,23 +103,47 @@ export default function LoginPage() {
               autoComplete="email"
             />
           </div>
-          <div className="form-group">
-            <label className="form-label" htmlFor="login-password">Şifre</label>
-            <input
-              id="login-password"
-              className="form-input"
-              type="password"
-              placeholder="••••••••"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              required
-              minLength={6}
-              autoComplete={isLogin ? 'current-password' : 'new-password'}
-            />
-          </div>
+          {!isForgot && (
+            <div className="form-group">
+              <label className="form-label" htmlFor="login-password">Şifre</label>
+              <input
+                id="login-password"
+                className="form-input"
+                type="password"
+                placeholder="••••••••"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+                minLength={6}
+                autoComplete={isLogin ? 'current-password' : 'new-password'}
+              />
+            </div>
+          )}
+          
+          {isLogin && !isForgot && (
+            <button 
+              type="button" 
+              className="forgot-password-link" 
+              onClick={() => { setIsForgot(true); setError(''); setSuccess(''); }}
+              style={{ background: 'none', border: 'none', color: 'var(--iuc-gold)', fontSize: '0.85rem', cursor: 'pointer', marginBottom: '1rem', textAlign: 'right', width: '100%' }}
+            >
+              Şifremi Unuttum
+            </button>
+          )}
+
           <button className="auth-btn" type="submit" disabled={loading}>
-            {loading ? '...' : isLogin ? 'Giriş Yap' : 'Kayıt Ol'}
+            {loading ? '...' : isForgot ? 'Sıfırlama Linki Gönder' : isLogin ? 'Giriş Yap' : 'Kayıt Ol'}
           </button>
+          
+          {isForgot && (
+            <button 
+              type="button" 
+              onClick={() => { setIsForgot(false); setIsLogin(true); setError(''); setSuccess(''); }}
+              style={{ background: 'none', border: 'none', color: 'var(--text-secondary)', fontSize: '0.9rem', cursor: 'pointer', marginTop: '1rem', width: '100%' }}
+            >
+              Giriş ekranına dön
+            </button>
+          )}
         </form>
 
         <div className="divider">veya</div>
