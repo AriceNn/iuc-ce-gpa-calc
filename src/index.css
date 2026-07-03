@@ -1334,11 +1334,7 @@ body.is-landing-page {
   animation: float-badge 6s ease-in-out infinite alternate;
 }
 
-.fb-2 {
-  bottom: 20px;
-  left: -20px;
-  animation: float-badge 8s ease-in-out infinite alternate-reverse;
-}
+
 
 @keyframes float-badge {
   0% { transform: translateY(0) rotate(0deg); }
@@ -1387,7 +1383,6 @@ body.is-landing-page {
     font-size: 1.1rem;
   }
   .fb-1 { right: 0; top: -40px; }
-  .fb-2 { left: 0; bottom: -40px; }
   
   .landing-features-mini.centered-features {
     gap: 1rem;

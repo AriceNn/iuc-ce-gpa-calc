@@ -112,9 +112,7 @@ export default function LandingPage() {
               </div>
             </div>
           </div>
-          {/* Decorative floating elements */}
           <div className="floating-badge fb-1"><span>4.00</span> Hedefi</div>
-          <div className="floating-badge fb-2">Bulut ☁️</div>
         </div>
       </div>
 
