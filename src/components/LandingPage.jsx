@@ -26,9 +26,10 @@ export default function LandingPage() {
         <div className="mesh-gradient mesh-3"></div>
       </div>
 
-      <div className="landing-container">
-        <div className="landing-content">
-          <div className="landing-logo-wrapper">
+      <div className="landing-container centered">
+        {/* HERO SECTION */}
+        <div className="landing-hero">
+          <div className="landing-logo-wrapper centered-logo">
             <img 
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
               alt="İÜC Logo" 
@@ -46,7 +47,7 @@ export default function LandingPage() {
             Mühendislikten Tıpa tüm müfredat parmaklarınızın ucunda.
           </p>
 
-          <div className="landing-actions">
+          <div className="landing-actions centered-actions">
             <button className="btn-hero-primary" onClick={() => navigate('/app')}>
               <span>Hemen Başla</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -56,8 +57,8 @@ export default function LandingPage() {
             </button>
             <div className="action-note">✨ Google ile Hızlı Giriş &amp; Bulut Senkronizasyonu</div>
           </div>
-
-          <div className="landing-features-mini">
+          
+          <div className="landing-features-mini centered-features">
             <div className="feat-item">
               <svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
               Anında Hesaplama
@@ -73,17 +74,20 @@ export default function LandingPage() {
           </div>
         </div>
 
-        <div className="landing-visual">
-          <div className="glass-mockup">
+        {/* SHOWCASE SECTION */}
+        <div className="landing-visual showcase-centered">
+          <div className="glass-mockup wide-mockup">
             <div className="mockup-header">
               <div className="mockup-dots"><span></span><span></span><span></span></div>
               <div className="mockup-title">Dönem Ortalaması</div>
             </div>
-            <div className="mockup-body">
-              <div className="mockup-score">3.45</div>
-              <div className="mockup-label">Başarılı</div>
+            <div className="mockup-body wide-body">
+              <div className="mockup-score-wrap">
+                <div className="mockup-score">3.45</div>
+                <div className="mockup-label">Başarılı</div>
+              </div>
               
-              <div className="mockup-list">
+              <div className="mockup-list horizontal-list">
                 <div className="mockup-item">
                   <div className="mi-left">
                     <div className="mi-code">BM301</div>
