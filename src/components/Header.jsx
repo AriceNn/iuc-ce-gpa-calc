@@ -41,7 +41,7 @@ export default function Header({ onReset, meta, activeProgramId, onOpenProgramPi
             />
           </div>
           <div className="logo-text-container" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', lineHeight: 1.1 }}>
-            <h1 className="main-title" style={{ margin: 0, lineHeight: 1 }}>GPA Hesaplayıcı</h1>
+            <h1 className="main-title" style={{ margin: 0, lineHeight: 1 }}>İÜC GPA Hesaplayıcı</h1>
             <button className="program-switch-btn" onClick={onOpenProgramPicker} title="Bölüm Değiştir" style={{ marginTop: '2px' }}>
               {programShortName}
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '4px' }}>
