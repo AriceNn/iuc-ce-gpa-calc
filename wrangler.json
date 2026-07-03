@@ -1,0 +1,14 @@
+{
+  "name": "iuc-ce-gpa-calc",
+  "compatibility_date": "2026-07-03",
+  "pages_build_output_dir": "dist",
+  "routes": [
+    {
+      "pattern": "iucgpacalc.dpdns.org",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
