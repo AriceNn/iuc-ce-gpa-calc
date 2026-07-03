@@ -126,7 +126,7 @@ export default function ProgramPicker({ onSelect, currentProgramId, onClose }) {
                 onClick={() => setSelectedFaculty(group.faculty)}
               >
                 <span className="picker-item-name">{group.faculty}</span>
-                <span className="picker-item-badge" style={{ background: 'var(--bg-lighter)' }}>{group.programs.length} Bölüm</span>
+                <span className="picker-item-badge" style={{ background: 'var(--bg-lighter)', color: '#ffffff' }}>{group.programs.length} Bölüm</span>
               </button>
             ))
           ) : (
