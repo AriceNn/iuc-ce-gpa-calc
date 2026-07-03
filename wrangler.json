@@ -7,7 +7,7 @@
   },
   "routes": [
     {
-      "pattern": "iucgpacalc.dpdns.org",
+      "pattern": "iucgpa.com.tr",
       "custom_domain": true
     }
   ],
