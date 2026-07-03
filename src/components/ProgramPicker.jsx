@@ -3,13 +3,38 @@ import { PROGRAM_REGISTRY } from '../data/programRegistry';
 
 export default function ProgramPicker({ onSelect, currentProgramId }) {
   const [search, setSearch] = useState('');
+  const [selectedFaculty, setSelectedFaculty] = useState(null);
 
-  // Fakülte bazlı grupla
-  const filtered = useMemo(() => {
+  // Fakülte ve bölümleri grupla
+  const groupedData = useMemo(() => {
+    const groups = {};
+    PROGRAM_REGISTRY.forEach((p) => {
+      if (!groups[p.faculty]) groups[p.faculty] = [];
+      groups[p.faculty].push(p);
+    });
+    // Fakülteleri alfabetik sırala
+    return Object.keys(groups)
+      .sort((a, b) => a.localeCompare(b, 'tr'))
+      .map(faculty => ({
+        faculty,
+        programs: groups[faculty]
+      }));
+  }, []);
+
+  const handleSearch = (e) => {
+    setSearch(e.target.value);
+    if (e.target.value) {
+      setSelectedFaculty(null);
+    }
+  };
+
+  const filteredPrograms = useMemo(() => {
+    if (!search) return [];
     const q = search.toLowerCase().replace(/\s+/g, ' ').trim();
     return PROGRAM_REGISTRY.filter((p) => {
-      if (!q) return true;
-      return p.displayName.toLowerCase().includes(q) || p.id.toLowerCase().includes(q);
+      return p.displayName.toLowerCase().includes(q) || 
+             p.id.toLowerCase().includes(q) || 
+             p.faculty.toLowerCase().includes(q);
     });
   }, [search]);
 
@@ -28,29 +53,79 @@ export default function ProgramPicker({ onSelect, currentProgramId }) {
           <input
             type="text"
             className="picker-search-input"
-            placeholder="Bölüm ara..."
+            placeholder="Fakülte veya bölüm ara..."
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={handleSearch}
             autoFocus
           />
         </div>
 
         <div className="picker-list">
-          {filtered.length === 0 ? (
-            <div className="picker-empty">Sonuç bulunamadı</div>
-          ) : (
-            filtered.map((program) => (
+          {search ? (
+            // ARAMA SONUÇLARI
+            filteredPrograms.length === 0 ? (
+              <div className="picker-empty">Sonuç bulunamadı</div>
+            ) : (
+              filteredPrograms.map((program) => (
+                <button
+                  key={program.id}
+                  className={`picker-item ${program.id === currentProgramId ? 'active' : ''}`}
+                  onClick={() => onSelect(program.id)}
+                >
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '0.25rem' }}>
+                    <span className="picker-item-name">{program.displayName}</span>
+                    <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{program.faculty}</span>
+                  </div>
+                  {program.id === currentProgramId && (
+                    <span className="picker-item-badge">Aktif</span>
+                  )}
+                </button>
+              ))
+            )
+          ) : !selectedFaculty ? (
+            // FAKÜLTE LİSTESİ
+            groupedData.map((group) => (
               <button
-                key={program.id}
-                className={`picker-item ${program.id === currentProgramId ? 'active' : ''}`}
-                onClick={() => onSelect(program.id)}
+                key={group.faculty}
+                className="picker-item"
+                onClick={() => setSelectedFaculty(group.faculty)}
               >
-                <span className="picker-item-name">{program.displayName}</span>
-                {program.id === currentProgramId && (
-                  <span className="picker-item-badge">Aktif</span>
-                )}
+                <span className="picker-item-name">{group.faculty}</span>
+                <span className="picker-item-badge" style={{ background: 'var(--bg-lighter)' }}>{group.programs.length} Bölüm</span>
               </button>
             ))
+          ) : (
+            // SEÇİLİ FAKÜLTENİN BÖLÜMLERİ
+            <>
+              <button 
+                className="picker-item" 
+                onClick={() => setSelectedFaculty(null)} 
+                style={{ background: 'var(--bg-card)', marginBottom: '0.5rem', border: '1px solid var(--border)' }}
+              >
+                <span className="picker-item-name" style={{ color: 'var(--iuc-gold)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                  Geri Dön
+                </span>
+              </button>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '0.5rem', padding: '0 0.5rem' }}>
+                {selectedFaculty}
+              </div>
+              {groupedData.find(g => g.faculty === selectedFaculty)?.programs.map((program) => (
+                <button
+                  key={program.id}
+                  className={`picker-item ${program.id === currentProgramId ? 'active' : ''}`}
+                  onClick={() => onSelect(program.id)}
+                >
+                  <span className="picker-item-name">{program.displayName}</span>
+                  {program.id === currentProgramId && (
+                    <span className="picker-item-badge">Aktif</span>
+                  )}
+                </button>
+              ))}
+            </>
           )}
         </div>
       </div>

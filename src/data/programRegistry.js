@@ -42,6 +42,33 @@ const displayNameMap = {
   "Veteriner_Program": "Veteriner Hekimliği"
 };
 
+const facultyMap = {
+  "Chemical_Engineering_Program": "Mühendislik Fakültesi",
+  "Civil_Engineering_Program": "Mühendislik Fakültesi",
+  "Computer_Engineering_Program": "Mühendislik Fakültesi",
+  "Deniz_Ulastirma_Isletme_Muhendisligi_Program": "Mühendislik Fakültesi",
+  "Dentistry_English_Program": "Diş Hekimliği Fakültesi",
+  "Electrical-Electronics_Engineering_Program": "Mühendislik Fakültesi",
+  "Environmental_Engineering_English_Program": "Mühendislik Fakültesi",
+  "Industrial_Engineering_Program": "Mühendislik Fakültesi",
+  "Jeofizik_Muhendisligi_Program": "Mühendislik Fakültesi",
+  "Jeoloji_Muhendisligi_Program": "Mühendislik Fakültesi",
+  "Kimya_Program": "Mühendislik Fakültesi",
+  "Maden_Muhendisligi_Program": "Mühendislik Fakültesi",
+  "Mechanical_Engineering_Program": "Mühendislik Fakültesi",
+  "Medicine_English_Program": "Cerrahpaşa Tıp Fakültesi",
+  "Medicine_Turkish_Program": "Cerrahpaşa Tıp Fakültesi",
+  "Metallurgical_and_Materials_Engineering_Program": "Mühendislik Fakültesi",
+  "Midwifery_Program": "Sağlık Bilimleri Fakültesi",
+  "Nursing_English_Program": "Florence Nightingale Hemşirelik Fakültesi",
+  "Nursing_Program": "Florence Nightingale Hemşirelik Fakültesi",
+  "Orman_Muhendisligi_Program": "Orman Fakültesi",
+  "Pharmacy_English_Program": "Eczacılık Fakültesi",
+  "Physiotherapy_and_Rehabilitation_Program": "Sağlık Bilimleri Fakültesi",
+  "Veteriner_English_Program": "Veteriner Fakültesi",
+  "Veteriner_Program": "Veteriner Fakültesi"
+};
+
 /**
  * Dosya adından okunabilir Türkçe bölüm adı üretir.
  */
@@ -60,6 +87,7 @@ export const PROGRAM_REGISTRY = Object.entries(jsonModules).map(([path, loader])
   return {
     id,
     displayName: fileNameToDisplayName(id),
+    faculty: facultyMap[id] || "Diğer",
     loader, // () => Promise<{ default: ProgramData }>
   };
 }).sort((a, b) => a.displayName.localeCompare(b.displayName, 'tr'));
