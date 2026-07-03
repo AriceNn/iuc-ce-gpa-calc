@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
-    <loc>https://iuc-ce-gpa-calc.vercel.app/</loc>
+    <loc>https://iucgpa.com.tr/</loc>
     <lastmod>2026-07-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- App Route (GPA Calculator Core) -->
   <url>
-    <loc>https://iuc-ce-gpa-calc.vercel.app/app</loc>
+    <loc>https://iucgpa.com.tr/app</loc>
     <lastmod>2026-07-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
