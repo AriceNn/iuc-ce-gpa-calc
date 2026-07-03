@@ -32,13 +32,13 @@ export default function Header({ onReset, meta, activeProgramId, onOpenProgramPi
             <img 
               src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
               alt="İÜC Logo" 
-              width="36" 
-              height="36" 
+              width="40" 
+              height="40" 
             />
           </div>
-          <div>
-            <h1 className="main-title">GPA Hesaplayıcı</h1>
-            <button className="program-switch-btn" onClick={onOpenProgramPicker} title="Bölüm Değiştir">
+          <div className="logo-text-container" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', lineHeight: 1.1 }}>
+            <h1 className="main-title" style={{ margin: 0, lineHeight: 1 }}>GPA Hesaplayıcı</h1>
+            <button className="program-switch-btn" onClick={onOpenProgramPicker} title="Bölüm Değiştir" style={{ marginTop: '2px' }}>
               {programShortName}
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '4px' }}>
                 <polyline points="6 9 12 15 18 9" />
