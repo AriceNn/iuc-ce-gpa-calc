@@ -20,6 +20,11 @@ export default function ResetPasswordPage() {
     if (!userId || !secret) {
       setError('Geçersiz veya eksik sıfırlama bağlantısı.');
     }
+    
+    document.body.classList.add('is-landing-page');
+    return () => {
+      document.body.classList.remove('is-landing-page');
+    };
   }, [userId, secret]);
 
   const handleSubmit = async (e) => {
@@ -44,7 +49,13 @@ export default function ResetPasswordPage() {
 
   return (
     <div className="login-page">
-      <div className="login-card">
+      <div className="mesh-bg">
+        <div className="mesh-gradient mesh-1"></div>
+        <div className="mesh-gradient mesh-2"></div>
+        <div className="mesh-gradient mesh-3"></div>
+      </div>
+      
+      <div className="login-card glass-mockup">
         <div className="login-header">
           <h1 className="login-title">Şifre Sıfırlama</h1>
           <p className="login-subtitle">Yeni şifrenizi belirleyin</p>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Navigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 
@@ -8,6 +8,13 @@ export default function LoginPage() {
   if (user) {
     return <Navigate to="/app" replace />;
   }
+
+  useEffect(() => {
+    document.body.classList.add('is-landing-page');
+    return () => {
+      document.body.classList.remove('is-landing-page');
+    };
+  }, []);
 
   const [isLogin, setIsLogin] = useState(true);
   const [isForgot, setIsForgot] = useState(false);
@@ -60,7 +67,13 @@ export default function LoginPage() {
 
   return (
     <div className="login-page">
-      <div className="login-card">
+      <div className="mesh-bg">
+        <div className="mesh-gradient mesh-1"></div>
+        <div className="mesh-gradient mesh-2"></div>
+        <div className="mesh-gradient mesh-3"></div>
+      </div>
+      
+      <div className="login-card glass-mockup">
         <div className="login-header">
           <div className="login-logo">
             <img 
