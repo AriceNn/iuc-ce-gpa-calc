@@ -81,9 +81,12 @@ function CourseCard({ course, selection, onToggle, onGradeChange, onUndoMove, de
           onChange={handleGradeChange}
           aria-label={`${course.name} notu`}
         >
-          {Object.entries(GRADE_MAP).map(([key, val]) => (
-            <option key={key} value={key}>{val.label}</option>
-          ))}
+          {Object.entries(GRADE_MAP).map(([key, val]) => {
+            if (course.TK === 0 && !['', 'G', 'K', 'M'].includes(key)) {
+              return null;
+            }
+            return <option key={key} value={key}>{val.label}</option>;
+          })}
         </select>
       </div>
     </div>
