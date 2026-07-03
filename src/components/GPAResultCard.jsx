@@ -25,8 +25,9 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
   // Calculate semester GPA (effectiveCourses = override uygulanmış aktif dönem)
   const semesterStats = useMemo(() => {
     let weightedSum = 0;
-    let totalAkts = 0;
+    let totalAkts = 0; // Toplam AKTS (G/M dahil)
     let totalCredits = 0;
+    let gpaAkts = 0; // GPA hesabına katılan AKTS (AA-FF ve K)
     let selectedCount = 0;
     let gradedCount = 0;
 
@@ -39,19 +40,21 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
 
       if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
         weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
+        gpaAkts += course.AKTS;
         gradedCount++;
       }
     });
 
-    const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
+    const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
   }, [effectiveCourses, selections]);
 
   // Calculate cumulative GPA (all semesters with overrides)
   const cumulativeStats = useMemo(() => {
     let weightedSum = 0;
-    let totalAkts = 0;
+    let totalAkts = 0; // Toplam AKTS (G/M dahil)
     let totalCredits = 0;
+    let gpaAkts = 0; // GPA hesabına katılan AKTS
     let selectedCount = 0;
     let gradedCount = 0;
 
@@ -70,12 +73,13 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
 
         if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
           weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
+          gpaAkts += course.AKTS;
           gradedCount++;
         }
       });
     });
 
-    const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
+    const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
   }, [curriculum, selections]);
 
