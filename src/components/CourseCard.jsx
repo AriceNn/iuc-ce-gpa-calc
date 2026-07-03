@@ -1,11 +1,12 @@
-import { GRADE_MAP } from '../data/curriculum';
+import { memo } from 'react';
+import { GRADE_MAP } from '../data/gradeMap';
 
-export default function CourseCard({ course, selection, onToggle, onGradeChange, delay }) {
+function CourseCard({ course, selection, onToggle, onGradeChange, onUndoMove, delay }) {
   const { selected, grade } = selection;
   const typeBadgeClass = course.type === 'Zorunlu' ? 'badge-zorunlu' : 'badge-secmeli';
 
   const handleCardClick = (e) => {
-    if (e.target.closest('.grade-select')) return;
+    if (e.target.closest('.grade-select') || e.target.closest('.undo-move-btn')) return;
     onToggle(course.code);
   };
 
@@ -20,7 +21,7 @@ export default function CourseCard({ course, selection, onToggle, onGradeChange,
 
   return (
     <div
-      className={`course-card ${selected ? 'selected' : ''}`}
+      className={`course-card ${selected ? 'selected' : ''} ${course.movedFrom ? 'course-moved' : ''}`}
       style={{ animationDelay: `${delay}ms` }}
       id={`course-${course.code}`}
       onClick={handleCardClick}
@@ -45,6 +46,23 @@ export default function CourseCard({ course, selection, onToggle, onGradeChange,
         </div>
         <span className={`course-type-badge ${typeBadgeClass}`}>{course.type}</span>
       </div>
+
+      {course.movedFrom && (
+        <div className="moved-badge">
+          <span className="moved-badge-text">
+            ↗ {course.movedFrom}. dönemden taşındı
+          </span>
+          {onUndoMove && (
+            <button
+              className="undo-move-btn"
+              onClick={(e) => { e.stopPropagation(); onUndoMove(course.code); }}
+              title="Geri al"
+            >
+              ✕
+            </button>
+          )}
+        </div>
+      )}
 
       <div className="card-meta">
         <span className="meta-chip"><strong>{course.AKTS}</strong>&nbsp;AKTS</span>
@@ -71,3 +89,5 @@ export default function CourseCard({ course, selection, onToggle, onGradeChange,
     </div>
   );
 }
+
+export default memo(CourseCard);

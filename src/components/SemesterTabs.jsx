@@ -1,16 +1,14 @@
-import { SEMESTER_LABELS } from '../data/curriculum';
-
-export default function SemesterTabs({ currentSemester, onSemesterChange }) {
+export default function SemesterTabs({ semesterNumbers, currentSemester, onSemesterChange }) {
   return (
     <nav className="semester-tabs" aria-label="Yarıyıl seçimi">
-      {Object.entries(SEMESTER_LABELS).map(([sem, label]) => (
+      {semesterNumbers.map((sem) => (
         <button
           key={sem}
-          className={`semester-tab ${Number(sem) === currentSemester ? 'active' : ''}`}
-          onClick={() => onSemesterChange(Number(sem))}
-          aria-pressed={Number(sem) === currentSemester}
+          className={`semester-tab ${sem === currentSemester ? 'active' : ''}`}
+          onClick={() => onSemesterChange(sem)}
+          aria-pressed={sem === currentSemester}
         >
-          {label}
+          {sem}. Yarıyıl
         </button>
       ))}
     </nav>

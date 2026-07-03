@@ -1,114 +1,85 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
-import { supabase, isSupabaseConfigured } from './lib/supabase';
-import { CURRICULUM } from './data/curriculum';
+import { GRADE_MAP } from './data/gradeMap';
+import { useProgram } from './hooks/useProgram';
+import { useSync, useProgramPreference } from './hooks/useSync';
 import LoginPage from './components/LoginPage';
 import ProtectedRoute from './components/ProtectedRoute';
 import Header from './components/Header';
 import SemesterTabs from './components/SemesterTabs';
 import CoursesGrid from './components/CoursesGrid';
 import GPAResultCard from './components/GPAResultCard';
+import TranscriptView from './components/TranscriptView';
+import ProgramPicker from './components/ProgramPicker';
 import LandingPage from './components/LandingPage';
 
 function Dashboard() {
   const { user } = useAuth();
-  const [currentSemester, setCurrentSemester] = useState(1);
-  const [selections, setSelections] = useState({});
-  const [saving, setSaving] = useState(false);
+  const { activeProgramId, setProgram, prefsLoaded } = useProgramPreference(user);
+  const { curriculum, semesterNumbers, meta, loading: programLoading } = useProgram(activeProgramId);
+  const {
+    selections,
+    courseOverrides,
+    updateSelections,
+    updateOverrides,
+    resetAll,
+    saving,
+    loaded: dataLoaded,
+  } = useSync(user, activeProgramId);
 
-  // Load user grades from Supabase or localStorage
+  const [currentSemester, setCurrentSemester] = useState(null);
+  const [activeView, setActiveView] = useState('courses'); // 'courses' | 'transcript'
+  const [showProgramPicker, setShowProgramPicker] = useState(false);
+
+  // İlk yarıyılı seç
   useEffect(() => {
-    const storageKey = user ? `gpa-${user.id}` : 'gpa-local';
-
-    if (!isSupabaseConfigured || !user) {
-      // Load from localStorage only
-      const saved = localStorage.getItem(storageKey);
-      if (saved) {
-        try { setSelections(JSON.parse(saved)); } catch { /* ignore */ }
-      }
-      return;
+    if (semesterNumbers.length > 0 && (currentSemester === null || !semesterNumbers.includes(currentSemester))) {
+      setCurrentSemester(semesterNumbers[0]);
     }
+  }, [semesterNumbers, currentSemester]);
 
-    const loadGrades = async () => {
-      const { data, error } = await supabase
-        .from('user_grades')
-        .select('course_code, grade, selected')
-        .eq('user_id', user.id);
-
-      if (error) {
-        console.error('Error loading grades:', error);
-        const saved = localStorage.getItem(storageKey);
-        if (saved) {
-          try { setSelections(JSON.parse(saved)); } catch { /* ignore */ }
-        }
-        return;
-      }
-
-      if (data && data.length > 0) {
-        const sel = {};
-        data.forEach((row) => {
-          sel[row.course_code] = { selected: row.selected, grade: row.grade || '' };
-        });
-        setSelections(sel);
-      } else {
-        const saved = localStorage.getItem(storageKey);
-        if (saved) {
-          try { setSelections(JSON.parse(saved)); } catch { /* ignore */ }
-        }
-      }
-    };
-
-    loadGrades();
-  }, [user]);
-
-  // Save to Supabase (debounced) + localStorage fallback
-  const saveToSupabase = useCallback(async (newSelections) => {
-    const storageKey = user ? `gpa-${user.id}` : 'gpa-local';
-
-    // Always save to localStorage
-    localStorage.setItem(storageKey, JSON.stringify(newSelections));
-
-    if (!isSupabaseConfigured || !user) return;
-
-    setSaving(true);
-    try {
-      const rows = Object.entries(newSelections).map(([code, sel]) => ({
-        user_id: user.id,
-        course_code: code,
-        grade: sel.grade || null,
-        selected: sel.selected,
-        updated_at: new Date().toISOString(),
-      }));
-
-      if (rows.length > 0) {
-        await supabase
-          .from('user_grades')
-          .upsert(rows, { onConflict: 'user_id,course_code' });
-      }
-    } catch (err) {
-      console.error('Error saving grades:', err);
-    } finally {
-      setSaving(false);
-    }
-  }, [user]);
-
-  // Debounce save
+  // İlk giriş — bölüm seçimi
   useEffect(() => {
-    if (!user || Object.keys(selections).length === 0) return;
-    const timer = setTimeout(() => saveToSupabase(selections), 800);
-    return () => clearTimeout(timer);
-  }, [selections, saveToSupabase, user]);
+    if (prefsLoaded && !activeProgramId) {
+      setShowProgramPicker(true);
+    }
+  }, [prefsLoaded, activeProgramId]);
+
+  // Effective courses: override uygulanmış aktif dönem dersleri
+  const effectiveCourses = useMemo(() => {
+    if (!curriculum || !currentSemester) return [];
+
+    // 1. Bu dönemin orijinal dersleri (taşınmamış olanlar)
+    const original = (curriculum[currentSemester] || []).filter(
+      (c) => !courseOverrides[c.code]
+    );
+
+    // 2. Bu döneme taşınan dersler
+    const movedIn = [];
+    Object.entries(courseOverrides).forEach(([code, ov]) => {
+      if (ov.targetSemester === currentSemester) {
+        // Orijinal dönemdeki ders verisini bul
+        const sourceCourses = curriculum[ov.originalSemester] || [];
+        const course = sourceCourses.find((c) => c.code === code);
+        if (course) {
+          movedIn.push({ ...course, movedFrom: ov.originalSemester });
+        }
+      }
+    });
+
+    return [...original, ...movedIn];
+  }, [curriculum, currentSemester, courseOverrides]);
 
   const handleToggle = (code) => {
-    setSelections((prev) => {
+    updateSelections((prev) => {
       const current = prev[code] || { selected: false, grade: '' };
       return { ...prev, [code]: { ...current, selected: !current.selected } };
     });
   };
 
   const handleGradeChange = (code, grade) => {
-    setSelections((prev) => {
+    updateSelections((prev) => {
       const current = prev[code] || { selected: false, grade: '' };
       return {
         ...prev,
@@ -118,10 +89,9 @@ function Dashboard() {
   };
 
   const handleSelectAll = () => {
-    const courses = CURRICULUM[currentSemester] || [];
-    setSelections((prev) => {
+    updateSelections((prev) => {
       const next = { ...prev };
-      courses.forEach((c) => {
+      effectiveCourses.forEach((c) => {
         next[c.code] = { ...(next[c.code] || { grade: '' }), selected: true };
       });
       return next;
@@ -129,10 +99,9 @@ function Dashboard() {
   };
 
   const handleDeselectAll = () => {
-    const courses = CURRICULUM[currentSemester] || [];
-    setSelections((prev) => {
+    updateSelections((prev) => {
       const next = { ...prev };
-      courses.forEach((c) => {
+      effectiveCourses.forEach((c) => {
         next[c.code] = { selected: false, grade: '' };
       });
       return next;
@@ -140,40 +109,142 @@ function Dashboard() {
   };
 
   const handleReset = () => {
-    if (confirm('Tüm seçimleri ve notları sıfırlamak istediğinize emin misiniz?')) {
-      setSelections({});
-      const storageKey = user ? `gpa-${user.id}` : 'gpa-local';
-      localStorage.removeItem(storageKey);
-      if (isSupabaseConfigured && user) {
-        supabase.from('user_grades').delete().eq('user_id', user.id).then();
-      }
+    if (confirm('Bu bölüme ait tüm seçimleri ve notları sıfırlamak istediğinize emin misiniz?')) {
+      resetAll();
     }
   };
 
+  const handleMoveCourse = useCallback(
+    (courseCode, originalSemester, targetSemester) => {
+      if (originalSemester === targetSemester) return;
+      updateOverrides((prev) => ({
+        ...prev,
+        [courseCode]: { originalSemester, targetSemester },
+      }));
+    },
+    [updateOverrides]
+  );
+
+  const handleUndoMove = useCallback(
+    (courseCode) => {
+      updateOverrides((prev) => {
+        const next = { ...prev };
+        delete next[courseCode];
+        return next;
+      });
+    },
+    [updateOverrides]
+  );
+
+  const handleSelectProgram = (programId) => {
+    setProgram(programId);
+    setShowProgramPicker(false);
+    setCurrentSemester(null); // yeni bölümün ilk yarıyılına reset
+  };
+
+  // Loading states
+  if (!prefsLoaded) {
+    return (
+      <div className="loading-screen">
+        <div className="spinner" />
+      </div>
+    );
+  }
+
+  if (showProgramPicker || !activeProgramId) {
+    return (
+      <ProgramPicker
+        onSelect={handleSelectProgram}
+        currentProgramId={activeProgramId}
+      />
+    );
+  }
+
+  if (programLoading || !dataLoaded) {
+    return (
+      <div className="loading-screen">
+        <div className="spinner" />
+        <p className="loading-text">Müfredat yükleniyor...</p>
+      </div>
+    );
+  }
+
   return (
     <>
-      <Header onReset={handleReset} />
-      <SemesterTabs
+      <Header
+        onReset={handleReset}
+        meta={meta}
+        activeProgramId={activeProgramId}
+        onOpenProgramPicker={() => setShowProgramPicker(true)}
+        curriculum={curriculum}
+        courseOverrides={courseOverrides}
         currentSemester={currentSemester}
-        onSemesterChange={setCurrentSemester}
+        onMoveCourse={handleMoveCourse}
       />
-      <main className="app-main">
-        <CoursesGrid
-          currentSemester={currentSemester}
-          selections={selections}
-          onToggle={handleToggle}
-          onGradeChange={handleGradeChange}
-          onSelectAll={handleSelectAll}
-          onDeselectAll={handleDeselectAll}
-        />
-        <GPAResultCard
-          currentSemester={currentSemester}
-          selections={selections}
-        />
-      </main>
+
+      {/* Görünüm Sekmeleri */}
+      <div className="view-tabs">
+        <button
+          className={`view-tab ${activeView === 'courses' ? 'active' : ''}`}
+          onClick={() => setActiveView('courses')}
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" />
+          </svg>
+          Dersler
+        </button>
+        <button
+          className={`view-tab ${activeView === 'transcript' ? 'active' : ''}`}
+          onClick={() => setActiveView('transcript')}
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" />
+          </svg>
+          Not Kartı
+        </button>
+      </div>
+
+      {activeView === 'courses' ? (
+        <>
+          <SemesterTabs
+            semesterNumbers={semesterNumbers}
+            currentSemester={currentSemester}
+            onSemesterChange={setCurrentSemester}
+          />
+          <main className="app-main">
+            <CoursesGrid
+              currentSemester={currentSemester}
+              courses={effectiveCourses}
+              selections={selections}
+              onToggle={handleToggle}
+              onGradeChange={handleGradeChange}
+              onSelectAll={handleSelectAll}
+              onDeselectAll={handleDeselectAll}
+              onUndoMove={handleUndoMove}
+            />
+            <GPAResultCard
+              currentSemester={currentSemester}
+              selections={selections}
+              curriculum={curriculum}
+              courseOverrides={courseOverrides}
+              effectiveCourses={effectiveCourses}
+            />
+          </main>
+        </>
+      ) : (
+        <main className="app-main">
+          <TranscriptView
+            curriculum={curriculum}
+            semesterNumbers={semesterNumbers}
+            selections={selections}
+            courseOverrides={courseOverrides}
+          />
+        </main>
+      )}
+
       <footer className="app-footer">
         <p>
-          İstanbul Üniversitesi-Cerrahpaşa · Bilgisayar Mühendisliği · Müfredat 2025-2026
+          İstanbul Üniversitesi-Cerrahpaşa · {meta?.diploma_program_adi || 'Müfredat'} · {meta?.akademik_yil || '2025-2026'}
           {saving && <span style={{ marginLeft: '1rem', opacity: 0.6 }}>💾 Kaydediliyor...</span>}
         </p>
       </footer>

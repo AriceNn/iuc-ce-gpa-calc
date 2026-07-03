@@ -22,7 +22,7 @@ export default function LandingPage() {
         </div>
         <h1 className="landing-title">İÜC GPA Hesaplayıcı</h1>
         <p className="landing-subtitle">
-          İstanbul Üniversitesi-Cerrahpaşa Bilgisayar Mühendisliği öğrencileri için tasarlanmış modern, hızlı ve güvenli not ortalaması hesaplama platformu.
+          İstanbul Üniversitesi-Cerrahpaşa öğrencileri için tasarlanmış modern, hızlı ve güvenli not ortalaması hesaplama platformu. Tüm bölümler desteklenir.
         </p>
         <button className="landing-btn" onClick={() => navigate('/app')}>
           {user ? 'Hesaplamaya Dön' : 'Hemen Başla'}

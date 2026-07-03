@@ -1,0 +1,1090 @@
+{
+  "meta": {
+    "sayi": "302.10.00",
+    "tarih": "24.06.2026",
+    "diploma_program_adi": "ENDÜSTRİ MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)",
+    "akademik_yil": "2025 - 2026",
+    "fakulte": "MÜHENDİSLİK FAKÜLTESİ",
+    "kaynak_dosya": "rapor_2462026 (11).pdf"
+  },
+  "yariyillar": [
+    {
+      "yariyil_no": 0,
+      "dersler": [
+        {
+          "ders_adi": "HAZIRLIK SINIFI (İNGİLİZCE)",
+          "ders_kodu": "PREP0004",
+          "ders_turu": "Hazirlik Dersi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 0,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 0,
+        "AKTS": 0
+      }
+    },
+    {
+      "yariyil_no": 1,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "ODAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
+          "ders_kodu": "ENMU1920",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENDÜSTRİ MÜHENDİSLİĞİNE GİRİŞ",
+          "ders_kodu": "ENMU1003",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİK I",
+          "ders_kodu": "ENMU1900",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENEL KİMYA",
+          "ders_kodu": "ENMU1906",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR I",
+          "ders_kodu": "ODGS0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 1
+        },
+        {
+          "ders_adi": "MATEMATİK I",
+          "ders_kodu": "ENMU1902",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH I",
+          "ders_kodu": "ENMU1065",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ I",
+          "ders_kodu": "ODTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "YUAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
+          "ders_kodu": "YUTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 27,
+        "AKTS": 34
+      }
+    },
+    {
+      "yariyil_no": 2,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "ODAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİK II",
+          "ders_kodu": "ENMU901",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR II",
+          "ders_kodu": "ODGS0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 2
+        },
+        {
+          "ders_adi": "MATEMATİK II",
+          "ders_kodu": "ENMU1903",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH II",
+          "ders_kodu": "ENMU1066",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TEKNİK RESİM",
+          "ders_kodu": "ENMU1919",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 1,
+          "L": 0,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ II",
+          "ders_kodu": "ODTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÜRETİM YÖNTEMLERİ VE TEKNOLOJİLERİ",
+          "ders_kodu": "ENMU1067",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "YUAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
+          "ders_kodu": "YUTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 25.5,
+        "AKTS": 34
+      }
+    },
+    {
+      "yariyil_no": 3,
+      "dersler": [
+        {
+          "ders_adi": "BİLGİSAYAR PROGRAMLAMA",
+          "ders_kodu": "ENMU2052",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EKONOMİ",
+          "ders_kodu": "ENMU2051",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENDÜSTRİ MÜHENDİSLİĞİ İÇİN MUHASEBE",
+          "ders_kodu": "ENMU2007",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İMALATTA ENDÜSTRİ MÜHENDİSLİĞİ UYGULAMALARI",
+          "ders_kodu": "ENMU2053",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "MALZEME BİLİMİ",
+          "ders_kodu": "ENMU3022",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "MULTIVARIATE FUNCTIONS AND APPLICATIONS",
+          "ders_kodu": "ENMU2050",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 7,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MÜHENDİSLİK MEKANİĞİ",
+          "ders_kodu": "ENMU2008",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "OLASILIK TEORİSİ VE İSTATİSTİĞE GİRİŞ",
+          "ders_kodu": "ENMU2006",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TERMODİNAMİK",
+          "ders_kodu": "ENMU2009",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 3
+        }
+      ],
+      "toplam": {
+        "TK": 26,
+        "AKTS": 42
+      }
+    },
+    {
+      "yariyil_no": 4,
+      "dersler": [
+        {
+          "ders_adi": "DATABASE MANAGEMENT SYSTEMS",
+          "ders_kodu": "ENMU2055",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DIFFERENTIAL EQUATIONS",
+          "ders_kodu": "ENMU2048",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 0,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTRODUCTION TO SYSTEM ANALYSIS",
+          "ders_kodu": "ENMU2045",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İSTATİSTİK",
+          "ders_kodu": "ENMU2043",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KARİYER PLANLAMA",
+          "ders_kodu": "ODKP0001",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "LINEAR ALGEBRA",
+          "ders_kodu": "ENMU2049",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MANAGEMENT AND ORGANIZATION",
+          "ders_kodu": "ENMU2044",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "WORK STUDY AND HUMAN FACTORS",
+          "ders_kodu": "ENMU2056",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 1,
+          "L": 0,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 22.5,
+        "AKTS": 32
+      }
+    },
+    {
+      "yariyil_no": 5,
+      "dersler": [
+        {
+          "ders_adi": "ELEKTRONİK TİCARET VE PAZARLAMA",
+          "ders_kodu": "ENMU3067",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "FACILITIES PLANNING",
+          "ders_kodu": "ENMU3064",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞLETME FİNANSI",
+          "ders_kodu": "ENMU3017",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "KALİTE YÖNETİMİ ARAÇLARI",
+          "ders_kodu": "ENMU3066",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "LEAN PRODUCTION",
+          "ders_kodu": "ENMU3073",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "OPERATIONS RESEARCH I",
+          "ders_kodu": "ENMU3055",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 8,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "QUALITY ENGINEERING",
+          "ders_kodu": "ENMU3065",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNOLOGY AND R&D MANAGEMENT",
+          "ders_kodu": "ENMU3059",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "VERİ MADENCİLİĞİ VE BİLGİ KEŞFİ",
+          "ders_kodu": "ENMU4058",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 4
+        }
+      ],
+      "toplam": {
+        "TK": 28,
+        "AKTS": 42
+      }
+    },
+    {
+      "yariyil_no": 6,
+      "dersler": [
+        {
+          "ders_adi": "ENDÜSTRİ MÜHENDİSLİĞİNDE SEÇİLMİŞ KONULAR I",
+          "ders_kodu": "ENMU3071",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "ENDÜSTRİYEL SOSYOLOJİ VE PSİKOLOJİ",
+          "ders_kodu": "ENMU3038",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "ENGINEERING ECONOMICS",
+          "ders_kodu": "ENMU3061",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "OPERATIONS RESEARCH II",
+          "ders_kodu": "ENMU3056",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 8,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PROJECT MANAGEMENT",
+          "ders_kodu": "ENMU3072",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "TEDARİK ZİNCİRİ YÖNETİMİ",
+          "ders_kodu": "ENMU3068",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÜRETİM VE ENDÜSTRİ STAJI",
+          "ders_kodu": "ENM3069",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "WORKFORCE PLANNING",
+          "ders_kodu": "ENMU3070",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "YAPAY ZEKAYA GİRİŞ",
+          "ders_kodu": "ENMU4036",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "ZAMAN SERİLERİNİN ANALİZİ",
+          "ders_kodu": "ENMU3054",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 5
+        }
+      ],
+      "toplam": {
+        "TK": 28,
+        "AKTS": 42
+      }
+    },
+    {
+      "yariyil_no": 7,
+      "dersler": [
+        {
+          "ders_adi": "BİTİRME PROJESİ I",
+          "ders_kodu": "ENMU4029",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENDÜSTRİ 4.0 VE DİJİTAL DÖNÜŞÜM",
+          "ders_kodu": "ENMU4069",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "MANUFACTURING SYSTEMS MODELING AND ANALYSIS",
+          "ders_kodu": "ENMU4067",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "PROBABILITY MODELING",
+          "ders_kodu": "ENMU4064",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "PRODUCTION PLANNING AND CONTROL",
+          "ders_kodu": "ENMU4063",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SEZGİSEL OPTİMİZASYON",
+          "ders_kodu": "ENMU4035",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "SYSTEMS SIMULATION",
+          "ders_kodu": "ENMU4065",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜMEVARIM YÖNTEMLERİNE GİRİŞ",
+          "ders_kodu": "ENMU4055",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "VERİYE DAYALI KARAR VERME",
+          "ders_kodu": "ENMU4068",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 6
+        }
+      ],
+      "toplam": {
+        "TK": 26,
+        "AKTS": 37
+      }
+    },
+    {
+      "yariyil_no": 8,
+      "dersler": [
+        {
+          "ders_adi": "AR-GE VE İNOVASYON PROJELERİNİN YÖNETİMİ",
+          "ders_kodu": "ENMU4062",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "BİTİRME PROJESİ II                          ENMU4030      Dönem Projesi    Zorunlu   0       4          0    2         8         0 DENEY TASARIMI",
+          "ders_kodu": "ENMU4056",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "ENDÜSTRİ MÜHENDİSLİĞİNDE SEÇİLMİŞ KONULAR II",
+          "ders_kodu": "ENMU4070",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "HİZMET SİSTEMLERİ YÖNETİMİ",
+          "ders_kodu": "ENMU4060",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "HİZMET VE YÖNETİM STAJI",
+          "ders_kodu": "ENMU4071",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞ HUKUKU",
+          "ders_kodu": "ENMU4924",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
+          "ders_kodu": "ENMU4904",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+          "ders_kodu": "MUHORT01",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 2,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MODERN ÜRETİM SİSTEMLERİ",
+          "ders_kodu": "ENMU4052",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "PARAMETRİK OLMAYAN İSTATİSTİK YÖNTEMLER",
+          "ders_kodu": "ENMU4059",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "SÜREÇ YÖNETİMİ",
+          "ders_kodu": "ENMU4072",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "UYGULAMALI GİRİŞİMCİLİK",
+          "ders_kodu": "MUHG0001",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 10
+        }
+      ],
+      "toplam": {
+        "TK": 31,
+        "AKTS": 53
+      }
+    }
+  ],
+  "genel_toplam": {
+    "TK": 214,
+    "AKTS": 316
+  },
+  "mufredat_kurallari": [
+    "-       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "-       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "-       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "-   9. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "1   1   Dönemsel Seçmeli Ders Sayısı: 10",
+    "1   1   Dönemsel Maksimum AKTS: 30",
+    "1   1   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   1   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   2   Dönemsel Seçmeli Ders Sayısı: 10",
+    "1   2   Dönemsel Maksimum AKTS: 30",
+    "1   2   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   2   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   3   Dönemsel Seçmeli Ders Sayısı: 10",
+    "2   3   Dönemsel Maksimum AKTS: 30",
+    "2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Dönemsel Seçmeli Ders Sayısı: 10",
+    "2   4   Dönemsel Maksimum AKTS: 39",
+    "2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120",
+    "3   5   Dönemsel Seçmeli Ders Sayısı: 10",
+    "3   5   Dönemsel Maksimum AKTS: 30",
+    "3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   6   Dönemsel Seçmeli Ders Sayısı: 10",
+    "3   6   Dönemsel Maksimum AKTS: 30",
+    "3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   7   Dönemsel Seçmeli Ders Sayısı: 10",
+    "4   7   Dönemsel Maksimum AKTS: 44",
+    "4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   8   Dönemsel Seçmeli Ders Sayısı: 10",
+    "4   8   Dönemsel Maksimum AKTS: 44",
+    "4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44"
+  ]
+}

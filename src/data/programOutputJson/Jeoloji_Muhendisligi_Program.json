@@ -1,0 +1,949 @@
+{
+  "meta": {
+    "sayi": "302.10.00",
+    "tarih": "24.06.2026",
+    "diploma_program_adi": "JEOLOJİ MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)",
+    "akademik_yil": "2025 - 2026",
+    "fakulte": "MÜHENDİSLİK FAKÜLTESİ",
+    "kaynak_dosya": "rapor_2462026 (14).pdf"
+  },
+  "yariyillar": [
+    {
+      "yariyil_no": 0,
+      "dersler": [
+        {
+          "ders_adi": "HAZIRLIK SINIFI (İNGİLİZCE)",
+          "ders_kodu": "PREP0004",
+          "ders_turu": "Hazirlik Dersi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 0,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 0,
+        "AKTS": 0
+      }
+    },
+    {
+      "yariyil_no": 1,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "ODAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİK I",
+          "ders_kodu": "JEMU1900",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL CHEMISTRY",
+          "ders_kodu": "JEMU1117",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR I",
+          "ders_kodu": "ODGS0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 1
+        },
+        {
+          "ders_adi": "JEOLOJİYE GİRİŞ                            JEMU1009-İ    Uygulamalı Ders      Zorunlu   3   0     2        4          6        0 MATHEMATICS I",
+          "ders_kodu": "JEMU1115",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH I",
+          "ders_kodu": "JEMU1097",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ I",
+          "ders_kodu": "ODTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "YUAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
+          "ders_kodu": "YUTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 26,
+        "AKTS": 34
+      }
+    },
+    {
+      "yariyil_no": 2,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "ODAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİK II",
+          "ders_kodu": "JEMU1901",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENEL KİMYA LABORATUARI",
+          "ders_kodu": "JEMU1911",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 3,
+          "TK": 1.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR II",
+          "ders_kodu": "ODGS0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 2
+        },
+        {
+          "ders_adi": "KRİSTALOGRAFİ VE OPTİK MİNERALOJİ",
+          "ders_kodu": "JEMU1122",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MATHEMATICS II",
+          "ders_kodu": "JEMU1116",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH II",
+          "ders_kodu": "JEMU1098",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ II",
+          "ders_kodu": "ODTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "YUAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
+          "ders_kodu": "YUTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 23.5,
+        "AKTS": 34
+      }
+    },
+    {
+      "yariyil_no": 3,
+      "dersler": [
+        {
+          "ders_adi": "BİLİM FELSEFESİ VE TARİHİ",
+          "ders_kodu": "JEMU2077",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "İŞ HUKUKU VE MESLEKİ ETİK",
+          "ders_kodu": "JEMU2097",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞLETME YÖNETİMİ",
+          "ders_kodu": "JEMU2067",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE MALZEME BİLGİSİ    JEMU2122-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0 MINERALOGY",
+          "ders_kodu": "JEMU2100",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PETROGRAFİ",
+          "ders_kodu": "JEMU2098",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STRATİGRAFİ",
+          "ders_kodu": "JEMU2134",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 0,
+          "L": 2,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TARİHSEL JEOLOJİ VE PALEONTOLOJİ",
+          "ders_kodu": "JEMU2015",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 19.5,
+        "AKTS": 32
+      }
+    },
+    {
+      "yariyil_no": 4,
+      "dersler": [
+        {
+          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ                    JEMU2904-İ          Ders           Seçmeli   2   0     0        2          2        4 KARİYER PLANLAMA",
+          "ders_kodu": "ODKP0001",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KAYA MEKANİĞİ                              JEMU2014-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0 KURUM STAJI                                   500              Staj           Zorunlu   0   0     0        0          2        0 MÜHENDİSLİK EKONOMİSİ",
+          "ders_kodu": "JEMU2132",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "PETROLOJİ",
+          "ders_kodu": "JEMU2133",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PLATE TECTONICS",
+          "ders_kodu": "JEMU2103",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SEDİMENTOLOJİ",
+          "ders_kodu": "JEMU2135",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STRUCTURAL GEOLOGY",
+          "ders_kodu": "JEMU2102",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 7,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 19,
+        "AKTS": 35
+      }
+    },
+    {
+      "yariyil_no": 5,
+      "dersler": [
+        {
+          "ders_adi": "BİYOSTRATİGRAFİ",
+          "ders_kodu": "JEMU3025",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "COMPUTER APPLICATIONS IN EARTH SCIENCES",
+          "ders_kodu": "JEMU3076",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "EARTHQUAKE GEOLOGY",
+          "ders_kodu": "JEMU3106",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "HİDROJEOLOJİ                               JEMU3029-İ    Uygulamalı Ders   Zorunlu   2       2          0    3         4        0 HYDROLOGY",
+          "ders_kodu": "JEMU3111",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "JEOKİMYA",
+          "ders_kodu": "JEMU3024",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE DİNAMİK",
+          "ders_kodu": "JEMU3074",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE STATİK",
+          "ders_kodu": "JEMU3075",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "JEOMORFOLOJİ",
+          "ders_kodu": "JEMU3027",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "PRINCIPLE OF GEOPHYSICS",
+          "ders_kodu": "JEMU3104",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SAHADA JEOLOJİK GÖZLEM VE ÖLÇÜM TEKNİKLERİ",
+          "ders_kodu": "JEMU3077",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "SONDAJ BİLGİSİ                             JEMU3136-İ    Uygulamalı Ders   Zorunlu   1       2          0    2         3        0 ZEMİN MEKANİĞİ",
+          "ders_kodu": "JEMU3022",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 29,
+        "AKTS": 45
+      }
+    },
+    {
+      "yariyil_no": 6,
+      "dersler": [
+        {
+          "ders_adi": "DATA COLLECTION AND EVOLUTION IN GEOTECHNICS",
+          "ders_kodu": "JEMU3108",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "EKONOMİK JEOLOJİ",
+          "ders_kodu": "JEMU3063",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 1,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FOTOJEOLOJİ",
+          "ders_kodu": "JEMU3028",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "GEMOLOGY",
+          "ders_kodu": "JEMU3109",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "GEOLOGY OF TÜRKİYE",
+          "ders_kodu": "JEMU3066",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOİSTATİSTİK",
+          "ders_kodu": "JEMU3015",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE HARİTA BİLGİ SİSTEMLERİ",
+          "ders_kodu": "JEMU3065",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "JEOLOJİ MÜHENDİSLİĞİNDE MUKAVEMET",
+          "ders_kodu": "JEMU3062",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "JEOLOJİK HARİTA KAMPI                         329              Staj        Zorunlu   0       0          0    0         3         0 MÜHENDİSLİK JEOLOJİSİ",
+          "ders_kodu": "JEMU3031",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ORE DEPOSITS",
+          "ders_kodu": "JEMU3064",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SAHA JEOLOJİSİ                             JEMU3139-İ    Uygulamalı Ders   Zorunlu   2       3          0   3.5        6         0 SUBSURFACE GEOLOGY",
+          "ders_kodu": "JEMU3110",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 10
+        }
+      ],
+      "toplam": {
+        "TK": 31,
+        "AKTS": 56
+      }
+    },
+    {
+      "yariyil_no": 7,
+      "dersler": [
+        {
+          "ders_adi": "BARAJ JEOLOJİSİ                            JEMU4043-İ          Ders        Seçmeli   3       0          0    3         5         7 BİTİRME PROJESİ I                          JEMU4063-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         4         0 ÇEVRE JEOLOJİSİ                            JEMU4036-İ          Ders        Zorunlu   2       0          0    2         3         0 FOSİL YAKITLAR JEOLOJİSİ                   JEMU4144-İ          Ders        Zorunlu   2       0          0    2         3         0 HEYELAN JEOLOJİSİ                          JEMU4039-İ          Ders        Seçmeli   3       0          0    3         5         7 HİDROJEOKİMYA                              JEMU4042-İ          Ders        Seçmeli   3       0          0    3         5         7 JEOLOJİK HARİTALARIN YORUMLANMASI          JEMU4041-İ          Ders        Seçmeli   3       0          0    3         5         7 MADENCİLİK BİLGİSİ                         JEMU4040-İ          Ders        Seçmeli   3       0          0    3         5         7 MİKROPALEONTOLOJİ                          JEMU4045-İ    Uygulamalı Ders   Seçmeli   2       0          2    3         5         7 MORPHOTECTONICS",
+          "ders_kodu": "JEMU4114",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 11
+        }
+      ],
+      "toplam": {
+        "TK": 30,
+        "AKTS": 50
+      }
+    },
+    {
+      "yariyil_no": 8,
+      "dersler": [
+        {
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "JEMU4064",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOTERMAL SİSTEMLER",
+          "ders_kodu": "JEMU4052",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+          "ders_kodu": "MUHORT01",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 2,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KENT JEOLOJİSİ",
+          "ders_kodu": "JEMU4056",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "KÖMÜR JEOLOJİSİ",
+          "ders_kodu": "JEMU4049",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "MADEN ARAMALARI VE DEĞERLENDİRME",
+          "ders_kodu": "JEMU4053",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "STRUCTURAL PETROLOGY",
+          "ders_kodu": "JEMU4113",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "TIBBİ JEOLOJİ",
+          "ders_kodu": "JEMU4051",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "TÜNEL JEOLOJİSİ",
+          "ders_kodu": "JEMU4050",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "UYGULAMALI GİRİŞİMCİLİK",
+          "ders_kodu": "MUHG0001",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "VOLCANOLOGY",
+          "ders_kodu": "JEMU4112",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 12
+        }
+      ],
+      "toplam": {
+        "TK": 30,
+        "AKTS": 50
+      }
+    }
+  ],
+  "genel_toplam": {
+    "TK": 208,
+    "AKTS": 336
+  },
+  "mufredat_kurallari": [
+    "-       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-   7. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "-   8. Grup İçerisinden Alınması Gereken Ders Sayısı: 4",
+    "1   1   Dönemsel Seçmeli Ders Sayısı: 10",
+    "1   1   Dönemsel Maksimum AKTS: 30",
+    "1   1   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   1   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   2   Dönemsel Seçmeli Ders Sayısı: 10",
+    "1   2   Dönemsel Maksimum AKTS: 30",
+    "1   2   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1   2   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   3   Dönemsel Seçmeli Ders Sayısı: 10",
+    "2   3   Dönemsel Maksimum AKTS: 30",
+    "2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Dönemsel Seçmeli Ders Sayısı: 10",
+    "2   4   Dönemsel Maksimum AKTS: 30",
+    "2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120",
+    "3   5   Dönemsel Seçmeli Ders Sayısı: 10",
+    "3   5   Dönemsel Maksimum AKTS: 30",
+    "3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   6   Dönemsel Seçmeli Ders Sayısı: 10",
+    "3   6   Dönemsel Maksimum AKTS: 30",
+    "3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   7   Dönemsel Seçmeli Ders Sayısı: 10",
+    "4   7   Dönemsel Maksimum AKTS: 44",
+    "4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   8   Dönemsel Seçmeli Ders Sayısı: 10",
+    "4   8   Mezuniyet için Minumum AKTS: 240",
+    "4   8   Dönemsel Maksimum AKTS: 44",
+    "4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44"
+  ]
+}

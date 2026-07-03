@@ -1,6 +1,8 @@
 import { useAuth } from '../contexts/AuthContext';
+import { PROGRAM_REGISTRY } from '../data/programRegistry';
+import CourseSearch from './CourseSearch';
 
-export default function Header({ onReset }) {
+export default function Header({ onReset, meta, activeProgramId, onOpenProgramPicker, curriculum, courseOverrides, currentSemester, onMoveCourse }) {
   const { user, signOut, isConfigured } = useAuth();
 
   const initials = user?.email
@@ -18,6 +20,10 @@ export default function Header({ onReset }) {
     await signOut();
   };
 
+  // Bölüm kısa adı
+  const programEntry = PROGRAM_REGISTRY.find((p) => p.id === activeProgramId);
+  const programShortName = programEntry?.displayName || meta?.diploma_program_adi || '';
+
   return (
     <header className="app-header">
       <div className="header-inner">
@@ -32,9 +38,25 @@ export default function Header({ onReset }) {
           </div>
           <div>
             <h1 className="main-title">GPA Hesaplayıcı</h1>
-            <p className="subtitle">İÜC Bilgisayar Mühendisliği — 2025-2026</p>
+            <button className="program-switch-btn" onClick={onOpenProgramPicker} title="Bölüm Değiştir">
+              {programShortName}
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '4px' }}>
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
           </div>
         </div>
+
+        {/* Search Bar */}
+        {curriculum && currentSemester && (
+          <CourseSearch
+            curriculum={curriculum}
+            courseOverrides={courseOverrides}
+            currentSemester={currentSemester}
+            onMoveCourse={onMoveCourse}
+          />
+        )}
+
         <div className="header-right">
           {user ? (
             <div className="user-info">

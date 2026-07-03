@@ -1,5 +1,5 @@
-import { useMemo } from 'react';
-import { CURRICULUM, GRADE_MAP } from '../data/curriculum';
+import { useMemo, memo } from 'react';
+import { GRADE_MAP } from '../data/gradeMap';
 
 function getGPAColor(gpa) {
   if (gpa >= 3.5) return 'linear-gradient(135deg, #22c55e, #4ade80)';
@@ -21,17 +21,16 @@ function getGPAText(gpa) {
   return '';
 }
 
-export default function GPAResultCard({ currentSemester, selections }) {
-  // Calculate semester GPA
+function GPAResultCard({ currentSemester, selections, curriculum, courseOverrides, effectiveCourses }) {
+  // Calculate semester GPA (effectiveCourses = override uygulanmış aktif dönem)
   const semesterStats = useMemo(() => {
-    const courses = CURRICULUM[currentSemester] || [];
     let weightedSum = 0;
     let totalAkts = 0;
     let totalCredits = 0;
     let selectedCount = 0;
     let gradedCount = 0;
 
-    courses.forEach((course) => {
+    effectiveCourses.forEach((course) => {
       const sel = selections[course.code];
       if (!sel?.selected) return;
       selectedCount++;
@@ -46,9 +45,9 @@ export default function GPAResultCard({ currentSemester, selections }) {
 
     const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [currentSemester, selections]);
+  }, [effectiveCourses, selections]);
 
-  // Calculate cumulative GPA (all semesters)
+  // Calculate cumulative GPA (all semesters with overrides)
   const cumulativeStats = useMemo(() => {
     let weightedSum = 0;
     let totalAkts = 0;
@@ -56,8 +55,13 @@ export default function GPAResultCard({ currentSemester, selections }) {
     let selectedCount = 0;
     let gradedCount = 0;
 
-    Object.entries(CURRICULUM).forEach(([, courses]) => {
+    // Build effective all-courses (with overrides applied)
+    const processedCodes = new Set();
+    Object.entries(curriculum).forEach(([, courses]) => {
       courses.forEach((course) => {
+        if (processedCodes.has(course.code)) return;
+        processedCodes.add(course.code);
+
         const sel = selections[course.code];
         if (!sel?.selected) return;
         selectedCount++;
@@ -73,7 +77,7 @@ export default function GPAResultCard({ currentSemester, selections }) {
 
     const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [selections]);
+  }, [curriculum, selections]);
 
   const semPercent = Math.min((semesterStats.gpa / 4) * 100, 100);
   const cumPercent = Math.min((cumulativeStats.gpa / 4) * 100, 100);
@@ -89,7 +93,7 @@ export default function GPAResultCard({ currentSemester, selections }) {
                 <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
               </svg>
             </div>
-            <span className="result-label">Dönem Ortalaması</span>
+            <span className="result-label">Dönem Ortalaması (AGO)</span>
           </div>
           <div className="result-top">
             <span className="result-value gold-text">{semesterStats.gpa.toFixed(2)}</span>
@@ -131,7 +135,7 @@ export default function GPAResultCard({ currentSemester, selections }) {
                 <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/>
               </svg>
             </div>
-            <span className="result-label">Genel Not Ortalaması (GANO)</span>
+            <span className="result-label">Genel Not Ortalaması (AGNO)</span>
           </div>
           <div className="result-top">
             <span className="result-value gold-text">{cumulativeStats.gpa.toFixed(2)}</span>
@@ -168,3 +172,5 @@ export default function GPAResultCard({ currentSemester, selections }) {
     </section>
   );
 }
+
+export default memo(GPAResultCard);
