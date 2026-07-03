@@ -2088,3 +2088,148 @@ body.is-landing-page {
   }
 }
 
+/* ==========================================================================
+   PRINT / PDF EXPORT STYLES
+   ========================================================================== */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Gizlenecek Elemanlar */
+  .app-header,
+  .mesh-bg,
+  .bottom-nav,
+  .panel-header,
+  .courses-grid,
+  .gpa-card,
+  .print-btn,
+  .transcript-moved,
+  .program-switch-btn,
+  .tt-moved {
+    display: none !important;
+  }
+
+  /* Ana Taşıyıcılar */
+  .app-layout {
+    display: block !important;
+    padding: 0 !important;
+    background: none !important;
+  }
+  
+  .main-content {
+    display: block !important;
+    padding: 0 !important;
+    background: none !important;
+    margin: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .view-container {
+    display: block !important;
+    padding: 0 !important;
+    background: none !important;
+  }
+
+  /* Transkript Görünümü Yapılandırması */
+  .transcript-view {
+    padding: 0 !important;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  
+  .transcript-header {
+    border-bottom: 2px solid #000 !important;
+    margin-bottom: 1rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+  
+  .transcript-title {
+    color: #000 !important;
+    font-size: 1.5rem !important;
+  }
+  
+  .transcript-subtitle {
+    color: #333 !important;
+  }
+
+  .transcript-semesters {
+    display: block !important;
+    gap: 0 !important;
+  }
+
+  .transcript-semester {
+    background: none !important;
+    border: none !important;
+    border-bottom: 1px solid #ccc !important;
+    box-shadow: none !important;
+    margin-bottom: 1.5rem !important;
+    padding: 0 0 1.5rem 0 !important;
+    page-break-inside: avoid;
+  }
+  
+  .transcript-semester-empty {
+    display: none !important; /* Boş dönemleri yazdırma */
+  }
+
+  .transcript-table th,
+  .transcript-table td {
+    border-bottom: 1px solid #ddd !important;
+    color: #000 !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+
+  .transcript-table th {
+    background: #f5f5f5 !important;
+    color: #000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .transcript-sem-summary {
+    background: none !important;
+    border: 1px solid #ddd !important;
+    color: #000 !important;
+    padding: 0.5rem !important;
+    margin-top: 0.5rem !important;
+  }
+
+  /* AGNO Kartı */
+  .transcript-agno {
+    margin-top: 2rem !important;
+    page-break-inside: avoid;
+  }
+  
+  .agno-card {
+    background: none !important;
+    border: 2px solid #000 !important;
+    box-shadow: none !important;
+    color: #000 !important;
+  }
+  
+  .agno-header, .agno-text, .agno-stat-label, .agno-stat-value {
+    color: #000 !important;
+  }
+
+  .tt-grade-badge {
+    background: none !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    border: none !important;
+  }
+
+  .transcript-ago-value {
+    color: #000 !important;
+  }
+  
+  /* Link gizleme */
+  a[href]:after {
+    content: none !important;
+  }
+}
+

@@ -27,9 +27,9 @@ export function AuthProvider({ children }) {
     checkSession();
   }, []);
 
-  const signUp = async (email, password) => {
+  const signUp = async (email, password, name = '') => {
     try {
-      await account.create(ID.unique(), email, password);
+      await account.create(ID.unique(), email, password, name);
       // Appwrite'da kayıt olduktan sonra otomatik giriş yapılmaz, biz yapıyoruz
       const session = await account.createEmailPasswordSession(email, password);
       await checkSession();

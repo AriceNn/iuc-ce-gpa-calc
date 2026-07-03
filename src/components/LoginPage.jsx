@@ -18,6 +18,7 @@ export default function LoginPage() {
 
   const [isLogin, setIsLogin] = useState(true);
   const [isForgot, setIsForgot] = useState(false);
+  const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
@@ -39,11 +40,12 @@ export default function LoginPage() {
         const { error } = await signIn(email, password);
         if (error) throw error;
       } else {
-        const { error } = await signUp(email, password);
+        const { error } = await signUp(email, password, name);
         if (error) throw error;
         setSuccess('Kayıt başarılı! E-posta adresinizi kontrol edin.');
         setEmail('');
         setPassword('');
+        setName('');
       }
     } catch (err) {
       setError(err.message || 'Bir hata oluştu.');
@@ -103,6 +105,21 @@ export default function LoginPage() {
         </div>
 
         <form onSubmit={handleSubmit}>
+          {!isLogin && !isForgot && (
+            <div className="form-group">
+              <label className="form-label" htmlFor="login-name">Ad Soyad</label>
+              <input
+                id="login-name"
+                className="form-input"
+                type="text"
+                placeholder="Örn. Ali Yılmaz"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                required
+                autoComplete="name"
+              />
+            </div>
+          )}
           <div className="form-group">
             <label className="form-label" htmlFor="login-email">E-posta</label>
             <input

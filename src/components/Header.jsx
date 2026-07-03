@@ -8,8 +8,9 @@ export default function Header({ onReset, meta, activeProgramId, onOpenProgramPi
   const { user, signOut, isConfigured } = useAuth();
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
 
-  const initials = user?.email
-    ? user.email.substring(0, 2).toUpperCase()
+  const displayName = user?.name || user?.email || '';
+  const initials = displayName
+    ? displayName.substring(0, 2).toUpperCase()
     : '👤';
 
   const handleThemeToggle = () => {
@@ -64,7 +65,7 @@ export default function Header({ onReset, meta, activeProgramId, onOpenProgramPi
           {user ? (
             <div className="user-info">
               <div className="user-avatar">{initials}</div>
-              <span className="user-email">{user.email}</span>
+              <span className="user-email">{displayName}</span>
             </div>
           ) : !isConfigured ? (
             <div className="user-info">
