@@ -158,6 +158,7 @@ function Dashboard() {
       <ProgramPicker
         onSelect={handleSelectProgram}
         currentProgramId={activeProgramId}
+        onClose={activeProgramId ? () => setShowProgramPicker(false) : undefined}
       />
     );
   }

@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { PROGRAM_REGISTRY } from '../data/programRegistry';
 
-export default function ProgramPicker({ onSelect, currentProgramId }) {
+export default function ProgramPicker({ onSelect, currentProgramId, onClose }) {
   const [search, setSearch] = useState('');
   const [selectedFaculty, setSelectedFaculty] = useState(null);
 
@@ -38,12 +38,35 @@ export default function ProgramPicker({ onSelect, currentProgramId }) {
     });
   }, [search]);
 
+  const handleOverlayClick = (e) => {
+    // Sadece overlay'e tıklandığında ve onClose varsa kapat
+    if (e.target.className === 'program-picker-overlay' && onClose) {
+      onClose();
+    }
+  };
+
   return (
-    <div className="program-picker-overlay">
+    <div className="program-picker-overlay" onClick={handleOverlayClick}>
       <div className="program-picker">
-        <div className="picker-header">
-          <h2 className="picker-title">Bölümünüzü Seçin</h2>
-          <p className="picker-subtitle">İstanbul Üniversitesi-Cerrahpaşa — 2025-2026 Müfredatı</p>
+        <div className="picker-header" style={{ position: 'relative' }}>
+          <div>
+            <h2 className="picker-title">Bölümünüzü Seçin</h2>
+            <p className="picker-subtitle">İstanbul Üniversitesi-Cerrahpaşa — 2025-2026 Müfredatı</p>
+          </div>
+          {onClose && (
+            <button 
+              onClick={onClose} 
+              className="icon-btn" 
+              style={{ position: 'absolute', top: '0', right: '0', background: 'none', padding: '0.25rem' }}
+              title="Kapat"
+              aria-label="Kapat"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          )}
         </div>
 
         <div className="picker-search">
