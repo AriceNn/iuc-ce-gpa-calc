@@ -181,7 +181,7 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
                         if (!sel?.selected) return null;
                         const grade = sel.grade || '';
                         const gradeInfo = GRADE_MAP[grade];
-                        const hasGrade = grade && gradeInfo?.point !== null;
+                        const hasGrade = grade !== '';
 
                         return (
                           <tr key={course.code} className={hasGrade ? '' : 'transcript-no-grade'}>
@@ -199,7 +199,7 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
                             <td className="tt-num">{course.AKTS}</td>
                             <td className="tt-grade">
                               {hasGrade ? (
-                                <span className="tt-grade-badge" style={{ color: getGPAColor(gradeInfo.point) }}>
+                                <span className="tt-grade-badge" style={{ color: gradeInfo?.point === null ? getGPAColor(4.0) : getGPAColor(gradeInfo.point) }}>
                                   {grade}
                                 </span>
                               ) : (
