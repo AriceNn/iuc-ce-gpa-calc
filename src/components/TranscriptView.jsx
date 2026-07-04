@@ -63,6 +63,7 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
       const courses = effectiveCurriculum[sem] || [];
       let weightedSum = 0;
       let totalAkts = 0;
+      let gpaAkts = 0;
       let totalCredits = 0;
       let gradedCount = 0;
       let selectedCount = 0;
@@ -74,13 +75,14 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
         totalAkts += course.AKTS;
         totalCredits += course.TK;
 
-        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
+        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
           weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
+          gpaAkts += course.AKTS;
           gradedCount++;
         }
       });
 
-      const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
+      const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
       stats[sem] = { gpa, totalAkts, totalCredits, gradedCount, selectedCount };
     });
     return stats;
@@ -90,6 +92,7 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
   const agno = useMemo(() => {
     let weightedSum = 0;
     let totalAkts = 0;
+    let gpaAkts = 0;
     let totalCredits = 0;
     let gradedCount = 0;
     let selectedCount = 0;
@@ -102,14 +105,15 @@ export default function TranscriptView({ curriculum, semesterNumbers, selections
         totalAkts += course.AKTS;
         totalCredits += course.TK;
 
-        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
+        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
           weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
+          gpaAkts += course.AKTS;
           gradedCount++;
         }
       });
     });
 
-    const gpa = gradedCount > 0 ? weightedSum / totalAkts : 0;
+    const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
     return { gpa, totalAkts, totalCredits, gradedCount, selectedCount };
   }, [effectiveCurriculum, selections]);
 
