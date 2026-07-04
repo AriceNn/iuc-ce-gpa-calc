@@ -1,0 +1,211 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                          Tarih :         24.06.2026
+Diploma Program Adı       : ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP              T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu            0   0     0        0          0        0
+                                                                                                         TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP              T   U     L        TK        AKTS     GRUP
+ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİNE GİRİŞ    ELMU1904           Ders           Zorunlu            2   0     0        2          2        0
+ELEKTRİKSEL MALZEMELER                      ELMU1005           Ders           Zorunlu            3   0     0        3          6        0
+FİZİK I                                     ELMU1900           Ders           Zorunlu            3   0     2        4          6        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli            1   0     0        0          1        1
+INTRODUCTION TO COMPUTERS AND PROGRAMMING   ELMU1063     Uygulamalı Ders      Zorunlu            2   2     0        3          7        0
+MATEMATİK I                                 ELMU1902     Uygulamalı Ders      Zorunlu            4   2     0        5          6        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu            2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli            2   0     0        2          2        0
+                                                                                                         TOPLAM     21         32
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP              T   U     L        TK        AKTS     GRUP
+FİZİK II                                    ELMU1901           Ders           Zorunlu            3   0     2        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli            1   0     0        0          1        2
+LINEAR ALGEBRA                              ELMU1001           Ders           Zorunlu            3   0     0        3          7        0
+MATEMATİK II                                ELMU1903     Uygulamalı Ders      Zorunlu            4   2     0        5          6        0
+SAYISAL ANALİZ                              ELMU1002           Ders           Zorunlu            2   0     2        3          8        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu            2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli            2   0     0        2          2        0
+                                                                                                         TOPLAM     19         32
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP              T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu            2   0     0        2          2        0
+CALCULUS III                                ELMU2003           Ders           Zorunlu            3   0     0        3          7        0
+CIRCUIT THEORY                              ELMU2004           Ders           Zorunlu            3   0     0        3          7        0
+DİFERANSİYEL DENKLEMLER                     ELMU2922           Ders           Zorunlu            4   0     0        4          6        0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli            3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli            3   0     0        3          4        0
+EKONOMİ                                     ELMU2923           Ders           Zorunlu            2   0     0        2          2        0
+LOGIC CIRCUITS                              ELMU2011     Uygulamalı Ders      Zorunlu            2   2     0        3          6        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli            3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli            2   0     0        2          3        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli            2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+                                                                                                         TOPLAM     30         47
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP              T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu            2   0     0        2           2       0
+CIRCUIT ANALYSIS                            ELMU2008           Ders           Zorunlu            3   0     0        3           5       0
+CIRCUIT LABORATORY                          ELMU2006           Ders           Zorunlu            0   0     2        1           2       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli            3   0     0        3           4       0
+ELECTROMAGNETIC FIELD THEORY                ELMU2009           Ders           Zorunlu            3   0     0        3           6       0
+ELEKTRONİK DEVRELER I                       ELMU2007           Ders           Zorunlu            3   0     0        3           4       0
+KARİYER PLANLAMA                            ODKP0001           Ders           Seçmeli            1   0     0        1           2       0
+KURUM STAJI I                                ELMU200           Staj           Zorunlu            0   0     0        0           6       0
+ÖĞRETMENLİK UYGULAMASI [PF]                 PFOD0009     Uygulamalı Ders      Seçmeli            1   8     0        5          10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]                PFOD0006     Formasyon Dersi      Seçmeli            3   0     0        3           4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]               PFOD0007     Formasyon Dersi      Seçmeli            3   0     0        3           4       0
+SIGNALS AND SYSTEMS                         ELMU2056           Ders           Zorunlu            3   0     0        3           5       0
+SINIF YÖNETİMİ [PF]                         PFOD0005     Formasyon Dersi      Seçmeli            2   0     0        2           3       0
+                                                                                                                         Sayfa 1/3 24.06.2026 20:35:10
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                           YUAI0002      Ortak Ders      Seçmeli   2   0     0      2          2        0
+VE İNKILAP TARİHİ II
+                                                                                           TOPLAM   34         59
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ELEKTRONİK DEVRELER II                     ELMU3014         Ders         Zorunlu   3   0     0      3          5        0
+ELEKTRONİK DEVRELER LABORATUVARI I         ELMU3015         Ders         Zorunlu   0   0     2      1          3        0
+İLETİŞİM KURAMI I                          ELMU3020         Ders         Zorunlu   3   0     0      3          6        0
+KURUM STAJI II                             ELMU3000         Staj         Zorunlu   0   0     0      0          0        0
+POWER GENERATIONS TRANSMISSION AND
+                                           ELMU3023         Ders         Zorunlu   3   0     0      3          5        0
+DISTRIBUTION
+PROBABILITY AND RANDOM PROCESSES           ELMU3012         Ders         Zorunlu   3   0     0      3          6        0
+SİSTEM MODELLEME                           ELMU3069         Ders         Zorunlu   3   0     0      3          5        0
+                                                                                           TOPLAM   16         30
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+COMMUNICATION THEORY II                    ELMU3026          Ders        Seçmeli   3   0     0      3          6        5
+DIGITAL SIGNAL PROCESSING                  ELMU3025          Ders        Seçmeli   3   0     0      3          6        5
+Electrical Machines I                      ELMU4044          Ders        Zorunlu   3   0     0      3          6        0
+ELEKTRONİK DEVRELER LABORATUVARI II        ELMU3057          Ders        Zorunlu   0   0     2      1          2        0
+FUNDAMENTALS OF BIOMEDICAL ENGINEERING     ELMU3074          Ders        Seçmeli   3   0     0      3          6        5
+INTRODUCTION TO NEURAL COMPUTATION         ELMU3073          Ders        Seçmeli   3   0     0      3          6        5
+İŞ HUKUKU                                  ELMU3924          Ders        Seçmeli   2   0     0      2          2        6
+İŞ SAĞLIĞI VE GÜVENLİĞİ                    ELMU3904          Ders        Seçmeli   2   0     0      2          2        6
+İŞARET DİLİ                                ODID0001          Ders        Seçmeli   2   0     0      2          2        6
+KONTROL SİSTEMLERİ                         ELMU3018          Ders        Zorunlu   3   0     0      3          6        0
+MICROPROCESSORS I                          ELMU3019          Ders        Seçmeli   2   0     2      3          6        5
+POWER ELECTRONICS                          ELMU3046          Ders        Seçmeli   3   0     0      3          6        5
+POWER SYSTEMS I                            ELMU3072          Ders        Seçmeli   3   0     0      3          6        5
+SENSORS                                    ELMU3925    Uygulamalı Ders   Seçmeli   2   2     0      3          6        5
+                                                                                           TOPLAM   37         68
+
+7. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANALOG TÜM DEVRELER                        ELMU4085          Ders        Seçmeli   3   0     0      3          6        7
+BİTİRME PROJESİ I                          ELMU4058          Ders        Zorunlu   0   4     0      2          6        0
+BİYOİSTATİSTİK                             ELMU4090          Ders        Seçmeli   3   0     0      3          6        7
+ELECTRICAL MACHINES II                     ELMU3021          Ders        Seçmeli   3   0     0      3          6        7
+ELECTROMAGNETIC WAVE THEORY                ELMU4013          Ders        Seçmeli   3   0     0      3          6        7
+ELEKTRİK MAKİNELERİ LABORATUVARI           ELMU4045          Ders        Seçmeli   2   0     2      3          6        7
+ENERJİ İLETİM HATLARININ MEKANİĞİ          ELMU4086          Ders        Seçmeli   3   0     0      3          6        7
+HIGH VOLTAGE TECHNIQUES I                  ELMU4066          Ders        Seçmeli   3   0     0      3          6        7
+MİKROİŞLEMCİLER II                         ELMU4030          Ders        Seçmeli   3   0     0      3          6        7
+MOBILE COMMUNICATION SYSTEMS               ELMU4040          Ders        Seçmeli   3   0     0      3          6        7
+POWER DISTRIBUTION SYSTEMS                 ELMU4047          Ders        Seçmeli   3   0     0      3          6        7
+SAYISAL ELEKTRONİK DEVRELERİ               ELMU4074          Ders        Seçmeli   3   0     0      3          6        7
+SAYISAL KONTROL SİSTEMLERİ                 ELMU4073          Ders        Seçmeli   3   0     0      3          6        7
+SIGNAL PROCESSING APPLICATIONS             ELMU4117          Ders        Seçmeli   2   0     2      3          6        7
+YAPAY ZEKA SİSTEMLERİ                      ELMU4082    Uygulamalı Ders   Seçmeli   2   2     0      3          6        7
+                                                                                           TOPLAM   44         90
+
+8. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AYDINLATMA VE İÇ TESİSAT                   ELMU4060    Uygulamalı Ders   Seçmeli   2   2     0      3          6        8
+BİLGİSAYAR MİMARİSİ                        ELMU4088          Ders        Seçmeli   2   2     0      3          6        8
+BİTİRME PROJESİ II                         ELMU4059          Ders        Zorunlu   0   4     0      2          6        0
+COMPUTER COMMUNICATION SYSTEMS             ELMU4120          Ders        Seçmeli   2   0     2      3          5        9
+DIGITAL SPEECH PROCESSING                  ELMU4041          Ders        Seçmeli   3   0     0      3          6        8
+ELEKTRİK TESİSAT MÜHENDİSLİĞİNDE YENİ
+                                           ELMU4091         Ders         Seçmeli   3   0     0      3          5        9
+YAKLAŞIMLAR
+ENDÜSTRİYEL ELEKTRONİK                     ELMU4087    Uygulamalı Ders   Seçmeli   2   2     0      3          6        8
+HIGH VOLTAGE TECHNIQUES II                 ELMU4065          Ders        Seçmeli   2   0     2      3          6        8
+İLETİŞİM LABORATUVARI                      ELMU4027          Ders        Seçmeli   2   0     2      3          6        8
+KARMAŞIK MÜHENDİSLİK TASARIMI              MUHORT01    Uygulamalı Ders   Zorunlu   0   2     0      1          2        0
+KONTROL VE OTOMASYON                       ELMU4119          Ders        Seçmeli   3   0     0      3          6        8
+MAKİNE ÖĞRENMESİ VE UYGULAMALARI           ELMU4089          Ders        Seçmeli   2   2     0      3          5        9
+MEDİKAL ELEKTRONİK                         ELMU4078          Ders        Seçmeli   3   0     0      3          5        9
+MODERN KONTROL TEKNİKLERİ                  ELMU4076          Ders        Seçmeli   3   0     0      3          5        9
+POWER SYSTEMS II                           ELMU4079          Ders        Seçmeli   3   0     0      3          5        9
+RF ELECTRONICS                             ELMU4092          Ders        Seçmeli   3   0     0      3          6        8
+UYGULAMALI GİRİŞİMCİLİK                    MUHG0001    Uygulamalı Ders   Seçmeli   2   2     0      3          5        9
+VLSI TASARIMI                              ELMU4039          Ders        Seçmeli   3   0     0      3          6        8
+YENİLENEBİLİR ENERJİ SİSTEMLERİ            ELMU4080          Ders        Seçmeli   3   0     0      3          5        9
+YÜKSEK GERİLİM DEVRE KESİCİLERİ            ELMU4055          Ders        Seçmeli   3   0     0      3          5        9
+                                                                                           TOPLAM   57        107
+                                                                                                         Sayfa 2/3 24.06.2026 20:35:10
+                                                                      GENEL TOPLAM   258     465
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+       -      1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      5. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+       -      6. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+       -      8. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+       -      9. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+       -      7. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+1      1      Dönemsel Seçmeli Ders Sayısı: 10
+1      1      Dönemsel Maksimum AKTS: 30
+1      1      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1      1      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1      2      Dönemsel Seçmeli Ders Sayısı: 10
+1      2      Dönemsel Maksimum AKTS: 30
+1      2      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1      2      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      3      Dönemsel Seçmeli Ders Sayısı: 10
+2      3      Dönemsel Maksimum AKTS: 30
+2      3      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2      3      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Dönemsel Seçmeli Ders Sayısı: 10
+2      4      Dönemsel Maksimum AKTS: 30
+2      4      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3      5      Dönemsel Seçmeli Ders Sayısı: 10
+3      5      Dönemsel Maksimum AKTS: 30
+3      5      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3      5      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3      6      Dönemsel Seçmeli Ders Sayısı: 10
+3      6      Dönemsel Maksimum AKTS: 30
+3      6      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3      6      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4      7      Dönemsel Seçmeli Ders Sayısı: 10
+4      7      Dönemsel Maksimum AKTS: 44
+4      7      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4      7      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4      7      Değişim Programı Dönemsel Maksimum AKTS: 44
+4      8      Dönemsel Seçmeli Ders Sayısı: 10
+4      8      Mezuniyet için Minumum AKTS: 240
+4      8      Dönemsel Maksimum AKTS: 44
+4      8      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4      8      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4      8      Değişim Programı Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                               İMZA
+
+
+
+
+                                                                                       Sayfa 3/3 24.06.2026 20:35:10
+

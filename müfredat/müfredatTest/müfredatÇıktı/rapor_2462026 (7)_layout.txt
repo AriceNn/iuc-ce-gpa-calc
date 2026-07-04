@@ -1,0 +1,226 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : BİLGİSAYAR MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+BİLGİSAYAR MÜHENDİSLİĞİNE GİRİŞ             BIMU1058           Ders           Zorunlu   3   0     0        3          2        0
+CALCULUS                                    BIMU1059           Ders           Zorunlu   4   2     0        5          6        0
+DISCRETE MATHEMATICS                        BIMU1017           Ders           Zorunlu   3   0     0        3          5        0
+FİZİK I                                     BIMU1900     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli   1   0     0        0          1        1
+INTRODUCTION TO ALGORITHMS                  BIMU1052     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     27         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+BİLİŞİM ETİĞİ VE HUKUKU                     BIMU1057           Ders           Zorunlu   3   0     0        3          2        0
+FİZİK II                                    BIMU1901     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli   1   0     0        0          1        2
+INTRODUCTION TO PROGRAMMING                 BIMU1055     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+LINEAR ALGEBRA                              BIMU1015           Ders           Zorunlu   3   0     0        3          5        0
+MATHEMATICS FOR COMPUTER SCIENCE            BIMU1060           Ders           Zorunlu   4   2     0        5          6        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     27         34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+DEVRELER VE SİSTEMLER                       BIMU2058     Uygulamalı Ders      Zorunlu   3   2     0        4          6        0
+DIFFERENTIAL EQUATIONS                      BIMU2059           Ders           Zorunlu   2   0     0        2          3        0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+LOJİK DEVRE TASARIMI                        BIMU2005           Ders           Zorunlu   3   0     0        3          5        0
+NESNEYE YÖNELİK PROGRAMLAMA                 BIMU2007           Ders           Zorunlu   3   0     2        4          5        0
+OLASILIK TEORİSİ VE İSTATİSTİK              BIMU2004           Ders           Zorunlu   3   0     0        3          5        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli   2   0     0        2          3        0
+VERİ YAPILARI                               BIMU2057     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+                                                                                                TOPLAM     31         45
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+BİLGİSAYAR ORGANİZASYONU VE TASARIMI        BIMU2060           Ders           Zorunlu   3   0     0        3           3       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli   3   0     0        3           4       0
+FILE ORGANIZATION                           BIMU2061     Uygulamalı Ders      Zorunlu   3   0     2        4           5       0
+FORMAL DİLLER VE OTOMATLAR                  BIMU2097           Ders           Seçmeli   3   0     0        3           4       3
+KARİYER PLANLAMA                            ODKP0001           Ders           Seçmeli   1   0     0        1           2       0
+LOJİK DEVRE LABORATUVARI                    BIMU2062     Uygulamalı Ders      Zorunlu   0   0     2        1           2       0
+MİKROİŞLEMCİLER                             BIMU2012     Uygulamalı Ders      Zorunlu   2   0     2        3           4       0
+ÖĞRETMENLİK UYGULAMASI [PF]                 PFOD0009     Uygulamalı Ders      Seçmeli   1   8     0        5          10       0
+
+                                                                                                                Sayfa 1/3 24.06.2026 20:34:27
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3   0     0      3          4        0
+RANDOM AND STOCHASTIC PROCESSES            BIMU2081          Ders        Seçmeli   3   0     0      3          4        3
+REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3   0     0      3          4        0
+SAYISAL METOTLAR                           BIMU2002    Uygulamalı Ders   Zorunlu   2   0     2      3          3        0
+SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2   0     0      2          3        0
+SOFTWARE DEVELOPMENT DESIGN AND PRACTICE   BIMU2093          Ders        Zorunlu   2   0     2      3          4        0
+STAJ I                                     BIMU2090          Staj        Zorunlu   0   0     0      0          2        0
+STAJ II                                    BIMU2091          Staj        Zorunlu   0   0     0      0          3        0
+VERİ BİLİMİ                                BIMU2092          Ders        Seçmeli   3   0     0      3          4        3
+                                                                                           TOPLAM   43         65
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ALGORITHM ANALYSIS                         BIMU3029         Ders         Zorunlu   3   0     0      3          5        0
+ARTIFICIAL INTELLIGENCE AND EXPERT
+                                           BIMU3925         Ders         Seçmeli   3   0     0      3          5        4
+SYSTEMS
+BİLGİSAYAR ORGANİZASYONU VE TASARIMI
+                                           BIMU3060    Uygulamalı Ders   Zorunlu   0   0     2      1          2        0
+LABORATUVARI
+CLOUD COMPUTING APPLICATIONS               BIMU3071    Uygulamalı Ders   Seçmeli   2   0     2      3          5        4
+DATA COMMUNICATIONS                        BIMU3066          Ders        Seçmeli   3   0     0      3          5        4
+MÜHENDİSLİK EKONOMİSİ                      BIMU3068          Ders        Seçmeli   2   0     0      2          2        5
+OPERATING SYSTEMS                          BIMU3026    Uygulamalı Ders   Zorunlu   3   0     2      4          6        0
+SIGNAL PROCESSING                          BIMU3009          Ders        Zorunlu   3   0     0      3          5        0
+SİSTEM PROGRAMLAMA                         BIMU3013          Ders        Seçmeli   3   0     0      3          5        4
+VERİ MADENCİLİĞİ                           BIMU3070          Ders        Seçmeli   3   0     0      3          5        4
+VERİ TABANI YÖNETİM SİSTEMLERİ             BIMU3064    Uygulamalı Ders   Zorunlu   2   0     2      3          5        0
+YÖNETİM BİLİŞİM SİSTEMLERİ                 BIMU3069          Ders        Seçmeli   2   0     0      2          2        5
+                                                                                           TOPLAM   33         52
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİLGİSAYAR GRAFİKLERİ                      BIMU3927          Ders        Seçmeli   3   0     0      3          5        6
+BİLGİSAYAR MİMARİSİ                        BIMU3024          Ders        Zorunlu   3   0     0      3          6        0
+COMPUTER NETWORKS AND TECHNOLOGIES         BIMU3031          Ders        Zorunlu   4   0     0      4          6        0
+ELEKTRONİK DEVRELER                        BIMU3928          Ders        Seçmeli   3   0     0      3          5        6
+GÖRÜNTÜ İŞLEME                             BIMU3930          Ders        Seçmeli   3   0     0      3          5        6
+İNSAN BİLGİSAYAR ETKİLEŞİMİ                BIMU3083          Ders        Seçmeli   3   0     0      3          5        6
+İŞ HUKUKU                                  BIMU3924          Ders        Seçmeli   2   0     0      2          2        7
+İŞ SAĞLIĞI VE GÜVENLİĞİ                    BIMU3904          Ders        Seçmeli   2   0     0      2          2        7
+OYUN PROGRAMLAMA VE TASARIMI               BIMU3931          Ders        Seçmeli   3   0     0      3          5        6
+SOFTWARE ENGINEERING                       BIMU3019    Uygulamalı Ders   Zorunlu   3   0     2      4          6        0
+SOFTWARE TESTING AND QUALITY               BIMU3926          Ders        Seçmeli   3   0     0      3          5        6
+WEB PROGRAMLAMA                            BIMU3929          Ders        Seçmeli   3   0     0      3          5        6
+                                                                                           TOPLAM   36         57
+
+7. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİLGİSAYAR ARİTMETİĞİ                      BIMU4030          Ders        Seçmeli   3   0     0      3           5       8
+BİLİŞİM PROJE GELİŞTİRME                   BIMU4098    Uygulamalı Ders   Zorunlu   1   2     0      2          10       0
+BULANIK MANTIK                             BIMU4092          Ders        Seçmeli   3   0     0      3           5       8
+DERLEYİCİ TASARIMI                         BIMU4032          Ders        Seçmeli   3   0     0      3           5       8
+INTRODUCTION TO MACHINE LEARNING           BIMU4088          Ders        Seçmeli   3   0     0      3           5       8
+İNFORMASYON GÜVENLİĞİ VE KRİPTOLOJİ        BIMU4089          Ders        Seçmeli   3   0     0      3           5       8
+KABLOSUZ HABERLEŞME AĞLARI                 BIMU4077          Ders        Seçmeli   3   0     0      3           5       8
+MOBILE PROGRAMMING                         BIMU4084          Ders        Seçmeli   3   0     0      3           5       8
+NEURAL NETWORKS                            BIMU4091          Ders        Seçmeli   3   0     0      3           5       8
+PARALLEL AND DISTRIBUTED SYSTEMS           BIMU4075          Ders        Seçmeli   3   0     0      3           5       8
+PROMPT ENGINEERING                         BIMU4099          Ders        Seçmeli   3   0     0      3           5       8
+SCRIPTING LANGUAGES                        BIMU4074          Ders        Seçmeli   3   0     0      3           5       8
+YÖNEYLEM ARAŞTIRMASI                       BIMU4090          Ders        Seçmeli   3   0     0      3           5       8
+                                                                                           TOPLAM   38         70
+
+8. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED ALGORITHM ANALYSIS                BIMU4037          Ders        Seçmeli   3   0     0      3          5        9
+AĞ İLETİŞİM TEKNOLOJİLERİ                  BIMU4100          Ders        Seçmeli   3   0     0      3          5        9
+BİLGİSAYAR AĞLARINDA GÜVENLİK              BIMU4093          Ders        Seçmeli   3   0     0      3          5        9
+BİTİRME PROJESİ                            BIMU4097    Uygulamalı Ders   Zorunlu   0   4     0      2          8        0
+FİNANSTA BİLİŞİM TEKNOLOJİLERİ             BIMU4087          Ders        Seçmeli   3   0     0      3          5        9
+GÖMÜLÜ SİSTEMLER VE UYGULAMLARI            BIMU4094          Ders        Seçmeli   3   0     0      3          5        9
+IMAGE PROCESSING                           BIMU4041          Ders        Seçmeli   2   0     2      3          5        9
+INFORMATION TECHNOLOGY MANAGEMENT AND
+                                           BIMU4078         Ders         Seçmeli   3   0     0      3          5        9
+STANDARDS
+KARMAŞIK MÜHENDİSLİK TASARIMI              MUHORT01    Uygulamalı Ders   Zorunlu   0   2     0      1          2        0
+OBJECT ORIENTED ANALYSIS AND DESIGN        BIMU4095          Ders        Seçmeli   3   0     0      3          5        9
+SPECIAL TOPICS ON COMPUTER NETWORKS        BIMU4042          Ders        Seçmeli   3   0     0      3          5        9
+SYSTEM MODELING AND SIMULATIONS            BIMU4043          Ders        Seçmeli   3   0     0      3          5        9
+                                                                                                         Sayfa 2/3 24.06.2026 20:34:27
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0    3         5           9
+VLSI DESIGN                                 BIMU4044           Ders        Seçmeli   3       0          0    3         5           9
+WEB ENGINEERING                             BIMU4085           Ders        Seçmeli   3       0          0    3         5           0
+                                                                                                  TOPLAM    42         75
+
+                                                                                         GENEL TOPLAM       277        432
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Değişim Programı Dönemsel Maksimum AKTS: 30
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Değişim Programı Dönemsel Maksimum AKTS: 30
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Değişim Programı Dönemsel Maksimum AKTS: 30
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Değişim Programı Dönemsel Maksimum AKTS: 30
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Değişim Programı Dönemsel Maksimum AKTS: 30
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Değişim Programı Dönemsel Maksimum AKTS: 30
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Değişim Programı Dönemsel Maksimum AKTS: 30
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 44
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Değişim Programı Dönemsel Maksimum AKTS: 40
+
+
+
+                                                                                                                            İMZA
+
+
+
+
+                                                                                                                 Sayfa 3/3 24.06.2026 20:34:27
+

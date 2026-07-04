@@ -1,0 +1,238 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                              Tarih :         24.06.2026
+Diploma Program Adı       : KİMYA, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU        DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi   Zorunlu   0   0     0        0          0        0
+                                                                                             TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU        DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+FİZİK I                                     KIMU1065     Uygulamalı Ders   Zorunlu   3   0     2        4          6        0
+GENEL KİMYA I                               KIMY1038           Ders        Zorunlu   4   0     0        4          6        0
+GENEL KİMYA LAB. I                         KIMY1040-İ    Uygulamalı Ders   Zorunlu   0   0     4        2          3        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders     Seçmeli   1   0     0        0          1        1
+MATHEMATICS I                               KIMY1113           Ders        Zorunlu   4   0     0        4          5        0
+TECHNICAL ENGLISH I                           935              Ders        Zorunlu   3   0     0        3          5        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM     25         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU        DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+FİZİK II                                    KIMU1066     Uygulamalı Ders   Zorunlu   3   0     2        4          6        0
+GENEL KİMYA LAB. II                        KIMY1041-İ    Uygulamalı Ders   Zorunlu   0   0     4        2          3        0
+GENERAL CHEMISTRY II                          125              Ders        Zorunlu   4   0     0        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders     Seçmeli   1   0     0        0          1        2
+MATHEMATICS II                                203              Ders        Zorunlu   4   0     0        4          5        0
+TECHNICAL ENGLISH II                          222              Ders        Zorunlu   3   0     0        3          5        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM     25         34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU        DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ANALİTİK KİMYA LAB. I                      KIMY2095-İ    Uygulamalı Ders   Zorunlu   0   0     6        3          3        0
+ANALYTICAL CHEMISTRY I                      KIMY2094           Ders        Zorunlu   3   0     0        3          4        0
+ANORGANİK KİMYA I                           KIMY2043           Ders        Zorunlu   3   0     0        3          3        0
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMA         KIMY2083     Uygulamalı Ders   Seçmeli   2   0     2        3          4        3
+ÇEKİRDEK KİMYASI                            KIMY2047     Uygulamalı Ders   Seçmeli   2   2     0        3          4        3
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi   Seçmeli   3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi   Seçmeli   3   0     0        3          4        0
+FİZİKSEL KİMYA LABORATUARI I                KIMY2017     Uygulamalı Ders   Zorunlu   0   0     4        2          2        0
+GÜNLÜK HAYATTA KİMYA                        KIMY2926           Ders        Seçmeli   3   0     0        3          4        3
+KİMYACILAR İÇİN MATEMATİK                   KIMY2046           Ders        Seçmeli   3   0     0        3          4        3
+KURAMSAL KİMYA                              KIMY2006           Ders        Seçmeli   3   0     0        3          4        3
+KURUM STAJI                                   500              Staj        Zorunlu   0   0     0        0          5        0
+MİNEROLOJİ                                  KIMY2044     Uygulamalı Ders   Seçmeli   2   0     2        3          4        3
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi   Seçmeli   3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi   Seçmeli   2   0     0        2          3        0
+PHYSICAL CHEMISTRY I                        KIMY2096           Ders        Zorunlu   4   0     0        4          5        0
+                                                                                             TOPLAM     44         61
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU        DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ANALİTİK KİMYA LABORATUARI II              KIMY2004-İ    Uygulamalı Ders   Zorunlu   0   0     6        3          4        0
+ANALYTICAL CHEMISTRY II                       219              Ders        Zorunlu   3   0     0        3          5        0
+
+                                                                                                             Sayfa 1/4 24.06.2026 20:36:43
+ANORGANİK KİMYA II                      KIMY3061           Ders        Zorunlu   3   0     0      3           4       0
+BİLGİ TOPLAMA VE DEĞERLENDİRME          KIMY2084           Ders        Seçmeli   2   0     0      2           2       5
+DOĞAL NANOKOMPOZİTLER                   KIMY2123           Ders        Seçmeli   3   0     0      3           4       4
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]    PFOD0008     Formasyon Dersi   Seçmeli   3   0     0      3           4       0
+EKONOMİ                                 KIMY2923           Ders        Seçmeli   2   0     0      2           2       5
+FİZİKSEL KİMYA LABORATUARI II           KIMY2018     Uygulamalı Ders   Zorunlu   0   0     4      2           3       0
+İŞ HUKUKU                               KIMY2924           Ders        Seçmeli   2   0     0      2           2       5
+İŞ SAĞLIĞI VE GÜVENLİĞİ                 KIMY2904           Ders        Seçmeli   2   0     0      2           2       5
+KARİYER PLANLAMA                        ODKP0001           Ders        Seçmeli   1   0     0      1           2       0
+KİMYA TARİHİ                            KIMY2085           Ders        Seçmeli   2   0     0      2           2       5
+KİMYACILAR İÇİN TEKNİK RESİM            KIMY2082     Uygulamalı Ders   Seçmeli   2   2     0      3           4       4
+KİMYADA BİLGİSAYAR UYGULAMALARI         KIMY2045     Uygulamalı Ders   Seçmeli   2   0     2      3           4       4
+ORGANİK LAB.TEKNİĞİ                     KIMY2065           Ders        Seçmeli   3   0     0      3           4       4
+ÖĞRETMENLİK UYGULAMASI [PF]             PFOD0009     Uygulamalı Ders   Seçmeli   1   8     0      5          10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]            PFOD0006     Formasyon Dersi   Seçmeli   3   0     0      3           4       0
+PHYSICAL CHEMISTRY II                   KIMY2099           Ders        Zorunlu   4   0     0      4           6       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]           PFOD0007     Formasyon Dersi   Seçmeli   3   0     0      3           4       0
+SINIF YÖNETİMİ [PF]                     PFOD0005     Formasyon Dersi   Seçmeli   2   0     0      2           3       0
+YENİLENEBİLİR ENERJİ KİMYASI            KIMY2927           Ders        Seçmeli   3   0     0      3           4       4
+                                                                                         TOPLAM   57         79
+
+5. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANALİTİK KİMYADA DENGELER                KIMY3005          Ders        Seçmeli   3   0     0      3          4        6
+ANORGANİK KİMYA LAB.                     KIMY3064    Uygulamalı Ders   Zorunlu   0   0     4      2          3        0
+BİYOKİMYADA TEMEL TEKNİKLER              KIMY3119    Uygulamalı Ders   Seçmeli   2   0     2      3          4        6
+ÇEVRE KİMYASI                            KIMY3007    Uygulamalı Ders   Seçmeli   2   0     2      3          4        6
+ÇÖZÜCÜLER                                KIMY3090          Ders        Seçmeli   3   0     0      3          4        6
+ELEKTROKİMYA I                           KIMY3016    Uygulamalı Ders   Seçmeli   2   0     2      3          4        6
+ENDÜSTRİYEL MİKROBİYOLOJİ                KIMY3051          Ders        Seçmeli   3   0     0      3          4        6
+ENSTRÜMENTAL ANALİZ                      KIMY3102          Ders        Zorunlu   3   0     0      3          5        0
+ENSTRÜMENTAL ANALİZ LAB.                 KIMY3103    Uygulamalı Ders   Zorunlu   0   0     6      3          4        0
+ORGANIC CHEMISTRY I                      KIMY3100          Ders        Zorunlu   4   0     0      4          6        0
+ORGANİK KİMYA LAB. I                    KIMY3101-İ   Uygulamalı Ders   Zorunlu   0   0     6      3          4        0
+YEŞİL VE SÜRDÜRÜLEBİLİR KİMYA            KIMY3017          Ders        Seçmeli   3   0     0      3          4        6
+                                                                                         TOPLAM   36         50
+
+6. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİYOKİMYA I                                101             Ders        Zorunlu   3   0     0      3          5        0
+BİYOKİMYA LAB. I                         KIMY3107    Uygulamalı Ders   Zorunlu   0   0     4      2          3        0
+DOĞADA GERÇEKLEŞEN KİMYA OLAYLARI        KIMY3124          Ders        Seçmeli   3   0     0      3          4        7
+ELEKTROKİMYA II                          KIMY3063    Uygulamalı Ders   Seçmeli   2   0     2      3          4        7
+ENDÜSTRİYEL ANALİZ                       KIMY2010    Uygulamalı Ders   Seçmeli   2   0     2      3          4        7
+ENERGY CONVERSION AND STORAGE SYSTEMS    KIMY3004          Ders        Seçmeli   3   0     0      3          4        7
+ENSTRÜMENTAL ANALİZDE SEÇME KONULAR      KIMY3009          Ders        Seçmeli   3   0     0      3          4        7
+FİZİKSEL KİMYA III                       KIMY3125          Ders        Seçmeli   3   0     0      3          4        7
+KOMPOZİT MALZEMELER                      KIMY3089          Ders        Seçmeli   3   0     0      3          4        7
+KOORDİNASYON KİMYASI                     KIMY3008          Ders        Seçmeli   3   0     0      3          4        7
+ORGANIC CHEMISTRY II                     KIMY3104          Ders        Zorunlu   4   0     0      4          6        0
+ORGANİK KİMYA LAB. II                   KIMY3105-İ   Uygulamalı Ders   Zorunlu   0   0     6      3          4        0
+ORGANİK REAKSİYON MEKANİZMASI            KIMY3025          Ders        Seçmeli   3   0     0      3          4        7
+POLİMER KİMYASI                          KIMY3091          Ders        Seçmeli   3   0     0      3          4        7
+TOKSİKOLOJİ VE HİJYEN                    KIMY3031          Ders        Seçmeli   3   0     0      3          4        7
+YEŞİL KİMYAYA FİZİKOKİMYASAL YAKLAŞIM    KIMY3006          Ders        Seçmeli   3   0     0      3          4        7
+                                                                                         TOPLAM   48         66
+
+7. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BESİN KİMYASI I                         KIMY4029     Uygulamalı Ders   Seçmeli   2   0     2      3          4        9
+BİTİRME PROJESİ I                       KIMY4080İ    Uygulamalı Ders   Zorunlu   0   4     0      2          9        0
+BİYOKİMYA II                               206             Ders        Zorunlu   2   0     0      2          3        0
+BİYOKİMYA LAB. II                       KIMY4110     Uygulamalı Ders   Zorunlu   0   0     2      1          2        0
+BİYOKİMYADA SEÇME KONULAR I             KIMY4083           Ders        Seçmeli   3   0     0      3          4        9
+COLLOID CHEMISTRY                       KIMY4059     Uygulamalı Ders   Seçmeli   2   0     2      3          4        8
+INORGANIC INDUSTRIAL CHEMISTRY          KIMY4074           Ders        Seçmeli   3   0     0      3          4        8
+KLİNİK KİMYASI                          KIMY4036     Uygulamalı Ders   Seçmeli   2   0     2      3          4        9
+KOZMETİK KİMYA                          KIMY4026           Ders        Seçmeli   3   0     0      3          4        9
+NANOCHEMİSTRY                           KIMY4077           Ders        Seçmeli   3   0     0      3          4        8
+ORGANİK BOYAR MADDELER                  KIMY4019           Ders        Seçmeli   3   0     0      3          4        9
+PESTİSİDLER                             KIMY4042           Ders        Seçmeli   3   0     0      3          4        9
+SERAMİK KİMYASI                         KIMY4078           Ders        Seçmeli   3   0     0      3          4        9
+SUPRAMOLEKÜLLER                         KIMY4068           Ders        Seçmeli   3   0     0      3          4        9
+TEKSTİL KİMYASI I                       KIMY4032     Uygulamalı Ders   Seçmeli   2   0     2      3          4        9
+WATER AND İTS TECHNOLOGY                KIMY4054     Uygulamalı Ders   Seçmeli   2   0     2      3          4        8
+                                                                                         TOPLAM   44         66
+
+                                                                                                       Sayfa 2/4 24.06.2026 20:36:43
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+ADLİ KİMYA                                  KIMY4088           Ders        Seçmeli   3       0          0    3         4        12
+BESİN KİMYASI II                            KIMY4030     Uygulamalı Ders   Seçmeli   2       0          2    3         4        12
+BİTİRME PROJESİ II                          KIMY4081İ    Uygulamalı Ders   Zorunlu   0       4          0    2         9         0
+BİTKİ KİMYASI                               KIMY4067           Ders        Seçmeli   3       0          0    3         4        12
+BİYOKİMYADA SEÇME KONULAR II                KIMY4066           Ders        Seçmeli   3       0          0    3         5        11
+BİYOTEKNOLOJİ                               KIMY4058           Ders        Seçmeli   3       0          0    3         4        12
+CONDUCTIVE POLYMERS AND SMART MATERIALS     KIMY4085           Ders        Seçmeli   3       0          0    3         4        10
+ENZİM KİMYASI                               KIMY4120           Ders        Seçmeli   3       0          0    3         4        12
+İLAÇ AKTİF MADDELER                         KIMY4020           Ders        Seçmeli   3       0          0    3         4        12
+ORGANIC ANALYSIS                            KIMY4082           Ders        Seçmeli   3       0          0    3         4        10
+ORGANIC INDUSTRIAL CHEMISTRY                KIMY4076           Ders        Seçmeli   3       0          0    3         4        10
+ORGANİK KİMYA III                           KIMY4087           Ders        Zorunlu   3       0          0    3         4         0
+POLİMER KİMYADA SEÇME KONULAR               KIMY4086           Ders        Seçmeli   3       0          0    3         4        12
+SELECTIVE TOPICS IN PHYSICAL CHEMISTRY      KIMY4055     Uygulamalı Ders   Seçmeli   2       0          2    3         4        10
+SURFACE ANALYSİS TECHNİQUES                 KIMY4079           Ders        Seçmeli   3       0          0    3         4        10
+TEKSTİL BOYAMA TEKNOLOJİSİ                  KIMY4034     Uygulamalı Ders   Seçmeli   2       0          2    3         4        12
+TEKSTİL KİMYASI II                          KIMY4033           Ders        Seçmeli   3       0          0    3         4        12
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0    3         5        11
+                                                                                                  TOPLAM    53         79
+
+                                                                                         GENEL TOPLAM       332        469
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Değişim Programı Dönemsel Maksimum AKTS: 44
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 44
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Değişim Programı Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                                 Sayfa 3/4 24.06.2026 20:36:43
+        İMZA
+
+
+
+
+Sayfa 4/4 24.06.2026 20:36:43
+

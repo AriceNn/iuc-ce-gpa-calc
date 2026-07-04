@@ -1,0 +1,218 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : JEOFİZİK MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001         Ortak Ders       Zorunlu   2   0     0        2          2        0
+BEDEN EĞİTİMİ I                             ODBE0001            Ders          Seçmeli   1   0     0        0          1        1
+FİZİK I                                     JFMU1900      Uygulamalı Ders     Zorunlu   3   0     2        4          6        0
+GENERAL CHEMISTRY                           JFMU1923            Ders          Zorunlu   3   0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001         Ortak Ders       Seçmeli   1   0     0        0          1        1
+JEOFİZİK MÜHENDİSLİĞİNE GİRİŞ               JFMU1925            Ders          Zorunlu   3   0     0        3          5        0
+MATHEMATICS I                               JFMU1931      Uygulamalı Ders     Zorunlu   4   2     0        5          6        0
+TECHNICAL ENGLISH I                         JFMU1924            Ders          Zorunlu   2   0     0        2          4        0
+TÜRK DİLİ I                                 ODTD0001         Ortak Ders       Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     25         35
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+BEDEN EĞİTİMİ II                            ODBE0002           Ders           Seçmeli   1   0     0        0          1        2
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                            JFMU1929      Uygulamalı Ders     Zorunlu   2   0     2        3          4        0
+GİRİŞ
+FİZİK II                                    JFMU1901      Uygulamalı Ders     Zorunlu   3   0     2        4          6        0
+GENERAL GEOLOGY                             JFMU1927      Uygulamalı Ders     Zorunlu   3   2     0        4          5        0
+GÜZEL SANATLAR II                           ODGS0002         Ortak Ders       Seçmeli   1   0     0        0          1        2
+MATHEMATICS II                              JFMU1926            Ders          Zorunlu   4   2     0        5          6        0
+TECHNICAL ENGLISH II                        JFMU1930            Ders          Zorunlu   2   0     0        2          4        0
+TÜRK DİLİ II                                ODTD0002         Ortak Ders       Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     26         35
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+DESIGN IN EARTH SCIENCE                      JFMU2927     Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+ENGINEERING MATHEMATICS                      JFMU2925     Uygulamalı Ders     Zorunlu   2   2     0        3          5        0
+JEOFİZİKTE POTANSİYEL TEORİ                JFMU2924İNG.   Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+JEOFİZİKTE VERİ İŞLEM                        JFMU2926     Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+MİNEROLOJİ VE PETROGRAFİ                     JFMU2929     Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+STATISTICS AND PROBABILITY                   JFMU2928     Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+YERBİLİMLERİNDE FORTRAN UYGULAMA             JFMU2931     Uygulamalı Ders     Seçmeli   2   0     2        3          5        3
+YERBİLİMLERİNDE MATLAB                       JFMU2930     Uygulamalı Ders     Seçmeli   2   0     2        3          5        3
+                                                                                                TOPLAM    21,5        35
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+AFET KÜLTÜRÜ                                JFMU2941            Ders          Seçmeli   2   0     0        2          2        4
+AFET YÖNETİMİ                               JFMU2950            Ders          Seçmeli   2   0     0        2          2        0
+BİLİM FELSEFESİ VE TARİHİ                   JFMU2939            Ders          Seçmeli   2   0     0        2          2        4
+BİLİMSEL YAZIM KURALLARI VE ETİK            JFMU2937      Uygulamalı Ders     Zorunlu   1   2     0        2          3        0
+DIFFERANTIAL EQUATIONS                      JFMU2935      Uygulamalı Ders     Zorunlu   2   2     0        3          5        0
+ELASTİK DALGA YAYINIMI                      JFMU2933      Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0
+JEODİNAMİK                                  JFMU2944      Uygulamalı Ders     Seçmeli   2   1     0       2.5         4        5
+
+                                                                                                                Sayfa 1/3 24.06.2026 20:35:56
+JEOFİZİK VE TARİHSEL GELİŞİMİ             JFMU2940            Ders        Seçmeli   2   0     0       2         2        4
+JEOFİZİKTE ELEKTROMANYETİK ALAN           JFMU2934      Uygulamalı Ders   Zorunlu   2   1     0      2.5        4        0
+KARİYER PLANLAMA                          ODKP0001            Ders        Seçmeli   1   0     0       1         2        0
+ÖLÇME BİLGİSİ                             JFMU2938      Uygulamalı Ders   Zorunlu   1   2     0       2         4        0
+PALEOİKLİM VE ATMOSFER FİZİĞİ             JFMU2949      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        5
+ŞEHİR VE KÜLTÜR-İSTANBUL                  JFMU2942            Ders        Seçmeli   2   0     0       2         2        4
+YAPISAL JEOLOJİ                           JFMU2936      Uygulamalı Ders   Zorunlu   2   1     0      2.5        4        0
+YERMAĞNETİZMASI                           JFMU2943      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        5
+                                                                                            TOPLAM   33         48
+
+5. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU        DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ELEKTRİK PROSPEKSİYON                    JFMU3941-ING   Uygulamalı Ders   Zorunlu   3   2     0       4         6        0
+ENGİNEERİNG GEOLOGY                        JFMU3926     Uygulamalı Ders   Zorunlu   2   1     0      2.5        5        0
+GRAVİMETRİ                                 JFMU3928     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        6
+GRAVİTE PROSPEKSİYON                       JFMU3925     Uygulamalı Ders   Zorunlu   3   2     0       4         6        0
+JEOTERMİK                                  JFMU3932     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        7
+PALEOMANYETİZMA                            JFMU3943     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        6
+RADYOAKTİF YÖNTEMLER                       JFMU3927     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        6
+SİSMOLOJİ                               JFMU3942-İNG.         Ders        Zorunlu   3   0     0       3         5        0
+SONDAJ TEKNİĞİ                             JFMU3931     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        7
+STRATİGRAFİ İLKELERİ                       JFMU3930     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        7
+TÜRKİYE JEOLOJİSİ                          JFMU3929     Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        7
+                                                                                            TOPLAM   31         50
+
+6. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU        DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+APPLIED SEISMOLOGY                        JFMU3940      Uygulamalı Ders   Zorunlu   1   2     0       2         3        0
+ÇEVRE MANYETİZMASI                        JFMU3939      Uygulamalı Ders   Seçmeli   2   2     0       3         4        9
+ELEKTROMANYETİK PROSPEKSİYON              JFMU3945      Uygulamalı Ders   Zorunlu   3   2     0       4         4        0
+İŞ HUKUKU                                 JFMU3935            Ders        Seçmeli   2   0     0       2         2        8
+İŞ SAĞLIĞI VE GÜVENLİĞİ                   JFMU3904            Ders        Seçmeli   2   0     0       2         2        8
+KAMP STAJI                                JFMU2946            Staj        Zorunlu   0   0     0       0         2        0
+KURUM STAJI                               JFMU3947            Staj        Zorunlu   0   0     0       0         3        0
+MANYETİK PROSPEKSİYON                     JFMU3944      Uygulamalı Ders   Zorunlu   3   2     0       4         4        0
+MÜHENDİSLİK EKONOMİSİ                     JFMU3937            Ders        Seçmeli   2   0     0       2         2        8
+SAYISAL ANALİZ                            JFMU3946      Uygulamalı Ders   Seçmeli   2   2     0       3         4        9
+SİSMİK PROSPEKSİYON                      JFMU3949İNG    Uygulamalı Ders   Zorunlu   3   2     0       4         5        0
+SİSMİK PROSPEKSİYON                     JFMU3016TÜRK.   Uygulamalı Ders   Zorunlu   2   2     0       3         6        0
+ZEMİN MEKANİĞİ                            JFMU3934      Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+                                                                                            TOPLAM   31,5       44
+
+7. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU        DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ACADEMIC READING                          JFMU4059      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        11
+ARTIFICIAL INTELLIGENCE IN GEOPHYSICS     JFMU4071            Ders        Seçmeli   2   1     0      2.5        4        11
+BİTİRME PROJESİ I                         JFMU4051      Uygulamalı Ders   Zorunlu   0   4     0       2         7         0
+DENİZ JEOFİZİĞİ                             100         Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+DENİZ JEOFİZİĞİNE GİRİŞ                   JFMU3042            Ders        Seçmeli   2   1     0      2.5        4        10
+JEOFİZİK SEMİNERİ                         JFMU4050      Uygulamalı Ders   Zorunlu   0   3     0      1.5        3         0
+JEOFİZİKTE MODELLEME                      JFMU4934      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+JEOTERMAL ARAMA JEOFİZİĞİ                 JFMU4058      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+MADEN JEOLOJİSİ VE JEOFİZİĞİ              JFMU4054      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+MICROZONATION                             JFMU4060      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        11
+SİSMİK VERİ İŞLEM                         JFMU4057      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+SİSMOTEKTONİK                             JFMU4053      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+UZAKTAN ALGILAMA VE CBS                   JFMU4052      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+WELL LOGGING                              JFMU4049      Uygulamalı Ders   Zorunlu   2   1     0      2.5        4         0
+YERALTI SUYU ARAMA JEOFİZİĞİ              JFMU4055      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10
+                                                                                            TOPLAM   36         62
+
+8. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU        DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ACADEMIC WRITING                          JFMU4068      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        14
+BİTİRME PROJESİ II                        JFMU4048      Uygulamalı Ders   Zorunlu   0   4     0       2         5         0
+ÇEVRE VE MÜHENDİSLİK JEOFİZİĞİ            JFMU9090      Uygulamalı Ders   Seçmeli   2   2     0       3         6        13
+GEOPHYSICAL IMAGING IN ARCHEOLOGY         JFMU4070      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        14
+GEORADAR                                  JFMU4069      Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        14
+HİDRAKARBON ARAMA JEOFİZİĞİ               JFMU4065      Uygulamalı Ders   Seçmeli   2   1     0      2.5        5        12
+HİDROGRAFİ VE OŞİNOGRAFİ                  JFMU4063      Uygulamalı Ders   Seçmeli   2   1     0      2.5        5        12
+KARMAŞIK MÜHENDİSLİK TASARIMI             MUHORT01      Uygulamalı Ders   Zorunlu   0   2     0       1         2         0
+MÜHENDİSLİK SİSMOLOJİSİ                   JFMU1931      Uygulamalı Ders   Seçmeli   2   2     0       3         6        13
+SİSMİK STRATİGRAFİ                        JFMU4064      Uygulamalı Ders   Seçmeli   2   1     0      2.5        5        12
+UYGULAMALI GİRİŞİMCİLİK                   JFMU4067      Uygulamalı Ders   Seçmeli   2   2     0       3         6        13
+YAPILARDA JEOFİZİK UYGULAMALAR            JFMU4066      Uygulamalı Ders   Seçmeli   2   1     0      2.5        5        12
+YERFİZİĞİ                                 JFMU4062            Ders        Zorunlu   2   0     0       2         4         0
+
+                                                                                                          Sayfa 2/3 24.06.2026 20:35:56
+                                                                               TOPLAM   31,5     61
+
+                                                                      GENEL TOPLAM      235,5    370
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+       -      1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+       -      14. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+       -      10. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+1      1      Dönemsel Seçmeli Ders Sayısı: 10
+1      1      Dönemsel Maksimum AKTS: 30
+1      1      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1      1      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1      2      Dönemsel Seçmeli Ders Sayısı: 10
+1      2      Dönemsel Maksimum AKTS: 30
+1      2      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1      2      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      3      Dönemsel Seçmeli Ders Sayısı: 10
+2      3      Dönemsel Maksimum AKTS: 30
+2      3      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2      3      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Dönemsel Seçmeli Ders Sayısı: 10
+2      4      Dönemsel Maksimum AKTS: 30
+2      4      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2      4      Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3      5      Dönemsel Seçmeli Ders Sayısı: 10
+3      5      Dönemsel Maksimum AKTS: 30
+3      5      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3      5      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3      6      Dönemsel Seçmeli Ders Sayısı: 10
+3      6      Dönemsel Maksimum AKTS: 30
+3      6      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3      6      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4      7      Dönemsel Seçmeli Ders Sayısı: 10
+4      7      Dönemsel Maksimum AKTS: 44
+4      7      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4      7      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4      8      Dönemsel Seçmeli Ders Sayısı: 10
+4      8      Mezuniyet için Minumum AKTS: 240
+4      8      Dönemsel Maksimum AKTS: 44
+4      8      Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4      8      Dikey Geçiş Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                      İMZA
+
+
+
+
+                                                                                           Sayfa 3/3 24.06.2026 20:35:56
+

@@ -1,0 +1,303 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                                ORMAN FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                  Tarih :         24.06.2026
+Diploma Program Adı       : ORMAN MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 ORMU0001      Hazirlik Dersi      Zorunlu    0   0     0        0          0        0
+                                                                                                 TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+COMMUNICATION SKILLS                        ODCOS001        Ortak Ders        Seçmeli    2   0     0        2          2        2
+FUNDAMENTALS OF ARTIFICIAL INTELLIGENCE     ODFAI001        Ortak Ders        Seçmeli    2   0     0        2          2        2
+GENEL BOTANİK                               ORFA2020           Ders           Zorunlu    2   2     0        3          5        0
+GENERAL CHEMISTRY                           ORFA2005           Ders           Zorunlu    2   2     0        3          5        0
+GENERAL PHYSICS I                           ORFA2003           Ders           Zorunlu    2   2     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli    1   0     0        1          1        1
+MATHEMATICS I                               ORFA2001           Ders           Zorunlu    2   2     0        3          5        0
+ORMAN MÜHENDİSLİĞİNE GİRİŞ                  ORMU1162           Ders           Zorunlu    1   0     0        1          1        0
+TEKNİK RESİM                                ORMU2006           Ders           Zorunlu    1   2     0        2          3        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            AİYÖ0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         TDYÖ0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+                                                                                                 TOPLAM     28         36
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+BİLGİSAYAR DESTEKLİ TASARIM                 ORMU2104           Ders           Zorunlu    1   2     0        2          2        0
+DIFFERENTIAL EQUATIONS                      ORFA2006           Ders           Seçmeli    3   0     0        3          5        3
+GENERAL PHYSICS II                          ORFA2004           Ders           Zorunlu    2   2     0        3          4        0
+GEOLOGY                                     ORMU1176           Ders           Zorunlu    2   0     0        2          3        0
+GEOMETRY                                    ORFA2008           Ders           Seçmeli    3   0     0        3          5        3
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli    1   0     0        1          1        4
+İKLİM DEĞİŞİKLİĞİ VE ORMANLAR               ORMU4130           Ders           Seçmeli    2   0     0        2          2        5
+LINEAR ALGEBRA                              ORFA2007           Ders           Seçmeli    3   0     0        3          5        3
+MATHEMATICS II                              ORFA2002           Ders           Zorunlu    2   2     0        3          5        0
+METEOROLOGY AND CLİMATOLOGY                 ORMU1163           Ders           Zorunlu    1   1     0       1.5         2        0
+ORGANIC CHEMISTRY                           ORMU1178           Ders           Seçmeli    3   0     0        3          5        3
+ORMANCILIK TERMİNOLOJİSİ                    ORMU1161           Ders           Seçmeli    2   0     0        2          2        5
+TEMEL BİLGİ TEKNOLOJİSİ KULLANIMI           ORMU1058           Ders           Seçmeli    2   0     0        2          2        5
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            AİYÖ0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        TDYÖ0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+ZOOLOJİ                                     ORMU1153           Ders           Zorunlu    2   0     0        2          2        0
+                                                                                                 TOPLAM    40,5        53
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ACCOUNTING                                   ORFA2015          Ders           Seçmeli    2   0     0        2          3        6
+AĞAÇ FİZYOLOJİSİ                             ORMU2040          Ders           Zorunlu    2   0     0        2          3        0
+BİLGİSAYAR YAZILIM UYGULAMALARI              ORMU4057          Ders           Zorunlu    1   1     0       1.5         2        0
+DOĞA FELSEFESİ                               ORFA1016          Ders           Seçmeli    2   0     0        2          3        7
+ECONOMICS                                    ORMU2178          Ders           Zorunlu    2   0     0        2          2        0
+GENEL EKOLOJİ                                ORMU2096          Ders           Seçmeli    2   0     0        2          3        7
+GENERAL ECOLOGY                              ORFA2010          Ders           Seçmeli    2   0     0        2          3        6
+GYMNOSPERMAE                               ENG-ORMU2066        Ders           Zorunlu    2   2     0        3          3        0
+İSTATİSTİK YÖNTEMLER                         ORMU1054          Ders           Zorunlu    2   2     0        3          5        0
+İŞ SAĞLIĞI VE GÜVENLİĞİ I                    ORFA1012          Ders           Zorunlu    1   0     0        1          1        0
+KAYNAK TARAMA VE RAPOR YAZMA                 ORMU2158          Ders           Seçmeli    2   0     0        2          3        7
+
+                                                                                                                 Sayfa 1/4 24.06.2026 20:37:41
+ORMAN EKOSİSTEMLERİ BİLGİSİ               ORMU2097      Ders      Seçmeli   2   0     0       2         3        7
+ORMAN ÜRÜNLERİ KİMYASI                    ORMU2159      Ders      Seçmeli   2   0     0       2         3        7
+ORMANCILIK KÜLTÜRÜ                        ORMU2098      Ders      Seçmeli   2   0     0       2         3        7
+ORMANCILIK TARİHİ                         ORMU2012      Ders      Seçmeli   2   0     0       2         3        7
+ORMANCILIKTA İNŞAAT BİLGİSİ               ORMU2007      Ders      Seçmeli   2   0     0       2         3        7
+ORMANİÇİ SU ÜRÜNLERİ                      ORMU3049      Ders      Seçmeli   2   0     0       2         3        7
+PUBLIC RELATIONS                          ORMU2182      Ders      Seçmeli   2   0     0       2         3        6
+SOIL SCIENCE                              ORMU2177      Ders      Zorunlu   2   1     0      2.5        5        0
+YABAN HAYATI BİLGİSİ                      ORMU3051      Ders      Zorunlu   2   0     0       2         3        0
+                                                                                    TOPLAM   41         60
+
+4. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ANGIOSPERMAE                              ORMU2067      Ders      Zorunlu   2   2     0       3         4        0
+AVCILIK VE AVLAK YÖNETİMİ                 ORMU2153      Ders      Seçmeli   2   0     0       2         3        9
+BİTKİ KORUMA                              ORMU2181      Ders      Seçmeli   2   0     0       2         3        9
+BİTKİSEL BİYOÇEŞİTLİLİK                   ORMU2103      Ders      Seçmeli   2   0     0       2         3        9
+DOĞA FOTOĞRAFÇILIĞI                       ORFA1006      Ders      Seçmeli   2   0     0       2         3        9
+EKOFİZYOLOJİ                              ORMU2105      Ders      Seçmeli   2   0     0       2         3        9
+FİTOPATOLOJİ                              ORMU2047      Ders      Zorunlu   2   0     0       2         2        0
+FOREST ECOLOGY                            ORMU2179      Ders      Zorunlu   2   1     0      2.5        4        0
+GENEL HUKUK ESASLARI                      ORMU2099      Ders      Zorunlu   2   0     0       2         2        0
+INTERNATIONAL ENVIRONMENTAL AND FOREST
+                                          ORMU2175      Ders      Seçmeli   2   0     0       2         3        8
+LAW
+İŞ SAĞLIĞI VE GÜVENLİĞİ II                ORFA1013      Ders      Zorunlu   1   0     0       1         1        0
+KARİYER PLANLAMA                          ODKP0101      Ders      Seçmeli   1   0     0       1         2        0
+MÜHENDİSLİK MEKANİĞİ                      ORMU2016      Ders      Seçmeli   2   0     0       2         3        9
+ORMAN ENTOMOLOJİSİ                        ORMU2048      Ders      Zorunlu   2   1     0      2.5        3        0
+ORMANCILIK UYGULAMALARININ BİLGİSAYAR
+                                          ORMU3149      Ders      Seçmeli   2   0     0       2         3        9
+ORTAMINDA PROJELENDİRİLMESİ
+OTSU BİTKİLER                             ORMU3156      Ders      Seçmeli   2   0     0       2         3        9
+ÖLÇME BİLGİSİ                             ORMU2034      Ders      Zorunlu   2   2     0       3         4        0
+STAJ I                                    ORMU2100      Staj      Zorunlu   0   0     0       0         4        0
+SULAMA SİSTEMİ TASARIMI                   ORMU4025      Ders      Seçmeli   2   0     0       2         3        9
+TREE RINGS AND CLIMATE                    ORFA2009      Ders      Seçmeli   2   0     0       2         3        8
+                                                                                    TOPLAM   39         59
+
+5. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+AĞAÇ MALZEME TEKNOLOJİSİ                  ORMU3070      Ders      Seçmeli   2   0     0       2         3        12
+BİTKİ GENETİĞİ VE ISLAHI                  ORMU4008      Ders      Seçmeli   2   0     0       2         3        12
+COĞRAFİ BİLGİ SİSTEMLERİ                  ORMU4032      Ders      Zorunlu   1   2     0       2         3         0
+DENDROMETRİ                               ORMU3137      Ders      Zorunlu   1   2     0       2         3         0
+EKOLOJİK RESTORASYONUN TEMELLERİ          ORFA1014      Ders      Seçmeli   2   0     0       2         3        12
+FOTO YORUMLAMA VE UZAKTAN ALGILAMA        ORMU3030      Ders      Zorunlu   2   2     0       3         3         0
+FUNDAMENTALS OF ECOLOGICAL RESTORATION    ORMU3181      Ders      Seçmeli   2   0     0       2         3        10
+HERKES İÇİN TASARIM                       ORFA1011      Ders      Seçmeli   2   0     0       2         3        11
+KAVAK VE HIZLI GELİŞEN TÜRLER             ORMU4045      Ders      Seçmeli   2   0     0       2         3        12
+MESLEK ETİĞİ                              ORMU3154      Ders      Zorunlu   1   0     0       1         1         0
+NON - DESTRUCTIVE EVALUATION OF WOOD      ORFA2012      Ders      Seçmeli   2   0     0       2         3        10
+NON - WOOD FOREST PRODUCTS INDUSTRY       ORFA2019      Ders      Seçmeli   2   0     0       2         3        10
+ODUN DIŞI ORMAN ÜRÜNLERİ ENDÜSTRİSİ       ORFA1020      Ders      Seçmeli   2   0     0       2         3        12
+ORMAN ÜRÜNLERİ ENERJİ İLİŞKİLERİ          ORMU3112      Ders      Seçmeli   2   0     0       2         3        11
+ORMAN YOLLARI                             ORMU3017      Ders      Zorunlu   2   2     0       3         3         0
+ORMANCILIK HUKUKU                         ORMU4144      Ders      Zorunlu   2   0     0       2         2         0
+ORMANCILIKTA İHALE ESASLARI               ORMU3115      Ders      Seçmeli   2   0     0       2         3        11
+ORMANCILIKTA SANAT YAPILARI VE TASARIMI   ORMU3110      Ders      Seçmeli   2   0     0       2         3        11
+ORMANDA DOĞA KORUMANIN BİYOLOJİK
+                                          ORMU3107      Ders      Seçmeli   2   0     0       2         3        12
+TEMELLERİ
+POPLAR AND FAST GROWING SPECIES           ORMU3171      Ders      Seçmeli   2   0     0       2         3        10
+SİLVİKÜLTÜRÜN BİYOLOJİK TEMELLERİ         ORMU3136      Ders      Zorunlu   2   1     0      2.5        3         0
+SOIL CONSERVATION                         ORMU3911      Ders      Zorunlu   2   0     0       2         3         0
+TİCARET HUKUKU                            ORFA1019      Ders      Seçmeli   2   0     0       2         3        11
+                                                                                    TOPLAM   47,5       66
+
+6. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+BİTKİ BESLENMESİ                          ORMU4039      Ders      Seçmeli   2   0     0       2         2        14
+BİTKİ SOSYOLOJİSİ                         ORMU2106      Ders      Seçmeli   2   0     0       2         2        14
+ENVIRONMENTAL PROBLEMS                    ORMU3176      Ders      Seçmeli   2   0     0       2         2        13
+HARİTA BİLGİSİ                            ORMU2101      Ders      Seçmeli   2   0     0       2         2        15
+İSTATİSTİK UYGULAMALARI                   ORMU3111      Ders      Seçmeli   2   0     0       2         2        15
+KENTSEL ARBORİKÜLTÜR                      ORFA1015      Ders      Seçmeli   2   0     0       2         3        14
+MEKANSAL VERİ ANALİZİ VE MODELLEME        ORMU3155      Ders      Seçmeli   2   0     0       2         2        15
+MESLEK HUKUKU                             ORMU3114      Ders      Seçmeli   2   0     0       2         2        14
+NATURE CONSERVATION AND PROTECTED AREAS   ORMU3177      Ders      Seçmeli   2   0     0       2         2        13
+ODUN DIŞI ORMAN ÜRÜNLERİ BİTKİ TANIMI     ORMU2102      Ders      Seçmeli   2   0     0       2         2        14
+                                                                                                  Sayfa 2/4 24.06.2026 20:37:41
+ORMAN ALTI ODUNSU BİTKİLER                  ORMU3113           Ders     Seçmeli   2       0          0     2         2        14
+ORMAN HASILAT BİLGİSİ                       ORMU3036           Ders     Zorunlu   2       2          0     3         3         0
+ORMAN TRANSPORT TEKNİĞİ                     ORMU3138           Ders     Zorunlu   1       2          0     2         3         0
+ORMAN ÜRÜNLERİNDEN FAYDALANMA               ORMU3069           Ders     Zorunlu   2       0          0     2         2         0
+ORMANCILIK POLİTİKASI                       ORMU3001           Ders     Zorunlu   2       0          0     2         2         0
+ORMANCILIKTA MODELLEME                      ORMU4128           Ders     Seçmeli   2       0          0     2         2        15
+PROJE YÖNETİMİ                              ORMU4061           Ders     Zorunlu   1       2          0     2         3         0
+SEL VE ÇIĞ KONTROLU                         ORMU3005           Ders     Zorunlu   1       2          0     2         3         0
+SİLVİKÜLTÜR TEKNİĞİ                         ORMU3073           Ders     Zorunlu   2       2          0     3         4         0
+STAJ II                                     ORMU3147           Staj     Zorunlu   0       0          0     0         4         0
+SÜS BİTKİLERİ KULLANIMI                     ORMU3143           Ders     Seçmeli   2       0          0     2         2        14
+YABAN HAYVANLARI ÜRETİM TEKNİKLERİ          ORMU4052           Ders     Seçmeli   2       0          0     2         2        14
+YABAN HAYVANLARI YEM BİTKİLERİ              ORMU4029           Ders     Seçmeli   2       0          0     2         2        14
+                                                                                               TOPLAM     46         55
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ    TİP      T       U          L    TK        AKTS     GRUP
+AÇIKHAVA REKREASYONU                        ORMU4014           Ders     Seçmeli   2       0          0     2         3        19
+AV VE YABAN HAYATI HUKUKU                   ORMU4010           Ders     Seçmeli   2       0          0     2         3        19
+BIOCOMPOSITES                               ORFA2013           Ders     Seçmeli   2       0          0     2         3        16
+ÇEVRE VE SU HUKUKU                          ORMU4120           Ders     Seçmeli   2       0          0     2         3        19
+FOTOGRAMETRİ                                ORMU3109           Ders     Seçmeli   2       0          0     2         3        18
+FOUNDATIONS OF FOREST PLANNING              ORMU4167           Ders     Zorunlu   2       0          0     2         4         0
+KENT ORMANCILIĞI                            ORMU4121           Ders     Seçmeli   2       0          0     2         3        17
+MÜHENDİSLİK TASARIMI                        ORFA1009           Ders     Zorunlu   0       4          0     2         5         0
+ODUN DIŞI ORMAN ÜRÜNLERİ EKONOMİSİ          ORMU4127           Ders     Seçmeli   2       0          0     2         3        19
+ORMAN KAYNAKLARI ENVANTERİ                  ORMU4023           Ders     Seçmeli   2       0          0     2         3        17
+ORMAN KORUMA                                ORMU4050           Ders     Zorunlu   2       0          0     2         2         0
+ORMANCILIK İŞ BİLGİSİ                       ORMU4068           Ders     Seçmeli   2       0          0     2         3        17
+ORMANCILIK İŞLETME EKONOMİSİ                ORMU4059           Ders     Zorunlu   2       1          0    2.5        4         0
+ORMANCILIK YÖNETİM BİLGİSİ                  ORMU4011           Ders     Zorunlu   2       0          0     2         3         0
+ORMANCILIKTA YÖNEYLEM ARAŞTIRMASI           ORMU4022           Ders     Seçmeli   2       0          0     2         3        18
+PARK-BAHÇE VE PEYZAJ MİMARİSİ               ORMU4071           Ders     Seçmeli   2       0          0     2         3        17
+SAYISAL ARAZİ MODELLERİ                     ORMU4033           Ders     Seçmeli   2       0          0     2         3        18
+SOSYAL ORMANCILIK                           ORMU4161           Ders     Seçmeli   2       0          0     2         3        19
+URBAN FORESTRY                              ORMU4162           Ders     Seçmeli   2       0          0     2         3        16
+VOCATIONAL ENGLISH I                        ORMU2173           Ders     Seçmeli   2       0          0     2         3        16
+WOOD CONSERVATION                           ORFA2014           Ders     Seçmeli   2       0          0     2         3        16
+YABAN HAYATI ENVANTERİ                      ORMU4122           Ders     Seçmeli   2       0          0     2         3        17
+                                                                                               TOPLAM    44,5        69
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ    TİP      T       U          L    TK        AKTS     GRUP
+AR-GE VE İNOVASYON                          ORFA1008           Ders     Seçmeli   1       1          0    1.5        5        22
+BİLİMSEL VE TEKNİK GEZİ                     ORMU4123           Ders     Zorunlu   0       0          0     0         2         0
+BİYOTEKNİK YAPILAR VE TASARIMI              ORMU4021           Ders     Seçmeli   2       0          0     2         3        21
+ÇEVRE SORUNLARI                             ORMU4077           Ders     Seçmeli   2       0          0     2         3        21
+DECISION MAKING TECHNIQUES                  ORFA2011           Ders     Seçmeli   2       0          0     2         3        20
+FİDANLIK VE AĞAÇLANDIRMA TEKNİĞİ            ORMU4044           Ders     Zorunlu   3       2          0     4         5         0
+FOREST PLANNING                             ORMU4170           Ders     Zorunlu   2       2          0     3         3         0
+HAVZA ANALİZİ VE DEĞERLENDİRME              ORMU4028           Ders     Seçmeli   2       0          0     2         3        21
+KURAK BÖLGE ORMANCILIĞI                     ORMU4125           Ders     Seçmeli   2       0          0     2         3        21
+MESLEKİ UYGULAMA VE BİTİRME ÖDEVİ           ORFA1010           Ders     Zorunlu   0       2          0     1         3         0
+ORMAN İŞLETME VE İDARE HUKUKU               ORMU4124           Ders     Seçmeli   2       0          0     2         3        21
+ORMAN KAYNAKLARI EKONOMİSİ                  ORMU4062           Ders     Seçmeli   2       0          0     2         3        21
+ORMAN SUÇLARI                               ORMU4004           Ders     Seçmeli   2       0          0     2         3        21
+ORMANCILIKTA DEĞER BELİRLEME                ORMU4119           Ders     Seçmeli   2       0          0     2         3        21
+PAZARLAMA                                   ORMU3060           Ders     Zorunlu   2       0          0     2         2         0
+RANGE MANAGEMENT                            ORMU4168           Ders     Zorunlu   2       0          0     2         2         0
+UNDERSTORY PLANTS                           ORMU3175           Ders     Seçmeli   2       0          0     2         3        20
+UYGULAMALI GİRİŞİMCİLİK                     ORFA1007           Ders     Seçmeli   1       1          0    1.5        5        22
+VOCATIONAL ENGLISH II                       ORMU4165           Ders     Seçmeli   2       0          0     2         3        20
+WATERSHED MANAGEMENT                        ORMU4169           Ders     Zorunlu   2       0          0     2         2         0
+                                                                                               TOPLAM     39         62
+
+                                                                                      GENEL TOPLAM       325,5       460
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+
+                                                                                                               Sayfa 3/4 24.06.2026 20:37:41
+    -   16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   17. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   18. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   19. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   20. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   21. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   22. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+1   1   Dönemsel Seçmeli Ders Sayısı: 2
+1   1   Dönemsel Maksimum AKTS: 30
+1   1   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+1   1   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+1   1   Değişim Programı Dönemsel Maksimum AKTS: 30
+1   2   Dönemsel Seçmeli Ders Sayısı: 3
+1   2   Dönemsel Maksimum AKTS: 30
+1   2   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+1   2   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+1   2   Değişim Programı Dönemsel Maksimum AKTS: 30
+2   3   Dönemsel Seçmeli Ders Sayısı: 2
+2   3   Dönemsel Maksimum AKTS: 30
+2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+2   3   Değişim Programı Dönemsel Maksimum AKTS: 30
+2   4   Dönemsel Seçmeli Ders Sayısı: 2
+2   4   Dönemsel Maksimum AKTS: 30
+2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+2   4   Değişim Programı Dönemsel Maksimum AKTS: 30
+2   4   Zorunlu Staj Var Mı: 1
+2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3   5   Dönemsel Seçmeli Ders Sayısı: 3
+3   5   Dönemsel Maksimum AKTS: 30
+3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+3   5   Değişim Programı Dönemsel Maksimum AKTS: 30
+3   6   Dönemsel Seçmeli Ders Sayısı: 3
+3   6   Dönemsel Maksimum AKTS: 30
+3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 30
+3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 30
+3   6   Değişim Programı Dönemsel Maksimum AKTS: 30
+3   6   Zorunlu Staj Var Mı: 1
+4   7   Dönemsel Seçmeli Ders Sayısı: 4
+4   7   Dönemsel Maksimum AKTS: 40
+4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4   7   Değişim Programı Dönemsel Maksimum AKTS: 40
+4   8   Dönemsel Seçmeli Ders Sayısı: 3
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 40
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4   8   Değişim Programı Dönemsel Maksimum AKTS: 40
+
+
+
+                                                                        İMZA
+
+
+
+
+                                                                Sayfa 4/4 24.06.2026 20:37:41
+

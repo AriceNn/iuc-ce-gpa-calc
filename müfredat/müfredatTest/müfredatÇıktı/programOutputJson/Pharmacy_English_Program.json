@@ -1,0 +1,1334 @@
+{
+  "meta": {
+    "sayi": "302.10.00",
+    "tarih": "24.06.2026",
+    "diploma_program_adi": "ECZACILIK (İNGİLİZCE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)",
+    "akademik_yil": "2025 - 2026",
+    "fakulte": "ECZACILIK FAKÜLTESİ",
+    "kaynak_dosya": "rapor_2462026 (4).pdf"
+  },
+  "yariyillar": [
+    {
+      "yariyil_no": 0,
+      "dersler": [
+        {
+          "ders_adi": "ENGLISH PREPARATORY PROGRAM",
+          "ders_kodu": "PHRM9999",
+          "ders_turu": "Hazirlik Dersi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 0,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 0,
+        "AKTS": 0
+      }
+    },
+    {
+      "yariyil_no": 1,
+      "dersler": [
+        {
+          "ders_adi": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION I",
+          "ders_kodu": "PHRM1010",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS I",
+          "ders_kodu": "PHRM1028",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "CITY AND CULTURE-ISTANBUL",
+          "ders_kodu": "PHRM1025",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DEFINING GENERAL CONCEPTS IN HEALTH",
+          "ders_kodu": "PHRM1009",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FINE ARTS I",
+          "ders_kodu": "PHRM1027",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 1,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENCE",
+          "ders_kodu": "ODFAI001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL CHEMISTRY",
+          "ders_kodu": "PHRM1003",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GERMAN-I",
+          "ders_kodu": "PHRM1031",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTRODUCTION TO LABORATORIES IN PHARMACY AND LABORATORY SAFETY",
+          "ders_kodu": "PHRM1002",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTRODUCTION TO PHARMACY",
+          "ders_kodu": "PHRM1024",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MATHEMATICS",
+          "ders_kodu": "PHRM1005",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MEDICAL BIOLOGY AND GENETICS",
+          "ders_kodu": "PHRM1004",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MEDICAL TERMINOLOGY",
+          "ders_kodu": "PHRM1008",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHYSICS",
+          "ders_kodu": "PHRM1006",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PRESENTATION TECHNIQUES",
+          "ders_kodu": "PHRM1026",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PROFESSIONAL ENGLISH I",
+          "ders_kodu": "PHRM1030",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TURKISH LANGUAGE FOR FOREIGN STUDENTS I",
+          "ders_kodu": "PHRM1029",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TURKISH LANGUAGE I",
+          "ders_kodu": "PHRM1011",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 37,
+        "AKTS": 50
+      }
+    },
+    {
+      "yariyil_no": 2,
+      "dersler": [
+        {
+          "ders_adi": "ANALYTICAL CHEMISTRY I",
+          "ders_kodu": "PHRM1015",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 3,
+          "TK": 4.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ANATOMY",
+          "ders_kodu": "PHRM1016",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ARTIFICIAL INTELLIGENCE AND INFORMATION TECHNOLOGIES",
+          "ders_kodu": "PHRM1019",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ATATURK'S PRINCIPLES AND HISTORY OF THE REVOLUTION II",
+          "ders_kodu": "PHRM1022",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ATATURK'S PRINCIPLES AND HISTORY OF TURKISH REVOLUTION FOR FOREIGN STUDENTS",
+          "ders_kodu": "PHRM1033",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "II COMMUNICATION SKILLS",
+          "ders_kodu": "ODCOS001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DISCUSSION IN PHARMACEUTICAL SCIENCES",
+          "ders_kodu": "PHRM1036",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FINE ARTS II",
+          "ders_kodu": "PHRM1032",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 1,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GERMAN-II",
+          "ders_kodu": "PHRM1037",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTERPERSONAL COMMUNICATION",
+          "ders_kodu": "PHRM1020",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ORGANIC CHEMISTRY I",
+          "ders_kodu": "PHRM1013",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PROFESSIONAL ENGLISH II",
+          "ders_kodu": "PHRM1035",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "RESEARCH METHODOLOGY AND BIOSTATISTICS",
+          "ders_kodu": "PHRM1018",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SOCIAL RESPONSIBILITY",
+          "ders_kodu": "PHRM1021",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TURKISH LANGUAGE FOR FOREIGN STUDENTS II",
+          "ders_kodu": "PHRM1034",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TURKISH LANGUAGE II",
+          "ders_kodu": "PHRM1023",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 34.5,
+        "AKTS": 43
+      }
+    },
+    {
+      "yariyil_no": 3,
+      "dersler": [
+        {
+          "ders_adi": "ANALYTICAL CHEMISTRY II",
+          "ders_kodu": "PHRM2001",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BEHAVIORAL SCIENCES",
+          "ders_kodu": "PHRM2010",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BIOCHEMISTRY I",
+          "ders_kodu": "PHRM2005",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "CAREER PLANNING",
+          "ders_kodu": "PHRM2007",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GERMAN-III",
+          "ders_kodu": "PHRM2013",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTERPERSONAL VIOLENCE AND STRESS MANAGEMENT",
+          "ders_kodu": "PHRM2008",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ORGANIC CHEMISTRY II",
+          "ders_kodu": "PHRM2002",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL MICROBIOLOGY",
+          "ders_kodu": "PHRM2003",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHYSIOLOGY",
+          "ders_kodu": "PHRM2012",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PLANT BIOLOGY",
+          "ders_kodu": "PHRM2014",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PUBLIC HEALTH",
+          "ders_kodu": "PHRM2006",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STUDIES IN VOLUNTEERISM",
+          "ders_kodu": "PHRM2011",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "THE JOURNEY OF PLANTS IN HISTORY",
+          "ders_kodu": "PHRM2015",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 27.5,
+        "AKTS": 44
+      }
+    },
+    {
+      "yariyil_no": 4,
+      "dersler": [
+        {
+          "ders_adi": "ANALYTICAL METHOD VALIDATION IN INDUSTRY",
+          "ders_kodu": "PHRM2061",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BIOCHEMISTRY II",
+          "ders_kodu": "PHRM2051",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "COMBATING ADDICTION",
+          "ders_kodu": "PHRM2064",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FOOD TOXICOLOGY",
+          "ders_kodu": "PHRM2060",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GERMAN-IV",
+          "ders_kodu": "PHRM2063",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GUIDANCE IN PHARMACY",
+          "ders_kodu": "PHRM2065",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "IMMUNOLOGY",
+          "ders_kodu": "PHRM2054",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTERNSHIP I",
+          "ders_kodu": "PHRM2057",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 6,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ORGANIC REACTION MECHANISMS",
+          "ders_kodu": "PHRM2062",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PATHOLOGY",
+          "ders_kodu": "PHRM2056",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL BOTANY",
+          "ders_kodu": "PHRM2052",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL HISTORY AND DEONTOLOGY",
+          "ders_kodu": "PHRM2055",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOLOGY I",
+          "ders_kodu": "PHRM2053",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 31.5,
+        "AKTS": 45
+      }
+    },
+    {
+      "yariyil_no": 5,
+      "dersler": [
+        {
+          "ders_adi": "COMPUTER TECHNIQUES AND APPLICATIONS",
+          "ders_kodu": "PHRM3005",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "IMMUNITY AND TUMOUR BIOCHEMISTRY",
+          "ders_kodu": "PHRM3010",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INDIVIDUAL AND COMMUNITY NUTRITION",
+          "ders_kodu": "PHRM3006",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INSTRUMENTAL ANALYSIS",
+          "ders_kodu": "PHRM3007",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL CHEMISTRY I",
+          "ders_kodu": "PHRM3003",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL TECHNOLOGY I",
+          "ders_kodu": "PHRM3002",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 3,
+          "TK": 4.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOGNOSY I",
+          "ders_kodu": "PHRM3004",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOLOGY II",
+          "ders_kodu": "PHRM3001",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SOCIOLOGY FOR PHARMACISTS",
+          "ders_kodu": "PHRM3008",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TRADITIONAL AND COMPLEMENTARY THERAPIES",
+          "ders_kodu": "PHRM3009",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 25.5,
+        "AKTS": 42
+      }
+    },
+    {
+      "yariyil_no": 6,
+      "dersler": [
+        {
+          "ders_adi": "INFECTION DISEASES",
+          "ders_kodu": "PHRM3056",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "COMMUNICATION SKILLS FOR PHARMACISTS",
+          "ders_kodu": "PHRM3059",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTERNSHIP II",
+          "ders_kodu": "PHRM3055",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 6,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "NUTRITIONAL BIOCHEMISTRY",
+          "ders_kodu": "PHRM3058",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL CHEMISTRY II",
+          "ders_kodu": "PHRM3053",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL TECHNOLOGY II",
+          "ders_kodu": "PHRM3052",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 3,
+          "TK": 4.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOGNOSY II",
+          "ders_kodu": "PHRM3054",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOLOGY III",
+          "ders_kodu": "PHRM3051",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PLANT MORPHOLOGY AND IDENTIFICATION",
+          "ders_kodu": "PHRM3061",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "POISONOUS PLANTS",
+          "ders_kodu": "PHRM3060",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "SEPARATION TECHNIQUES IN DRUG ANALYSIS",
+          "ders_kodu": "PHRM3062",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 29.5,
+        "AKTS": 48
+      }
+    },
+    {
+      "yariyil_no": 7,
+      "dersler": [
+        {
+          "ders_adi": "CLINICAL BIOCHEMISTRY",
+          "ders_kodu": "PHRM4005",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "CLINICAL PHARMACY I",
+          "ders_kodu": "PHRM4004",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FIRST AID",
+          "ders_kodu": "PHRM4007",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 1,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL TOXICOLOGY",
+          "ders_kodu": "PHRM4006",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL BIOTECHNOLOGY",
+          "ders_kodu": "PHRM4008",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL CHEMISTRY III",
+          "ders_kodu": "PHRM4002",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL TECHNOLOGY III",
+          "ders_kodu": "PHRM4001",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOGNOSY III",
+          "ders_kodu": "PHRM4003",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOLOGY IV",
+          "ders_kodu": "PHRM4010",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "RADIOPHARMACY",
+          "ders_kodu": "PHRM4009",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 23.5,
+        "AKTS": 32
+      }
+    },
+    {
+      "yariyil_no": 8,
+      "dersler": [
+        {
+          "ders_adi": "CLINICAL PHARMACY II",
+          "ders_kodu": "PHRM4053",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 4,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "COSMETOLOGY",
+          "ders_kodu": "PHRM4051",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "INTERNSHIP III",
+          "ders_kodu": "PHRM4056",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 6,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL CHEMISTRY IV",
+          "ders_kodu": "PHRM4058",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL MANAGEMENT AND REGULATION",
+          "ders_kodu": "PHRM4057",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL TECHNOLOGY IV",
+          "ders_kodu": "PHRM4059",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 3,
+          "TK": 4.5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACEUTICAL TOXICOLOGY",
+          "ders_kodu": "PHRM4054",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 3,
+          "TK": 3.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHARMACOKINETICS AND BIOPHARMACEUTICALS",
+          "ders_kodu": "PHRM4060",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PHYTOPHARMACY",
+          "ders_kodu": "PHRM4061",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 27,
+        "AKTS": 32
+      }
+    }
+  ],
+  "genel_toplam": {
+    "TK": 236,
+    "AKTS": 336
+  },
+  "mufredat_kurallari": [
+    "1       1       Dönemsel Seçmeli Ders Sayısı: 4",
+    "1       1       Dönemsel Maksimum AKTS: 30",
+    "1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 30",
+    "1       2       Dönemsel Seçmeli Ders Sayısı: 4",
+    "1       2       Dönemsel Maksimum AKTS: 30",
+    "1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 30",
+    "2       3       Dönemsel Seçmeli Ders Sayısı: 4",
+    "2       3       Dönemsel Maksimum AKTS: 32",
+    "2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 32",
+    "2       4       Dönemsel Seçmeli Ders Sayısı: 2",
+    "2       4       Dönemsel Maksimum AKTS: 32",
+    "2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 32",
+    "3       5       Dönemsel Seçmeli Ders Sayısı: 2",
+    "3       5       Dönemsel Maksimum AKTS: 30",
+    "3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 30",
+    "3       6       Dönemsel Seçmeli Ders Sayısı: 2",
+    "3       6       Dönemsel Maksimum AKTS: 32",
+    "3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 32",
+    "4       7       Dönemsel Maksimum AKTS: 32",
+    "4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 32",
+    "4       8       Mezuniyet için Minumum AKTS: 300",
+    "4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 32",
+    "4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 32"
+  ]
+}

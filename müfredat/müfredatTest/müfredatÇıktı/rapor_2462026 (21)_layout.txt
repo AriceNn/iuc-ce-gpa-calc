@@ -1,0 +1,333 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                              VETERİNER FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : VETERİNER (İNGİLİZCE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                   10001       Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ANATOMY I                                   VTIN1135           Ders           Zorunlu   3   6     0        6          8        0
+APPLICATIONS OF DIGITAL TECHNOLOGIES AND
+ARTIFICIAL INTELLIGENCE IN VETERINARY       VTIN1201           Ders           Seçmeli   1   0     0        1          2        1
+MEDICINE EDUCATION
+ATATURK'S PRINCIPLES AND HISTORY OF THE
+                                            ODAING01        Ortak Ders        Zorunlu   2   0     0        2          2        0
+REVOLUTION I
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            ODAING01        Ortak Ders        Zorunlu   2   0     0        2          2        0
+TURKISH REVOLUTION FOR FOREIGN STUDENTS I
+BIOMETRY                                    VTIN1139           Ders           Zorunlu   2   0     0        2          2        0
+CHEMISTRY                                   VTIN1137           Ders           Zorunlu   1   2     0        2          2        0
+FINE ARTS I                                 ODSING01        Ortak Ders        Seçmeli   1   0     0        1          2        1
+GENETICS                                    VTIN1140           Ders           Zorunlu   2   0     0        2          2        0
+HISTORY OF CIVILIZATION                     VTIN1143           Ders           Seçmeli   1   0     0        1          2        1
+HISTORY OF VETERINARY MEDICINE              VTIN1151           Ders           Zorunlu   2   0     0        2          2        0
+INFORMATION LITERACY AND DATA MANAGEMENT    VTIN1200           Ders           Zorunlu   1   0     0        1          2        0
+MEDICAL BIOLOGY                             VTIN1138           Ders           Zorunlu   1   2     0        2          2        0
+MEDICAL PHYSICS                             VTIN1136           Ders           Zorunlu   1   0     0        1          2        0
+TURKISH LANGUAGE FOR FOREIGN STUDENTS I     VTIN1131        Ortak Ders        Zorunlu   2   0     0        2          2        0
+TURKISH LANGUAGE I                          ODTING01        Ortak Ders        Zorunlu   2   0     0        2          2        0
+VETERINARY MEDICINE TERMINOLOGY             VTIN1141           Ders           Zorunlu   1   0     0        1          2        0
+                                                                                                TOPLAM     30         38
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ANATOMY II                                  VTIN1144           Ders           Zorunlu   4   6     0        7          8        0
+ANIMAL RIGHTS                               VTIN1134           Ders           Seçmeli   1   0     0        1          2        2
+ATATURK'S PRINCIPLES AND HISTORY OF
+TURKISH REVOLUTION FOR FOREIGN STUDENTS     VTIN1132           Ders           Zorunlu   2   0     0        2          2        0
+II
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            ODAING02        Ortak Ders        Zorunlu   2   0     0        2          2        0
+TURKISH REVOLUTION II
+BIOCHEMISTRY I                              VTIN1147           Ders           Zorunlu   2   2     0        3          5        0
+CAREER PLANNING                             VTIN1152        Ortak Ders        Seçmeli   1   0     0        1          2        2
+COMMUNICATION TECHNIQUES                    VTIN1149           Ders           Seçmeli   1   0     0        1          2        2
+FINE ARTS II                                OGSING02        Ortak Ders        Seçmeli   1   0     0        1          2        2
+HISTOLOGY I                                 VTIN1145           Ders           Zorunlu   2   2     0        3          4        0
+PHYSIOLOGY I                                VTIN1146           Ders           Zorunlu   3   2     0        4          5        0
+SCIENTIFIC RESEARCH TECHNIQUES              VTIN1150           Ders           Seçmeli   1   0     0        1          2        2
+TURKISH LANGUAGE FOR FOREIGN STUDENTS II    VTIN1133        Ortak Ders        Zorunlu   2   0     0        2          2        0
+TURKISH LANGUAGE II                         ODTING02        Ortak Ders        Zorunlu   2   0     0        2          2        0
+                                                                                                TOPLAM     30         40
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ANIMAL SCIENCE I                            VTIN2171           Ders           Zorunlu   2   2     0        3          4        0
+BIOCHEMISTRY II                             VTIN2018           Ders           Zorunlu   3   2     0        4          5        0
+EMBRYOLOGY                                  VTIN2173           Ders           Zorunlu   1   0     0        1          2        0
+EXOTIC ANIMAL ANATOMY                       VTIN3168           Ders           Seçmeli   1   0     0        1          2        3
+FEED LEGISLATION AND QUALITY CONTROL        VTIN2131           Ders           Seçmeli   1   0     0        1          2        3
+FEED MATERIALS AND FEED TECHNOLOGY          VTIN2022           Ders           Zorunlu   2   2     0        3          4        0
+GENERAL MICROBIOLOGY                        VTIN2015           Ders           Zorunlu   2   0     2        3          4        0
+GENOMICS AND MOLECULAR DIAGNOSTICS OF
+                                            VTIN2169           Ders           Seçmeli   1   0     0        1          2        3
+HEREDITARY DISEASES
+                                                                                                                Sayfa 1/5 24.06.2026 20:37:58
+HISTOLOGY II                                VTIN2175      Ders      Zorunlu   2   2     0       3         4        0
+LABORATORY ANIMAL ANATOMY                   VTIN2135      Ders      Seçmeli   1   0     0       1         2        3
+PHYSIOLOGY II                               VTIN2019      Ders      Zorunlu   3   2     0       4         5        0
+                                                                                      TOPLAM   25         36
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ANIMAL BLOOD BANK                           VTIN2181      Ders      Seçmeli   1   0     0       1         2        4
+ANIMAL BREEDING                             VTIN2179      Ders      Zorunlu   1   0     0       1         2        0
+ANIMAL NUTRITION AND NUTRITIONAL DISEASES   VTIN2177      Ders      Zorunlu   3   2     0       4         4        0
+ANIMAL SCIENCE II                           VTIN2176      Ders      Zorunlu   2   2     0       3         4        0
+ANIMAL WELFARE                              VTIN2099      Ders      Zorunlu   2   0     0       2         2        0
+EPIZOOTIOLOGY                               VTIN2180      Ders      Zorunlu   1   0     0       1         2        0
+ETHOLOGY                                    VTIN2065      Ders      Zorunlu   2   0     0       2         2        0
+GENERAL PARASITOLOGY                        VTIN2101      Ders      Zorunlu   1   1     0      1.5        2        0
+IMMUNOLOGY-SEROLOGY                         VTIN2021      Ders      Zorunlu   2   2     0       3         4        0
+LABORATORY ANIMAL SCIENCE AND BASIC
+                                            VTIN2178      Ders      Zorunlu   2   1     0      2.5        3        0
+PRACTICES
+LABORATORY ANIMALS NUTRITION                VTIN2139      Ders      Seçmeli   1   0     0       1         2        4
+ORGANIC ANIMAL NUTRITION                    VTIN2137      Ders      Seçmeli   1   0     0       1         2        4
+PET ANIMALS BREEDING                        VTIN2182      Ders      Seçmeli   1   0     0       1         2        4
+                                                                                      TOPLAM   24         33
+
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+BACTERIOLOGY AND MICOLOGY                   VTIN3175      Ders      Zorunlu   3   2     0       4         4        0
+CLINIC ANATOMY                              VTIN3179      Ders      Zorunlu   1   2     0       2         2        0
+CLINICAL PRACTICE (A)                       VTIN3190      Ders      Zorunlu   0   4     0       2         2        0
+ENTOMOLOGY                                  VTIN3103      Ders      Zorunlu   1   1     0      1.5        2        0
+EXOTIC ANIMAL NUTRITION                     VTIN3151      Ders      Seçmeli   1   0     0       1         2        5
+EXOTIC ANIMAL PHYSIOLOGY                    VTIN3167      Ders      Seçmeli   1   0     0       1         2        5
+FISH ANATOMY AND PHYSIOLOGY                 VTIN3181      Ders      Seçmeli   1   0     0       1         2        5
+FOOD HYGIENE                                VTIN3105      Ders      Zorunlu   2   0     0       2         2        0
+FOOD SAFETY                                 VTIN3176      Ders      Zorunlu   1   0     0       1         2        0
+HELMINTHOLOGY                               VTIN3104      Ders      Zorunlu   2   2     0       3         4        0
+HONEYBEE DISEASES                           VTIN3024      Ders      Zorunlu   1   0     0       1         2        0
+INTERNAL CLINICAL EXAMINATION METHODS       VTIN3177      Ders      Zorunlu   1   0     0       1         2        0
+PARASITIC DISEASE OF LABORATORY ANIMAL      VTIN3149      Ders      Seçmeli   1   0     0       1         2        5
+SURGERY CLINICAL EXAMINATION METHODS        VTIN3178      Ders      Zorunlu   1   0     0       1         2        0
+VECTOR CONTROL                              VTIN3145      Ders      Seçmeli   1   0     0       1         2        5
+VIRAL VACCINE PREPARATION TECHNIQUES        VTIN3148      Ders      Seçmeli   1   0     0       1         2        5
+VIROLOGY                                    VTIN3039      Ders      Zorunlu   3   2     0       4         4        0
+                                                                                      TOPLAM   28,5       40
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ANESTHESIA AND REANIMATION                  VTIN3184      Ders      Zorunlu   2   0     0       2         2        0
+CLINICAL BACTERIOLOGICAL DIAGNOSIS          VTIN3165      Ders      Seçmeli   1   0     0       1         2        6
+CLINICAL PRACTICE (B)                       VTIN3187      Ders      Zorunlu   0   4     0       2         2        0
+EXOTIC ANIMAL PARASITES                     VTIN3156      Ders      Seçmeli   1   0     0       1         2        6
+FISH DISEASES                               VTIN3186      Ders      Zorunlu   2   0     0       2         2        0
+FOOD APPLICATIONS I                         VTIN3188      Ders      Zorunlu   0   3     0      1.5        2        0
+GENERAL PATHOLOGY                           VTIN3185      Ders      Zorunlu   3   2     0       4         4        0
+MEAT AND MEAT PRODUCT TECHNOLOGY            VTIN3182      Ders      Zorunlu   1   0     0       1         2        0
+MILK AND MILK PRODUCT TECHNOLOGY            VTIN3183      Ders      Zorunlu   2   0     0       2         2        0
+NUTRITION IN CULTURAL FISHING               VTIN3157      Ders      Seçmeli   1   0     0       1         2        6
+PHARMACOLOGY I                              VTIN3028      Ders      Zorunlu   3   2     0       4         4        0
+PROTOZOOLOGY                                VTIN3110      Ders      Zorunlu   2   2     0       3         3        0
+RADIOLOGY                                   VTIN3032      Ders      Zorunlu   1   0     0       1         2        0
+                                                                                      TOPLAM   25,5       31
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED IMAGING TECHNICS IN INTERNAL
+                                            VTIN4236      Ders      Seçmeli   1   0     0       1         2        9
+MEDICINE
+AVIAN BIOCHEMISTRY                          VTIN3160      Ders      Seçmeli   1   0     0       1         2        9
+CLINICAL AND POTHOLOGY (A)                  VTIN4120      Ders      Zorunlu   0   4     0       2         2        0
+CLINICAL BIOCHEMISTRY                       VTIN4222      Ders      Zorunlu   1   1     0      1.5        2        0
+CLINICAL PHARMACOKINETICS                   VTIN4181      Ders      Seçmeli   1   0     0       1         2        9
+EMERGENCY AND CRITICAL CARE IN FARM
+                                            VTIN4233      Ders      Seçmeli   1   0     0       1         2        8
+ANIMALS
+EXOTIC ANIMAL VIRAL DISEASES                VTIN4189      Ders      Seçmeli   1   0     0       1         2        9
+FOOD APPLICATIONS 2                         VTIN4237      Ders      Zorunlu   0   2     0       1         1        0
+FOOD CHEMISTRY                              VTIN3170      Ders      Seçmeli   1   0     0       1         2        8
+GENERAL SURGERY AND OPERATION INFORMATION   VTIN4113      Ders      Zorunlu   2   0     0       2         2        0
+HYGIENE CONTROLS IN FOOD BUSINESS           VTIN3153      Ders      Seçmeli   1   0     0       1         2        7
+INTERNAL DISEASES (A)                       VTIN4228      Ders      Zorunlu   3   0     0       3         3        0
+                                                                                                    Sayfa 2/5 24.06.2026 20:37:58
+MEAT SCIENCE                                VTIN3107      Ders      Zorunlu   2   0     0       2         2        0
+NUTRITION OF BUFFALO                        VTIN4168      Ders      Seçmeli   1   0     0       1         2        9
+OBSTETRICS AND GYNECOLOGY I                 VTIN4227      Ders      Zorunlu   3   0     0       3         4        0
+PHARMACOLOGY II                             VTIN3036      Ders      Zorunlu   3   0     0       3         3        0
+POULTRY ANATOMY AND PHYSIOLOGY              VTIN4232      Ders      Seçmeli   1   0     0       1         2        7
+POULTRY BREEDING TECHNIQUES                 VTIN4235      Ders      Seçmeli   1   0     0       1         2        8
+SHELTER FEASIBILITY AND PROJECT             VTIN4230      Ders      Seçmeli   1   0     0       1         2        7
+SMALL ANIMAL EMERGENCY AND CRITICAL CARE    VTIN4231      Ders      Seçmeli   1   0     0       1         2        7
+SMALL ANIMAL OPTHALMIC DISEASES             VTIN4234      Ders      Seçmeli   1   0     0       1         2        8
+SPECIAL PATHOLOGY (A)                       VTIN4226      Ders      Zorunlu   3   2     0       4         5        0
+ZOONOTIC PARASITES                          VTIN4179      Ders      Seçmeli   1   0     0       1         2        9
+                                                                                      TOPLAM   35,5       52
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ANTINEOPLASTIC DRUGS                        VTIN4175      Ders      Seçmeli   1   0     0       1         1        12
+ASSISTED REPRODUCTIVE TECHNOLOGIES IN
+                                            VTIN4249      Ders      Seçmeli   1   0     0       1         1        11
+FARM ANIMALS
+BEHAVIORAL DISORDERS OF ANIMALS             VTIN4192      Ders      Seçmeli   1   0     0       1         1        12
+CLINICAL AND POTHOLOGY (B)                  VTIN4121      Ders      Zorunlu   0   4     0       2         3         0
+CLINICAL PARASITOLOGY                       VTIN4195      Ders      Seçmeli   1   0     0       1         1        12
+CLINICAL PROBEMS AND TREATMENT OF WILD
+                                            VTIN4248      Ders      Seçmeli   1   0     0       1         1        12
+ANIMALS
+CLINICAL PROBLEMS AND TREATMENT OF
+                                            VTIN4242      Ders      Zorunlu   2   0     0       2         2        0
+RABBITS AND RODENTS
+EXOTIC ANIMAL BACTERIAL AND MIKOTIC
+                                            VTIN4184      Ders      Seçmeli   1   0     0       1         1        12
+DISEASES
+FOOD PROCESSING AND PRESERVATION
+                                            VTIN3144      Ders      Seçmeli   1   0     0       1         1        11
+TECHNIQUES
+GERIATRIC DISEASES OF SMALL ANIMALS         VTIN4246      Ders      Seçmeli   1   0     0       1         1        11
+HERD HEALTH AND MANAGEMENT                  VTIN4185      Ders      Seçmeli   1   0     0       1         1        10
+INDUSTRIAL FOOD TECHNOLOGY                  VTIN4243      Ders      Seçmeli   1   0     0       1         1        10
+INTERNAL DISEASES (B)                       VTIN4241      Ders      Zorunlu   3   0     0       3         3         0
+OBSTETRIC AND GYNEACOLOGY II                VTIN4240      Ders      Zorunlu   3   0     0       3         4         0
+PARASITIC DISEASE OF POULTRY                VTIN4247      Ders      Seçmeli   1   0     0       1         1        11
+PHYSICAL TREATMENT METHODS                  VTIN5212      Ders      Seçmeli   1   0     0       1         1        12
+POULTRY NUTRITION                           VTIN4176      Ders      Seçmeli   1   0     0       1         1        10
+PRACTICAL ENTREPRENEURSHIP                  VTIN4224      Ders      Seçmeli   2   2     0       3         5         0
+REPRODUCTION AND ARTIFICIAL INSEMINATION
+                                            VTIN4059      Ders      Zorunlu   2   0     0       2         2        0
+I
+SMALL ANIMAL ONCOLOGY                       VTIN4244      Ders      Seçmeli   1   0     0       1         1        10
+SMALL ANIMAL ORTHOPEADICS                   VTIN4239      Ders      Zorunlu   2   0     0       2         2         0
+SPECIAL PATHOLOGY (B)                       VTIN4238      Ders      Zorunlu   3   2     0       4         4         0
+SPECIAL SURGERY                             VTIN4119      Ders      Zorunlu   3   0     0       3         3         0
+THE RABBIT : LIVESTOCK ANIMAL, PET AND
+                                            VTIN5000      Ders      Seçmeli   2   2     0       3         9        0
+EXPERIMENTAL MODEL
+                                                                                      TOPLAM   41         51
+
+9. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED IMAGING TECHNIQUES                 VTIN5216      Ders      Seçmeli   1   0     0       1         1        16
+AQUA AND AQUATIC FOOD PRODUCTS TECHNOLOGY   VTIN5230      Ders      Seçmeli   1   0     0       1         2        14
+ASSISTED BREEDING TECNIQUES IN POULTRY      VTIN5209      Ders      Seçmeli   1   0     0       1         2        14
+ASSISTED REPRODUCTION TECHNIQUES IN SMALL
+                                            VTIN5229      Ders      Seçmeli   1   0     0       1         2        13
+ANIMALS
+ASSISTED REPRODUCTIVE TECHNIQUES IN BEES
+                                            VTIN5231      Ders      Seçmeli   1   0     0       1         1        15
+AND FISH
+AVIAN PATHOLOGY                             VTIN4193      Ders      Seçmeli   1   0     0       1         2        13
+CLINICAL ENDOCRINOLOGY                      VTIN5217      Ders      Seçmeli   1   0     0       1         1        15
+CLINICAL PRACTICE (C)                       VTIN5238      Ders      Zorunlu   0   8     0       4         4         0
+CLINICAL PROBLEMS AND TREATMENT OF
+                                            VTIN5235      Ders      Seçmeli   1   0     0       1         1        16
+REPTILE
+DRUG USE FOR HONEY BEE, FISH AND EXOTIC
+                                            VTIN4187      Ders      Seçmeli   1   0     0       1         1        16
+ANIMALS
+EXOTIC ANIMAL PATHOLOGY                     VTIN4167      Ders      Seçmeli   1   0     0       1         1        15
+FOOD LEGISLATION                            VTIN3158      Ders      Seçmeli   1   0     0       1         2        13
+INTERNAL DISEASES (C)                       VTIN5224      Ders      Zorunlu   3   0     0       3         4         0
+INTERVENTIONAL RADIOGRAPHY                  VTIN5232      Ders      Seçmeli   1   0     0       1         1        15
+MANAGERIAL ECONOMICS OF ANIMAL BREEDING     VTIN5054      Ders      Zorunlu   2   0     0       2         2         0
+NEUROCHIRURGY                               VTIN5213      Ders      Seçmeli   1   0     0       1         1        15
+ORTHOPEDICS IN FARM ANIMALS                 VTIN5225      Ders      Zorunlu   2   0     0       2         2         0
+PET NUTRITION                               VTIN5233      Ders      Seçmeli   1   0     0       1         1        16
+POULTRY DISEASES                            VTIN5056      Ders      Zorunlu   2   1     0      2.5        3         0
+PROFESSIONAL ETHICS AND VETERINARY
+                                            VTIN5124      Ders      Zorunlu   1   0     0       1         1        0
+MEDICINE LEGISLATION
+PROFESSIONAL STRESS MANAGEMENT AND
+                                            VTIN5251      Ders      Seçmeli   1   0     0       1         2        15
+PERSONAL DEVELOPMENT
+REANIMATION AND NEONATOLOGY IN NEWBORNS     VTIN4196      Ders      Seçmeli   1   0     0       1         2        14
+
+                                                                                                    Sayfa 3/5 24.06.2026 20:37:58
+REPRODUCTION AND ARTIFICIAL INSEMINATION
+                                              VTIN5060           Ders     Zorunlu   2       0          0    2         2            0
+II
+REPRODUCTIVE ULTRASONOGRAPHY                  VTIN4183           Ders     Seçmeli   1       0          0    1         1           15
+SMALL ANIMAL DENTAL DISEASES                  VTIN5220           Ders     Seçmeli   1       0          0    1         2           14
+TOXICOLOGY                                    VTIN5058           Ders     Zorunlu   2       2          0    3         3            0
+UDDER HEALTH AND CONTROL PROGRAMS             VTIN5215           Ders     Seçmeli   1       0          0    1         2           13
+VETERINARY CLINIC ADMINISTRATION              VTIN5250           Ders     Seçmeli   1       0          0    1         2           16
+VETERINARY FORENSIC SCIENCES                  VTIN5227           Ders     Zorunlu   1       0          0    1         1            0
+VETERINARY PUBLIC HEALTH                      VTIN5226           Ders     Zorunlu   1       0          0    1         2            0
+                                                                                                 TOPLAM    41,5       54
+
+10. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ    TİP      T       U          L   TK        AKTS         GRUP
+INTERN TRAINING                               VTIN5236           Ders     Zorunlu   0      40          0   20         30           0
+                                                                                                 TOPLAM    20         30
+
+                                                                                        GENEL TOPLAM       301        405
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -         1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -         9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+1       1         Dönemsel Seçmeli Ders Sayısı: 1
+1       1         Dönemsel Maksimum AKTS: 40
+1       2         Dönemsel Seçmeli Ders Sayısı: 1
+1       2         Dönemsel Maksimum AKTS: 40
+1       2         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       3         Dönemsel Seçmeli Ders Sayısı: 1
+2       3         Dönemsel Maksimum AKTS: 40
+2       3         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       3         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       4         Dönemsel Seçmeli Ders Sayısı: 1
+2       4         Dönemsel Maksimum AKTS: 40
+2       4         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       4         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+3       5         Dönemsel Seçmeli Ders Sayısı: 1
+3       5         Dönemsel Maksimum AKTS: 40
+3       5         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+3       5         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+3       6         Dönemsel Seçmeli Ders Sayısı: 1
+3       6         Dönemsel Maksimum AKTS: 40
+3       6         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+3       6         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       7         Dönemsel Seçmeli Ders Sayısı: 3
+4       7         Dönemsel Maksimum AKTS: 40
+4       7         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4       7         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       8         Dönemsel Seçmeli Ders Sayısı: 3
+4       8         Dönemsel Maksimum AKTS: 40
+4       8         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4       8         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+5       9         Dönemsel Seçmeli Ders Sayısı: 4
+5       9         Dönemsel Maksimum AKTS: 40
+5       9         Yatay Geçiş Dönemsel Maksimum AKTS: 40
+5       9         Dikey Geçiş Dönemsel Maksimum AKTS: 40
+5       10        Mezuniyet için Minumum AKTS: 300
+5       10        Dönemsel Maksimum AKTS: 30
+5       10        Yatay Geçiş Dönemsel Maksimum AKTS: 30
+5       10        Dikey Geçiş Dönemsel Maksimum AKTS: 30
+
+
+
+                                                                                                                           İMZA
+
+                                                                                                                Sayfa 4/5 24.06.2026 20:37:58
+Sayfa 5/5 24.06.2026 20:37:58
+

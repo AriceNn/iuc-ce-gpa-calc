@@ -1,0 +1,270 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                          Tarih :         24.06.2026
+Diploma Program Adı       : DENİZ ULAŞTIRMA İŞLETME MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T      U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                   PREP        Hazirlik Dersi      Zorunlu         0      0     0        0          0        0
+                                                                                                         TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T      U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu         2      0     0        2          2        0
+BEDEN EĞİTİMİ I                             ODBE0001           Ders           Seçmeli         1      0     0        0          1        0
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                            DUIM1920           Ders           Zorunlu         2      0     2        3          5        0
+GİRİŞ
+DENİZ ULAŞTIRMA İŞLETME MÜH.GİRİŞ           DUIM1002           Ders           Zorunlu         2      0     0        2          2        0
+DENİZDE GÜVENLİK-TEMEL                      DUIM1084           Ders           Seçmeli         0      0     0        0          2        0
+FİZİK I                                     DUIM1900           Ders           Zorunlu         3      0     2        4          6        0
+GENEL KİMYA                                 DUIM1906           Ders           Zorunlu         3      0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli         1      0     0        0          1        0
+MATEMATİK I                                 DUIM1902     Uygulamalı Ders      Zorunlu         4      2     0        5          6        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu         2      0     0        2          2        0
+YABANCI DİL I                               ODYD0001        Ortak Ders        Zorunlu         2      0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli         2      0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli         2      0     0        2          2        0
+                                                                                                         TOPLAM     27         37
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T      U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu         2      0     0        2          2        0
+BEDEN EĞİTİMİ II                            ODBE0002           Ders           Seçmeli         1      0     0        0          1        0
+BEDEN YETERLİLİĞİ                          DUIM1922-G    Uygulamalı Ders      Zorunlu         0      2     0        1          1        0
+DENİZ ÖRF VE ADETLERİ VE LİDERLİK           DUIM1907           Ders           Seçmeli         2      0     0        2          2        0
+DENİZCİLİK TARİHİ VE KÜLTÜRÜ                DUIM1085           Ders           Seçmeli         0      0     0        0          2        0
+FİZİK II                                    DUIM1901           Ders           Zorunlu         3      0     2        4          6        0
+GEMİCİLİK I                                 DUIM1004           Ders           Zorunlu         2      0     0        2          2        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli         1      0     0        0          1        0
+MATEMATİK II                                DUIM1903     Uygulamalı Ders      Zorunlu         4      2     0        5          6        0
+SEYİRE GİRİŞ                                DUIM1083     Uygulamalı Ders      Zorunlu         2      1     0       2.5         2        0
+TEKNİK RESİM                                DUIM1919     Uygulamalı Ders      Zorunlu         3      1     0       3.5         5        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu         2      0     0        2          2        0
+YABANCI DİL II                              ODYD0002        Ortak Ders        Zorunlu         2      0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli         2      0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli         2      0     0        2          2        0
+                                                                                                         TOPLAM     30         38
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T      U     L        TK        AKTS     GRUP
+1. DENİZ STAJI                              DUIM1921           Staj           Zorunlu         0      0     0        0          1        0
+BİLGİSAYAR UYGULAMALARI                     DUIM2115     Uygulamalı Ders      Zorunlu         1      1     0       1.5         2        0
+DENİZCİLİK İNGİLİZCESİ I                    DUIM2012           Ders           Zorunlu         2      0     0        2          4        0
+DENİZCİLİK KİMYASI                          DUIM2086           Ders           Zorunlu         1      0     1       1.5         2        0
+DÜZLEM SEYİR                                DUIM2087           Ders           Zorunlu         2      0     1       2.5         2        0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli         3      0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli         3      0     0        3          4        0
+EKONOMİ                                     DUIM2923           Ders           Zorunlu         2      0     0        2          2        0
+ELEKTRONİK                                  DUIM2078           Ders           Zorunlu         2      0     0        2          2        0
+GEMİ İNŞA I                                 DUIM2088           Ders           Zorunlu         2      0     0        2          2        0
+İSTATİSTİK I                                DUIM2014           Ders           Zorunlu         3      0     0        3          3        0
+İŞLETME YÖNETİMİ                            DUIM2010           Ders           Zorunlu         2      0     0        2          4        0
+İŞLETMELERDE BİLGİSAYAR UYGULAMALARI        DUIM2006     Uygulamalı Ders      Zorunlu         2      2     0        3          5        0
+
+                                                                                                                         Sayfa 1/4 24.06.2026 20:34:59
+MALİYET MUHASEBESİ                         DUIM2118          Ders        Zorunlu   3   0      0       3         5        0
+MALZEME BİLGİSİ                            DUIM2009          Ders        Zorunlu   2   0      0       2         3        0
+MATEMATİK III                              DUIM2068          Ders        Zorunlu   4   0      0       4         4        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]            PFOD0002    Formasyon Dersi   Seçmeli   3   0      0       3         4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                 PFOD0004    Formasyon Dersi   Seçmeli   2   0      0       2         3        0
+TERMODİNAMİK                               DUIM2072          Ders        Zorunlu   3   0      0       3         4        0
+VARDİYA STANDARTLARI I                     DUIM2071          Ders        Zorunlu   2   0      0       2         2        0
+                                                                                            TOPLAM   46,5       62
+
+4. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+2. DENİZ STAJI                             DUIM2924          Staj        Zorunlu   0   0      0       0          1       0
+DENİZ VE ÇEVRE KORUMA                      DUIM2026          Ders        Seçmeli   2   0      0       2          3       0
+DENİZCİLİK İNGİLİZCESİ II                  DUIM2019          Ders        Seçmeli   2   0      0       2          3       0
+DENİZCİLİK İNGİLİZCESİ II                  GDUIM2019         Ders        Zorunlu   2   0      0       2          3       0
+DİFERANSİYEL DENKLEMLER                    DUIM2922          Ders        Zorunlu   4   0      0       4          6       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008    Formasyon Dersi   Seçmeli   3   0      0       3          4       0
+EKONOMİK COĞRAFYA                          DUIM2015          Ders        Seçmeli   2   0      0       2          3       0
+ELEKTRONİK SEYİR I                         DUIM2093    Uygulamalı Ders   Zorunlu   2   1      0      2.5         3       0
+GEMİ DENGESİ                               DUIM2095          Ders        Seçmeli   2   0      0       2          3       0
+GEMİCİLİK II                               DUIM2091    Uygulamalı Ders   Zorunlu   1   1      0      1.5         1       0
+GÖKSEL SEYİR                               DUIM2094    Uygulamalı Ders   Zorunlu   2   1      0      2.5         3       0
+İSTATİSTİK II                              DUIM2009    Uygulamalı Ders   Zorunlu   2   1      0      2.5         4       0
+İŞLETME STAJI                                 428            Staj        Zorunlu   0   0      0       0          2       0
+KARİYER PLANLAMA                           ODKP0001          Ders        Seçmeli   1   0      0       1          2       0
+LİMAN VE TERMİNAL BİLGİSİ                  DUIM2090          Ders        Zorunlu   2   0      0       2          2       0
+MEKANİK                                    DUIM2013    Uygulamalı Ders   Zorunlu   3   1      0      3.5         3       0
+ÖĞRETMENLİK UYGULAMASI [PF]                PFOD0009    Uygulamalı Ders   Seçmeli   1   8      0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3   0      0       3          4       0
+PAZARLAMA İLKELERİ                         DUIM2028          Ders        Seçmeli   2   0      0       2          3       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3   0      0       3          4       0
+SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2   0      0       2          3       0
+TEMEL HUKUK                                DUIM2079          Ders        Seçmeli   2   0      0       2          3       0
+ULUSLAR ARASI TİCARET                      DUIM2051          Ders        Seçmeli   2   0      0       2          3       0
+VARDİYA STANDARTLARI II                    DUIM2077          Ders        Zorunlu   2   0      0       2          2       0
+                                                                                            TOPLAM   53,5       78
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+DENİZ İŞ HUKUKU                            DUIM3106          Ders        Seçmeli   2   0      0       2         3        0
+DENİZ METEOROLOJİSİ I                      DUIM3097    Uygulamalı Ders   Zorunlu   2   1      0      2.5        3        0
+DENİZCİLİK İNGİLİZCESİ III                 DUIM3105          Ders        Seçmeli   2   0      0       2         3        0
+DENİZCİLİK ORGANİZASYONLARI VE
+                                           DUIM3023         Ders         Zorunlu   3   0      0       3         5        0
+SÖZLEŞMELERİ
+DENİZCİLİKTE BİLİŞİM SİSTEMLERİ            DUIM3056          Ders        Seçmeli   2   0      0       2         3        0
+DENİZDE GÜVENLİK-YÖNETİM                   DUIM3096    Uygulamalı Ders   Zorunlu   1   2      0       2         2        0
+DENİZDE HABERLEŞME                         DUIM3098          Ders        Zorunlu   2   3      0      3.5        3        0
+GEMİ İŞLETMECİLİĞİ I                       DUIM3104          Ders        Seçmeli   2   0      0       2         3        0
+GEMİ KİRALAMA VE BROKERLİK                 DUIM3021    Uygulamalı Ders   Zorunlu   3   1      0      3.5        5        0
+GEMİ MANEVRASI I                           DUIM3103          Ders        Seçmeli   2   0      0       2         3        0
+GEMİ YÖNETİMİ UYGULAMALARI I               DUIM3099          Ders        Zorunlu   1   0      2       2         2        0
+GEMİ YÜK İŞLEMLERİ I                       DUIM3100          Ders        Zorunlu   2   0      0       2         2        0
+GÜVENLİK VE KALİTE YÖNETİMİ                DUIM3101          Ders        Seçmeli   2   0      0       2         3        0
+İŞLETME İNGİLİZCESİ I                      GDUIM3011         Ders        Seçmeli   2   0      0       2         3        0
+İŞLETME İNGİLİZCESİ I                      İDUIM3011         Ders        Zorunlu   2   0      0       2         3        0
+İŞLETME MATEMATİĞİ                         DUIM3110          Ders        Seçmeli   2   0      0       2         3        0
+LOJİSTİK YÖNETİMİ                          DUIM3027    Uygulamalı Ders   Zorunlu   2   1      0      2.5        5        0
+SİYASİ DÜŞÜNCE TARİHİ                      DUIM3925          Ders        Zorunlu   3   0      0       3         3        0
+TERSANE İŞLETMECİLİĞİ                      DUIM3040          Ders        Seçmeli   2   0      0       2         3        0
+ULAŞTIRMA MÜHENDİSLİĞİ                     DUIM3025          Ders        Seçmeli   2   0      0       2         3        0
+ULUSLARARASI DENİZCİLİK SÖZLEŞMELERİ I     DUIM3102          Ders        Seçmeli   2   0      0       2         3        0
+                                                                                            TOPLAM   48         66
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+3. DENİZ STAJI                             DUIM3926         Staj         Zorunlu   0    0     0       0          3       0
+AÇIK DENİZ STAJI                           DUIM3113         Staj         Zorunlu   0   32     0      16         27       0
+AFET KÜLTÜRÜ                               ODAK0001         Ders         Seçmeli   2    0     0       2          2       0
+DENİZ TİCARET HUKUKU                       DUIM3037         Ders         Zorunlu   3    0     0       3          7       0
+DENİZCİLİK SİGORTALARI                     DUIM3042         Ders         Seçmeli   2    0     0       2          2       0
+DENİZCİLİKTE MÜŞTERİ İLİŞKİLERİ YÖNETİMİ   DUIM3135         Ders         Seçmeli   2    0     0       2          2       0
+FORVARDER İŞLETMECİLİĞİ                    DUIM3031         Ders         Seçmeli   2    0     0       2          2       0
+GEMİ VE ACENTE İŞLETMECİLİĞİ               DUIM3054         Ders         Zorunlu   3    0     0       3          5       0
+İŞ HUKUKU                                  DUIM3924         Ders         Seçmeli   2    0     0       2          2       0
+İŞ SAĞLIĞI VE GÜVENLİĞİ                    KIMU0081         Ders         Seçmeli   2    0     0       2          2       0
+İŞLETME İNGİLİZCESİ II                     DUIM3018         Ders         Seçmeli   2    0     0       2          2       0
+
+                                                                                                          Sayfa 2/4 24.06.2026 20:34:59
+LİMAN STAJI                                   429             Staj         Zorunlu   0       0          0     0         3        0
+LİMANLAR VE TERMİNALLER                     DUIM3033          Ders         Zorunlu   3       0          0     3         7        0
+ŞEHİR VE KÜLTÜR-İSTANBUL                    ODSK0001          Ders         Seçmeli   2       0          0     2         2        0
+TANKER İŞLETMECİLİĞİ                        DIMU3137          Ders         Seçmeli   2       0          0     2         2        0
+TÜRK DENİZCİLİK TARİHİ                      DUIM3107          Ders         Seçmeli   2       0          0     2         2        0
+                                                                                                  TOPLAM     45         72
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU      DERS TÜRÜ        TİP      T       U          L    TK        AKTS     GRUP
+BİLİMSEL ARAŞTIRMA TEKNİKLERİ               DUIM4064           Ders        Seçmeli   2       0          0     2         3        0
+BİTİRME PROJESİ I                           İDUIM4049          Ders        Zorunlu   0       4          0     2         8        0
+BİTİRME PROJESİ I                           GDUIM4049          Ders        Zorunlu   0       4          0     2         2        0
+DENİZ TURİZMİ VE MARİNA İŞLETMECİLİĞİ       DUIM4062           Ders        Seçmeli   2       0          0     2         3        0
+DENİZDE GÜVENLİK-İLERİ                      DUIM4119     Uygulamalı Ders   Zorunlu   1       1          0    1.5        1        0
+GEMİ İŞLETMECİLİĞİ II                       DUIM4120           Ders        Seçmeli   2       0          0     2         3        0
+GEMİ MAKİNALARI                             DUIM4121           Ders        Seçmeli   2       0          0     2         3        0
+GEMİ MANEVRASI II                           DUIM4122     Uygulamalı Ders   Zorunlu   1       1          0    1.5        2        0
+GEMİ YÖNETİMİ UYGULAMALARI II               DUIM4123           Ders        Zorunlu   2       0          2     3         2        0
+GEMİ YÜK İŞLEMLERİ II                       DUIM4124     Uygulamalı Ders   Zorunlu   1       1          0    1.5        2        0
+İLERİ SEYİR                                 DUIM4125           Ders        Seçmeli   2       0          0     2         3        0
+İŞLETME İNGİLİZCESİ III                     DUIM4134           Ders        Seçmeli   2       0          0     2         3        0
+PERSONEL YÖNETİMİ                           DUIM4082           Ders        Seçmeli   2       0          0     2         3        0
+RİSK YÖNETİMİ                               DUIM4133           Ders        Seçmeli   2       0          0     2         3        0
+TEDARİK ZİNCİRİ YÖNETİMİ                    DUIM4058           Ders        Seçmeli   2       0          0     2         3        0
+TERMİNAL OPERASYONLARI VE YÖNETİMİ          DUIM4060           Ders        Seçmeli   2       0          0     2         3        0
+ULAŞTIRMA SİSTEMLERİ VE TEKNİKLERİ          DUIM4038           Ders        Zorunlu   3       0          0     3         5        0
+ULUSLARARASI DENİZ HUKUKU                   DUIM4114           Ders        Seçmeli   2       0          0     2         3        0
+ULUSLARARASI DENİZCİLİK SÖZLEŞMELERİ II     DUIM4126           Ders        Seçmeli   2       0          0     2         3        0
+YATIRIM VE FİNANSMAN                        DUIM4035           Ders        Seçmeli   2       0          0     2         3        0
+YÖNEYLEM ARAŞTIRMASI                        DUIM4036           Ders        Zorunlu   3       0          0     3         5        0
+                                                                                                  TOPLAM    43,5        66
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU      DERS TÜRÜ        TİP      T       U          L    TK        AKTS     GRUP
+AFET KÜLTÜRÜ                                ODAK0001           Ders        Seçmeli   2       0          0     2         2        0
+BİTİRME PROJESİ II                          DUIM4050           Ders        Zorunlu   0       4          0     2         6        0
+BİTİRME PROJESİ II                          DUIM4050           Ders        Zorunlu   0       4          0     2         6        0
+DENİZ METEOROLOJİSİ II                      DUIM4117     Uygulamalı Ders   Zorunlu   2       1          0    2.5        3        0
+DENİZ TİCARET HUKUKU                        GDUIM3037          Ders        Seçmeli   2       0          0     2         2        0
+DENİZCİLİK İNGİLİZCESİ IV                   DUIM4127           Ders        Seçmeli   2       0          0     2         2        0
+DENİZCİLİK POLİTİKALARI                     DUIM4043           Ders        Seçmeli   2       0          0     2         3        0
+DENİZCİLİKTE KALİTE YÖNETİMİ                DUIM4066           Ders        Seçmeli   2       0          0     2         3        0
+ELEKTRONİK SEYİR II                         DUIM4128     Uygulamalı Ders   Zorunlu   1       1          0    1.5        2        0
+GEMİ İNŞA II                                DUIM4129           Ders        Seçmeli   2       0          0     2         2        0
+GEMİ KİRALAMA HUKUKU                        DUIM3030           Ders        Seçmeli   2       0          0     2         3        0
+GEMİ KİRALAMA VE BROKERLİK                  DUIM4130           Ders        Seçmeli   2       0          0     2         2        0
+GEMİ YÜK OPERASYONLARI                      DUIM4046     Uygulamalı Ders   Seçmeli   2       2          0     3         5        0
+İŞ ETÜDÜ                                    DUIM4048     Uygulamalı Ders   Zorunlu   2       1          0    2.5        4        0
+İŞARET DİLİ                                 ODID0001           Ders        Seçmeli   2       0          0     2         2        0
+KİMYASAL TANKER İŞLETMECİLİĞİ               DUIM4136           Ders        Seçmeli   2       0          0     2         2        0
+LİMAN İŞLETMELERİ YÖNETİMİ                  DUIM4045           Ders        Seçmeli   2       0          0     2         3        0
+LOJİSTİK                                    DUIM3027           Ders        Seçmeli   3       0          0     3         5        0
+SEKTÖR ANALİZİ                              DUIM4055     Uygulamalı Ders   Zorunlu   1       1          0    1.5        3        0
+SİSTEM SİMÜLASYONU                          DUIM3001           Ders        Seçmeli   2       0          0     2         3        0
+TEHLİKELİ YÜK TAŞIMACILIĞI                  DUIM4065           Ders        Seçmeli   2       0          0     2         3        0
+ULAŞTIRMA SİSTEMLERİ                        DUIM4131           Ders        Seçmeli   2       0          0     2         2        0
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0     3         5        0
+VARDİYA STANDARTLARI III                    DUIM4132           Ders        Seçmeli   2       0          0     2         2        0
+YATIRIM PLANLAMASI                          DUIM4017           Ders        Seçmeli   2       0          0     2         3        0
+YÖNEYLEM ARAŞTIRMASI UYGULAMALARI           DUIM4667           Ders        Seçmeli   2       2          0     3         5        0
+YÖNEYLEM ARAŞTIRMASINA GİRİŞ                DUIM4036           Ders        Seçmeli   3       0          0     3         5        0
+                                                                                                  TOPLAM     59         88
+
+                                                                                         GENEL TOPLAM       352,5       507
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+1       1       Dönemsel Seçmeli Ders Sayısı: 30
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 30
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 30
+
+                                                                                                                  Sayfa 3/4 24.06.2026 20:34:59
+2   3   Dönemsel Maksimum AKTS: 30
+2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Dönemsel Seçmeli Ders Sayısı: 30
+2   4   Dönemsel Maksimum AKTS: 30
+2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3   5   Dönemsel Seçmeli Ders Sayısı: 30
+3   5   Dönemsel Maksimum AKTS: 30
+3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3   6   Dönemsel Seçmeli Ders Sayısı: 10
+3   6   Dönemsel Maksimum AKTS: 30
+3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Dönemsel Seçmeli Ders Sayısı: 30
+4   7   Dönemsel Maksimum AKTS: 44
+4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Değişim Programı Dönemsel Maksimum AKTS: 20
+4   8   Dönemsel Seçmeli Ders Sayısı: 30
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 44
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Değişim Programı Dönemsel Maksimum AKTS: 20
+
+
+
+                                                                        İMZA
+
+
+
+
+                                                                Sayfa 4/4 24.06.2026 20:34:59
+

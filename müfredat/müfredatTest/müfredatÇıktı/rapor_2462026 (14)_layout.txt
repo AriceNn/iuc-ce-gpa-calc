@@ -1,0 +1,206 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : JEOLOJİ MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+FİZİK I                                     JEMU1900     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GENERAL CHEMISTRY                           JEMU1117           Ders           Zorunlu   3   0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli   1   0     0        0          1        1
+JEOLOJİYE GİRİŞ                            JEMU1009-İ    Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+MATHEMATICS I                               JEMU1115     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+TECHNICAL ENGLISH I                         JEMU1097           Ders           Zorunlu   2   0     0        2          3        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     26         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+FİZİK II                                    JEMU1901     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GENEL KİMYA LABORATUARI                     JEMU1911     Uygulamalı Ders      Zorunlu   0   0     3       1.5         4        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli   1   0     0        0          1        2
+KRİSTALOGRAFİ VE OPTİK MİNERALOJİ           JEMU1122           Ders           Zorunlu   2   0     2        3          6        0
+MATHEMATICS II                              JEMU1116     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+TECHNICAL ENGLISH II                        JEMU1098           Ders           Zorunlu   2   0     0        2          3        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM    23,5        34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+BİLİM FELSEFESİ VE TARİHİ                   JEMU2077           Ders           Seçmeli   2   0     0        2          2        3
+İŞ HUKUKU VE MESLEKİ ETİK                   JEMU2097           Ders           Zorunlu   2   0     0        2          3        0
+İŞLETME YÖNETİMİ                            JEMU2067           Ders           Seçmeli   2   0     0        2          2        3
+JEOLOJİ MÜHENDİSLİĞİNDE MALZEME BİLGİSİ    JEMU2122-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0
+MINERALOGY                                  JEMU2100     Uygulamalı Ders      Zorunlu   2   0     2        3          5        0
+PETROGRAFİ                                  JEMU2098           Ders           Zorunlu   2   0     2        3          6        0
+STRATİGRAFİ                                 JEMU2134           Ders           Zorunlu   1   0     2        2          4        0
+TARİHSEL JEOLOJİ VE PALEONTOLOJİ            JEMU2015           Ders           Zorunlu   2   0     2        3          6        0
+                                                                                                TOPLAM    19,5        32
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+İŞ SAĞLIĞI VE GÜVENLİĞİ                    JEMU2904-İ          Ders           Seçmeli   2   0     0        2          2        4
+KARİYER PLANLAMA                            ODKP0001           Ders           Seçmeli   1   0     0        1          2        0
+KAYA MEKANİĞİ                              JEMU2014-İ    Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0
+KURUM STAJI                                   500              Staj           Zorunlu   0   0     0        0          2        0
+MÜHENDİSLİK EKONOMİSİ                       JEMU2132           Ders           Seçmeli   2   0     0        2          2        4
+PETROLOJİ                                   JEMU2133           Ders           Zorunlu   2   0     2        3          6        0
+PLATE TECTONICS                             JEMU2103           Ders           Zorunlu   2   0     0        2          4        0
+SEDİMENTOLOJİ                               JEMU2135           Ders           Zorunlu   2   1     0       2.5         6        0
+STRUCTURAL GEOLOGY                          JEMU2102     Uygulamalı Ders      Zorunlu   3   2     0        4          7        0
+                                                                                                TOPLAM     19         35
+                                                                                                                Sayfa 1/3 24.06.2026 20:36:09
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+BİYOSTRATİGRAFİ                             JEMU3025           Ders        Seçmeli   2       0          0    2         3        5
+COMPUTER APPLICATIONS IN EARTH SCIENCES     JEMU3076           Ders        Zorunlu   1       2          0    2         3        0
+EARTHQUAKE GEOLOGY                          JEMU3106           Ders        Seçmeli   2       0          0    2         3        9
+HİDROJEOLOJİ                               JEMU3029-İ    Uygulamalı Ders   Zorunlu   2       2          0    3         4        0
+HYDROLOGY                                   JEMU3111           Ders        Seçmeli   1       2          0    2         3        9
+JEOKİMYA                                    JEMU3024     Uygulamalı Ders   Zorunlu   2       2          0    3         5        0
+JEOLOJİ MÜHENDİSLİĞİNDE DİNAMİK             JEMU3074           Ders        Seçmeli   2       0          0    2         3        5
+JEOLOJİ MÜHENDİSLİĞİNDE STATİK              JEMU3075           Ders        Seçmeli   2       0          0    2         3        5
+JEOMORFOLOJİ                                JEMU3027           Ders        Seçmeli   2       0          0    2         3        5
+PRINCIPLE OF GEOPHYSICS                     JEMU3104     Uygulamalı Ders   Zorunlu   1       2          0    2         4        0
+SAHADA JEOLOJİK GÖZLEM VE ÖLÇÜM
+                                            JEMU3077           Ders        Seçmeli   1       2          0    2         3        5
+TEKNİKLERİ
+SONDAJ BİLGİSİ                             JEMU3136-İ    Uygulamalı Ders   Zorunlu   1       2          0    2         3        0
+ZEMİN MEKANİĞİ                              JEMU3022     Uygulamalı Ders   Zorunlu   2       2          0    3         5        0
+                                                                                                  TOPLAM    29         45
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+DATA COLLECTION AND EVOLUTION IN
+                                            JEMU3108           Ders        Seçmeli   2       0          0    2         4        10
+GEOTECHNICS
+EKONOMİK JEOLOJİ                            JEMU3063           Ders        Zorunlu   2       0          1   2.5        3         0
+FOTOJEOLOJİ                                 JEMU3028     Uygulamalı Ders   Seçmeli   1       2          0    2         4         6
+GEMOLOGY                                    JEMU3109           Ders        Seçmeli   2       0          0    2         4        10
+GEOLOGY OF TÜRKİYE                          JEMU3066           Ders        Zorunlu   3       0          0    3         4         0
+JEOİSTATİSTİK                               JEMU3015     Uygulamalı Ders   Seçmeli   1       2          0    2         4         6
+JEOLOJİ MÜHENDİSLİĞİNDE HARİTA BİLGİ
+                                            JEMU3065           Ders        Seçmeli   1       2          0    2         4        6
+SİSTEMLERİ
+JEOLOJİ MÜHENDİSLİĞİNDE MUKAVEMET           JEMU3062           Ders        Seçmeli   2       0          0    2         4         6
+JEOLOJİK HARİTA KAMPI                         329              Staj        Zorunlu   0       0          0    0         3         0
+MÜHENDİSLİK JEOLOJİSİ                       JEMU3031     Uygulamalı Ders   Zorunlu   2       2          0    3         3         0
+ORE DEPOSITS                                JEMU3064           Ders        Zorunlu   2       0          2    3         5         0
+SAHA JEOLOJİSİ                             JEMU3139-İ    Uygulamalı Ders   Zorunlu   2       3          0   3.5        6         0
+SUBSURFACE GEOLOGY                          JEMU3110           Ders        Seçmeli   1       2          0    2         4        10
+TEKNİK ÇİZİM VE MODELLEME                  JEMU3140-İ    Uygulamalı Ders   Seçmeli   1       2          0    2         4         6
+                                                                                                  TOPLAM    31         56
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+BARAJ JEOLOJİSİ                            JEMU4043-İ          Ders        Seçmeli   3       0          0    3         5         7
+BİTİRME PROJESİ I                          JEMU4063-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         4         0
+ÇEVRE JEOLOJİSİ                            JEMU4036-İ          Ders        Zorunlu   2       0          0    2         3         0
+FOSİL YAKITLAR JEOLOJİSİ                   JEMU4144-İ          Ders        Zorunlu   2       0          0    2         3         0
+HEYELAN JEOLOJİSİ                          JEMU4039-İ          Ders        Seçmeli   3       0          0    3         5         7
+HİDROJEOKİMYA                              JEMU4042-İ          Ders        Seçmeli   3       0          0    3         5         7
+JEOLOJİK HARİTALARIN YORUMLANMASI          JEMU4041-İ          Ders        Seçmeli   3       0          0    3         5         7
+MADENCİLİK BİLGİSİ                         JEMU4040-İ          Ders        Seçmeli   3       0          0    3         5         7
+MİKROPALEONTOLOJİ                          JEMU4045-İ    Uygulamalı Ders   Seçmeli   2       0          2    3         5         7
+MORPHOTECTONICS                             JEMU4114           Ders        Seçmeli   3       0          0    3         5        11
+TÜRKİYE METALİK MADENLERİ                  JEMU4070-İ          Ders        Seçmeli   3       0          0    3         5         7
+                                                                                                  TOPLAM    30         50
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+BİTİRME PROJESİ II                          JEMU4064     Uygulamalı Ders   Zorunlu   0       4          0    2         3         0
+JEOTERMAL SİSTEMLER                         JEMU4052           Ders        Seçmeli   3       0          0    3         5         8
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0    1         2         0
+KENT JEOLOJİSİ                              JEMU4056           Ders        Seçmeli   3       0          0    3         5         8
+KÖMÜR JEOLOJİSİ                             JEMU4049           Ders        Seçmeli   3       0          0    3         5         8
+MADEN ARAMALARI VE DEĞERLENDİRME            JEMU4053     Uygulamalı Ders   Seçmeli   2       2          0    3         5         8
+STRUCTURAL PETROLOGY                        JEMU4113     Uygulamalı Ders   Seçmeli   2       0          2    3         5        12
+TIBBİ JEOLOJİ                               JEMU4051           Ders        Seçmeli   3       0          0    3         5         8
+TÜNEL JEOLOJİSİ                             JEMU4050           Ders        Seçmeli   3       0          0    3         5         8
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0    3         5         8
+VOLCANOLOGY                                 JEMU4112           Ders        Seçmeli   3       0          0    3         5        12
+                                                                                                  TOPLAM    30         50
+
+                                                                                         GENEL TOPLAM       208        336
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+                                                                                                                 Sayfa 2/3 24.06.2026 20:36:09
+    -   2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+    -   7. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+    -   8. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+1   1   Dönemsel Seçmeli Ders Sayısı: 10
+1   1   Dönemsel Maksimum AKTS: 30
+1   1   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1   1   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1   2   Dönemsel Seçmeli Ders Sayısı: 10
+1   2   Dönemsel Maksimum AKTS: 30
+1   2   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1   2   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2   3   Dönemsel Seçmeli Ders Sayısı: 10
+2   3   Dönemsel Maksimum AKTS: 30
+2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Dönemsel Seçmeli Ders Sayısı: 10
+2   4   Dönemsel Maksimum AKTS: 30
+2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3   5   Dönemsel Seçmeli Ders Sayısı: 10
+3   5   Dönemsel Maksimum AKTS: 30
+3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3   6   Dönemsel Seçmeli Ders Sayısı: 10
+3   6   Dönemsel Maksimum AKTS: 30
+3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Dönemsel Seçmeli Ders Sayısı: 10
+4   7   Dönemsel Maksimum AKTS: 44
+4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Dönemsel Seçmeli Ders Sayısı: 10
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 44
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                        İMZA
+
+
+
+
+                                                                Sayfa 3/3 24.06.2026 20:36:09
+

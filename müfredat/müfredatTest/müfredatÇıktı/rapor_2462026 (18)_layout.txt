@@ -1,0 +1,253 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : MAKİNE MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+ATÖLYE STAJI                                  419              Staj           Zorunlu   0   0     0        0          1        0
+FİZİK I                                     MKMU1900     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GENEL KİMYA                                 MKMU1906           Ders           Zorunlu   3   0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli   1   0     0        0          1        0
+INTRODUCTION TO MECHANICAL ENGINEERING      MKMU1077           Ders           Zorunlu   2   0     0        2          3        0
+INTRODUCTION TO SELECTED RESEARCH TOPICS
+                                            MKMU1921           Ders           Zorunlu   2   0     0        2          2        0
+IN MECHANICAL ENGINEERING
+LİNEER CEBİR                                MKMU1001           Ders           Zorunlu   3   0     0        3          3        0
+MATEMATİK I                                 MKMU1902     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     27         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+FİZİK II                                    MKMU1901     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli   1   0     0        0          1        1
+İSTATİSTİK VE DENEYSEL VERİ ANALİZİ         MKMU1922           Ders           Zorunlu   2   0     0        2          2        0
+MATEMATİK II                                MKMU1903     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+STATİK                                      MKMU1003     Uygulamalı Ders      Zorunlu   3   1     0       3.5         6        0
+TEKNİK RESİM                                MKMU1919     Uygulamalı Ders      Zorunlu   3   1     0       3.5         5        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     26         34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                            MKMU2920     Uygulamalı Ders      Zorunlu   2   0     2        3          5        0
+GİRİŞ
+BİLİM VE TEKNOLOJİ TARİHİ I                 MKMU2925           Ders           Seçmeli   2   0     0        2          2        2
+DYNAMICS                                    MKMU2081           Ders           Zorunlu   3   0     0        3          4        0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+İMALAT STAJI                                  420              Staj           Zorunlu   0   0     0        0          2        0
+MAKİNE VE MEDENİYET FELSEFESİ               MKMU2924           Ders           Seçmeli   2   0     0        2          2        2
+MATEMATİK III                               MKMU2004           Ders           Zorunlu   4   0     0        4          6        0
+MATERIALS SCIENCE                           MKMU2080           Ders           Zorunlu   3   0     0        3          3        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli   2   0     0        2          3        0
+TEKNİK RESİM UYGULAMALARI                   MKMU2008     Uygulamalı Ders      Zorunlu   1   1     0       1.5         2        0
+THERMODYNAMICS                              MKMU2079           Ders           Zorunlu   4   0     0        4          6        0
+                                                                                                TOPLAM    33,5        47
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+APPLIED THERMODYNAMICS                      MKMU2092           Ders           Seçmeli   3   0     0        3          4        4
+
+                                                                                                                Sayfa 1/4 24.06.2026 20:37:09
+DİFERANSİYEL DENKLEMLER                   MKMU2922          Ders        Zorunlu   4   0     0       4          6       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]      PFOD0008    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+ELEKTRİK MÜHENDİSLİĞİNE GİRİŞ             MKMU2012    Uygulamalı Ders   Zorunlu   4   1     0      4.5         5       0
+ENGINEERING MATERIALS                     MKMU2094          Ders        Seçmeli   3   0     0       3          4       5
+KARİYER PLANLAMA                          ODKP0001          Ders        Seçmeli   1   0     0       1          2       0
+MATERIALS APPLICATIONS                    MKMU2095          Ders        Seçmeli   3   0     0       3          4       5
+ÖĞRETMENLİK UYGULAMASI [PF]               PFOD0009    Uygulamalı Ders   Seçmeli   1   8     0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]              PFOD0006    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]             PFOD0007    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+RIGID BODY DYNAMICS                       MKMU2923          Ders        Zorunlu   4   0     0       4          5       0
+SINIF YÖNETİMİ [PF]                       PFOD0005    Formasyon Dersi   Seçmeli   2   0     0       2          3       0
+STRENGTH OF MATERIALS                     MKMU2091    Uygulamalı Ders   Zorunlu   3   1     0      3.5         6       0
+THERMIC TURBOMACHINERY                    MKMU2093          Ders        Seçmeli   3   0     0       3          4       4
+                                                                                          TOPLAM   45         65
+
+5. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AKIŞKANLAR MEKANİĞİ                       MKMU3013          Ders        Zorunlu   3   0     0       3         3        0
+BİLİM VE TEKNOLOJİ TARİHİ II              MKMU3926          Ders        Seçmeli   2   0     0       2         2        0
+DYNAMICS OF MACHINERY AND MECHANISMS      MKMU3084          Ders        Zorunlu   4   0     0       4         6        0
+İŞ HUKUKU                                 MKMU3924          Ders        Seçmeli   2   0     0       2         2        6
+İŞ SAĞLIĞI VE GÜVENLİĞİ                   MKMU3904          Ders        Seçmeli   2   0     0       2         2        6
+İŞLETME-ORGANİZASYON STAJI                  421             Staj        Zorunlu   0   0     0       0         2        0
+MAKİNA ELEMANLARI I                       MKMU3016    Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0
+MAKİNE LABORATUVARI I                     MKMU3025    Uygulamalı Ders   Zorunlu   1   0     3      2.5        4        0
+NUMERICAL ANALYSIS                        MKMU3083    Uygulamalı Ders   Zorunlu   3   1     0      3.5        4        0
+ÜRETİM TEKNİKLERİ                         MKMU3017          Ders        Zorunlu   3   0     0       3         4        0
+                                                                                          TOPLAM   25,5       34
+
+6. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİLGİSAYAR DESTEKLİ MEKANİK ANALİZ        MKMU3097          Ders        Seçmeli   3   0     0       3         4        8
+HİDROLİK MAKİNALAR                        MKMU3066          Ders        Seçmeli   3   0     0       3         4        7
+ISI TRANSFERİ                             MKMU3022          Ders        Zorunlu   4   0     0       4         6        0
+MAKİNA ELEMANLARI II                      MKMU3023    Uygulamalı Ders   Zorunlu   3   1     0      3.5        6        0
+MAKİNA LABORATUAR II                      MKMU3027    Uygulamalı Ders   Zorunlu   1   0     3      2.5        5        0
+MAKİNE ÖĞRENMESİNE GİRİŞ                  MKMU3099          Ders        Seçmeli   3   0     0       3         4        8
+METAL ŞEKİLLENDİRME VE BİRLEŞTİRME TEK.   MKMU3024          Ders        Seçmeli   3   0     0       3         4        8
+MÜHENDİSLİKTE ŞEKİLLENDİRME KALIPLARI     MKMU3067          Ders        Seçmeli   3   0     0       3         4        8
+SYSTEM DYNAMICS AND CONTROL               MKMU3096          Ders        Zorunlu   4   0     0       4         5        0
+UYGULAMALI AKIŞKANLAR MEKANİĞİ            MKMU3021          Ders        Seçmeli   3   0     0       3         4        7
+                                                                                          TOPLAM   32         46
+
+7. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANALYTICAL MECHANICS                      MKMU4084          Ders        Seçmeli   3   0     0       3         4         9
+BİLGİSAYAR DESTEKLİ İMALAT                MKMU4093          Ders        Seçmeli   3   0     0       3         4        10
+BİTİRME PROJESİ I                         MKMU4029    Uygulamalı Ders   Zorunlu   0   4     0       2         6         0
+C/C++ PROGRAMMING FOR MECHANICAL
+                                          MKMU4095         Ders         Seçmeli   3   0     0       3         4        9
+ENGINEERS
+COMPUTER AIDED DESIGN                     MKMU4112         Ders         Seçmeli   3   0     0       3         4         9
+ENDÜSTRİYEL KONTROL VE OTOMASYON I        MKMU4063         Ders         Seçmeli   3   0     0       3         4        10
+ENDÜSTRİYEL PROBLEMLER VE MÜHENDİSLİK
+                                          MKMU4095         Ders         Seçmeli   3   0     0       3         4        10
+YAKLAŞIMLAR
+FABRİKA TASARIMI                          MKMU4092         Ders         Seçmeli   3   0     0       3         4        10
+GAZ DİNAMİĞİ                              MKMU4111         Ders         Seçmeli   3   0     0       3         4        10
+INTRODUCTION TO ROBOTICS                  MKMU4090         Ders         Seçmeli   3   0     0       3         4         9
+INTRODUCTION TO SMART MATERIALS           MKMU4089         Ders         Seçmeli   3   0     0       3         4         9
+ISITMA SİSTEMLERİ                         MKMU4055         Ders         Seçmeli   3   0     0       3         4        10
+İSTATİSTİK                                MKMU4034         Ders         Seçmeli   3   0     0       3         4        10
+KAYNAK TASARIMI VE İMALATI                MKMU4091         Ders         Seçmeli   3   0     0       3         4        10
+MAK.MÜH.BİLGİSAYAR UYG.                   MKMU4026         Ders         Seçmeli   3   0     0       3         4        10
+MAKİNE MÜHENDİSLİĞİNDE İŞARET İŞLEME      MKMU4075         Ders         Seçmeli   3   0     0       3         4        10
+MEKANİK SİSTEM TASARIM PROJESİ            MKMU4115         Ders         Zorunlu   0   4     0       2         4         0
+MODELLING AND SIMULATION OF DYNAMIC
+                                          MKMU4085         Ders         Seçmeli   3   0     0       3         4        9
+SYSTEM
+MOTORLAR                                  MKMU4073         Ders         Seçmeli   3   0     0       3         4        10
+TENSOR ANALYSIS                           MKMU4086         Ders         Seçmeli   3   0     0       3         4         9
+TRANSPORT TEKNİĞİ                         MKMU4094         Ders         Seçmeli   3   0     0       3         4        10
+VENTILATION SYSTEMS                       MKMU4088         Ders         Seçmeli   3   0     0       3         4         9
+YENİLENEBİLİR ENERJİ KAYNAKLARI           MKMU4032         Ders         Seçmeli   3   0     0       3         4        10
+                                                                                          TOPLAM   67         94
+
+8. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AERODİNAMİK                               MKMU4108         Ders         Seçmeli   3   0     0       3         4        12
+AIR CONDITIONING TECHNIQUE                MKMU4100         Ders         Seçmeli   3   0     0       3         4        11
+                                                                                                        Sayfa 2/4 24.06.2026 20:37:09
+AKUSTİK                                     MKMU4070           Ders        Seçmeli   3       0          0    3         4        12
+BİTİRME PROJESİ II                          MKMU4038     Uygulamalı Ders   Zorunlu   0       4          0    2         3         0
+COMPUTER AIDED ENGINEERING                  MKMU4109           Ders        Seçmeli   3       0          0    3         4        11
+CONTROL OF MECHANICAL SYSTEMS               MKMU4102           Ders        Seçmeli   3       0          0    3         4        11
+ENDÜSTRİYEL KONTROL VE OTOMASYON II         MKMU4065           Ders        Seçmeli   3       0          0    3         4        12
+FINITE ELEMENT ANALYSIS                     MKMU4098           Ders        Seçmeli   3       0          0    3         4        11
+HİDROJEN ENERJİSİ VE EKONOMİSİ              MKMU4076           Ders        Seçmeli   3       0          0    3         4        12
+INTRODUCTION TO COMPOSITE MATERIALS         MKMU4103           Ders        Seçmeli   3       0          0    3         4        11
+INTRODUCTION TO FRACTURE MECHANICS          MKMU4114           Ders        Seçmeli   3       0          0    3         4        11
+INTRODUCTION TO MECHATRONIC SYSTEM DESIGN   MKMU7071           Ders        Seçmeli   3       0          0    3         4        11
+ISI DEĞİŞTİRİCİLERİ                         MKMU4042           Ders        Seçmeli   3       0          0    3         4        12
+ISIL SİSTEM TASARIM PROJESİ                 MKMU4116           Ders        Zorunlu   0       4          0    2         4         0
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0    1         2         0
+MAKİNA MÜH. KISMİ DİFERANSİYEL DENKLEMLER   MKMU4048           Ders        Seçmeli   3       0          0    3         4        12
+MAKİNE MÜHENDİSLİĞİNDE İMALAT
+                                            MKMU4044           Ders        Seçmeli   3       0          0    3         5        13
+UYGULAMALARI
+MECHANICAL VIBRATIONS                       MKMU4099           Ders        Seçmeli   3       0          0    3         4        11
+MİKRO VE NANO AKIŞKAN SİSTEMLERİ            MKMU4059           Ders        Seçmeli   3       0          0    3         4        12
+MÜHENDİSLİK EKONOMİSİ                       MKMU4113           Ders        Seçmeli   3       0          0    3         5        13
+MÜHENDİSLİKTE KALİTE                        MKMU4049           Ders        Seçmeli   3       0          0    3         4        12
+OBJECT ORIENTED PROGRAMMING IN MECHANICAL
+                                            MKMU4101           Ders        Seçmeli   3       0          0    3         4        11
+ENGINEERING
+ÖLÇME TEKNİĞİ                               MKMU4047           Ders        Seçmeli   3       0          0    3         4        12
+RÜZGAR ENERJİSİ                             MKMU4056           Ders        Seçmeli   3       0          0    3         4        12
+SOĞUTMA İLKELERİ                            MKMU4045           Ders        Seçmeli   3       0          0    3         4        12
+TAHRİBATSIZ MUAYENE YÖNTEMLERİ              MKMU4046           Ders        Seçmeli   3       0          0    3         4        12
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0    3         5        13
+                                                                                                  TOPLAM    77        108
+
+                                                                                         GENEL TOPLAM       333        462
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       0. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 31
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Değişim Programı Dönemsel Maksimum AKTS: 44
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+                                                                                                                 Sayfa 3/4 24.06.2026 20:37:09
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 44
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Değişim Programı Dönemsel Maksimum AKTS: 44
+
+
+
+                                                              İMZA
+
+
+
+
+                                                      Sayfa 4/4 24.06.2026 20:37:09
+

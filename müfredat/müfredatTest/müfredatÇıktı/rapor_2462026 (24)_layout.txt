@@ -1,0 +1,301 @@
+                                                      T.C.
+                                             İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                           SAĞLIK BİLİMLERİ FAKÜLTESİ
+
+                                                   MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                       Tarih :         24.06.2026
+Diploma Program Adı       : FİZYOTERAPİ VE REHABİLİTASYON, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+1. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I         ODAI0001       Ortak Ders        Zorunlu         2   0     0        2          2        0
+BESLENME                                     FITR1046          Ders           Zorunlu         1   0     0        1          1        0
+BİLGİSAYAR VE UYGULAMALARI                   FITR1137          Ders           Seçmeli         2   0     0        2          3        1
+BİYOİSTATİSTİK                               FITR1008          Ders           Zorunlu         1   0     0        1          2        0
+DAVRANIŞ BİLİMLERİ                           FITR1006          Ders           Zorunlu         1   0     0        1          1        0
+FİZİK                                        FITR1004          Ders           Zorunlu         1   0     0        1          1        0
+FİZİK TEDAVİYE GİRİŞ                         FITR1007          Ders           Zorunlu         2   0     0        2          3        0
+FİZYOLOJİ I                                  FITR1003          Ders           Zorunlu         2   2     0        3          3        0
+GÜZEL SANATLAR I                             ODGS0001       Ortak Ders        Seçmeli         1   0     0        1          1        3
+İŞARET DİLİ                                  ODYO1065          Ders           Seçmeli         2   0     0        2          2        2
+LOKOMOTOR SİSTEM ANATOMİSİ                   FITR1002          Ders           Zorunlu         2   2     0        3          3        0
+MİKROBİYOLOJİ                                FITR1005          Ders           Zorunlu         2   0     0        2          2        0
+OBEZİTE VE KORUYUCU YAKLAŞIMLAR              FITR1017          Ders           Seçmeli         2   0     0        2          2        2
+SAĞLIK İÇİN FİZİKSEL UYGUNLUK                FITR1030          Ders           Seçmeli         1   0     0        1          1        3
+SUNUM VE İLETİŞİM BECERİLERİ                 FITR1139          Ders           Seçmeli         2   0     0        2          3        1
+TÜRK DİLİ I                                  ODTD0001       Ortak Ders        Zorunlu         2   0     0        2          2        0
+TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADELE      FITR1140          Ders           Zorunlu         2   0     0        2          2        0
+YABANCI DİL I                                ODYD0001       Ortak Ders        Zorunlu         2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             ODAI0001       Ortak Ders        Seçmeli         2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I          ODTD0001       Ortak Ders        Seçmeli         2   0     0        2          2        0
+                                                                                                      TOPLAM     36         40
+
+2. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II        ODAI0002       Ortak Ders        Zorunlu         2   0     0        2          2        0
+BİYOFİZİK                                    FITR1133          Ders           Zorunlu         2   0     0        2          2        0
+BİYOKİMYA                                    FITR1047          Ders           Zorunlu         2   0     0        2          2        0
+BİYOMEKANİK                                  FITR1138          Ders           Zorunlu         2   0     0        2          2        0
+ENGELLİLERDE SPOR                            FITR1033          Ders           Seçmeli         2   0     0        2          2        4
+ENGELLİLİK VE YAŞAM                          FITR1136          Ders           Seçmeli         2   0     0        2          2        5
+FİZYOLOJİ II                                 FITR1010          Ders           Zorunlu         2   2     0        3          3        0
+FİZYOTERAPİ VE REHABİLİTASYONDA ETİK
+                                             FITR1015          Ders           Zorunlu         1   0     0        1          1        0
+PRENSİPLERİ
+GENEL ANATOMİ                                FITR1009          Ders           Zorunlu         2   2     0        3          3        0
+GÜNLÜK YAŞAM AKTİVİTELERİ                    FITR1134          Ders           Zorunlu         2   0     0        2          2        0
+GÜZEL SANATLAR II                            ODGS0002       Ortak Ders        Seçmeli         1   0     0        1          1        6
+HİSTOLOJİ                                    FITR1011          Ders           Zorunlu         2   0     0        2          2        0
+İLETİŞİM BECERİLERİ                          ODBİB001       Ortak Ders        Seçmeli         2   0     0        2          2        5
+PATOLOJİ                                     FITR1012          Ders           Zorunlu         2   0     0        2          2        0
+POSTÜR VE FARKINDALIK                        FITR1031          Ders           Seçmeli         2   0     0        2          2        4
+SAĞLIKLI YAŞLANMA                            FITR1019          Ders           Seçmeli         2   0     0        2          2        5
+SPOR İÇİN FİZİKSEL UYGUNLUK                  FITR1032          Ders           Seçmeli         1   0     0        1          1        6
+TEMEL YAPAY ZEKA                             ODBYZ001       Ortak Ders        Seçmeli         2   0     0        2          2        4
+TÜRK DİLİ II                                 ODTD0002       Ortak Ders        Zorunlu         2   0     0        2          2        0
+YABANCI DİL II                               ODYD0002       Ortak Ders        Zorunlu         2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             ODAI0002       Ortak Ders        Seçmeli         2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II         ODTD0002       Ortak Ders        Seçmeli         2   0     0        2          2        0
+                                                                                                      TOPLAM     43         43
+
+3. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+AİLE VE ÇOCUK SAĞLIĞI                        FITR2034          Ders           Seçmeli         2   0     0        2          2        8
+AKUATERAPİ                                   FITR2033          Ders           Seçmeli         2   0     0        2          2        7
+BALNEOLOJİ VE TIBBİ KLİMATOLOJİ              FITR2023          Ders           Seçmeli         2   0     0        2          2        7
+EGZERSİZ FİZYOLOJİSİ                         FITR2001          Ders           Zorunlu         1   0     0        1          2        0
+
+                                                                                                                      Sayfa 1/4 24.06.2026 20:38:32
+EĞİTİM PSİKOLOJİSİ [PF]                    PFOD0003    Formasyon Dersi   Seçmeli   3   0      0      3          4        17
+EĞİTİME GİRİŞ [PF]                         PFOD0001    Formasyon Dersi   Seçmeli   3   0      0      3          4        17
+FİZİKSEL MODALİTELER VE ELEKTROTERAPİ I    FITR2019          Ders        Zorunlu   2   2      0      3          3         0
+FİZYOTERAPİDE ÖLÇME VE DEĞERLENDİRME
+                                           FITR2024         Ders         Zorunlu   2   2      0      3          4        0
+YÖNTEMLERİ I
+FONKSİYONEL ANATOMİ VE KİNEZYOLOJİ         FITR2021          Ders        Zorunlu   2   0      0      2          2         0
+İLK YARDIM                                 FITR2139          Ders        Zorunlu   2   0      0      2          2         0
+NORMAL MOTOR GELİŞİM                       FITR2032          Ders        Zorunlu   2   0      0      2          2         0
+NÖROANATOMİ                                FITR2140          Ders        Zorunlu   1   0      0      1          2         0
+ORTOPEDİ                                   FITR2022          Ders        Zorunlu   2   0      0      2          2         0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]            PFOD0002    Formasyon Dersi   Seçmeli   3   0      0      3          4        17
+ÖĞRETİM TEKNOLOJİLERİ [PF]                 PFOD0004    Formasyon Dersi   Seçmeli   2   0      0      2          3        17
+REHABİLİTASYONDA PSİKOLOJİ                 FITR2049          Ders        Seçmeli   2   0      0      2          2         8
+TEDAVİ HAREKETLERİ VE PRENSİPLERİ I        FITR2017          Ders        Zorunlu   2   2      0      3          4         0
+TIBBİ MASAJ                                FITR2018          Ders        Zorunlu   1   2      0      2          3         0
+                                                                                            TOPLAM   40         49
+
+4. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+DANS VE MÜZİK TERAPİ                       FITR2135          Ders        Seçmeli   2   0      0      2          2        10
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008    Formasyon Dersi   Seçmeli   3   0      0      3          4        18
+FİZİKSEL MODALİTELER VE ELEKTROTERAPİ II   FITR2026          Ders        Zorunlu   2   2      0      3          3         0
+FİZYOTERAPİDE ÖLÇME VE DEĞERLENDİRME
+                                           FITR2029         Ders         Zorunlu   2   2      0      3          3        0
+YÖNTEMLERİ II
+İÇ VE CERRAHİ HASTALIKLAR                  FITR2052          Ders        Zorunlu   2    0     0      2           2        0
+KARİYER PLANLAMA                           FITR2134          Ders        Seçmeli   1    0     0      1           2        9
+KLİNİK NÖROLOJİ VE NÖROŞİRURJİ             FITR2027          Ders        Zorunlu   2    0     0      2           2        0
+MANİPULASYON VE MOBİLİZASYON               FITR2136          Ders        Zorunlu   1    2     0      2           3        0
+ÖĞRETMENLİK UYGULAMASI [PF]                PFOD0009    Uygulamalı Ders   Seçmeli   1    8     0      5          10       18
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3    0     0      3           4       18
+PATOLOJİK KİNEZYOLOJİ                      FITR2031          Ders        Zorunlu   2    0     0      2           2        0
+REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3    0     0      3           4       18
+ROMATOLOJİ                                 FITR2028          Ders        Zorunlu   1    0     0      1           1        0
+SAĞLIK İÇİN FİZİKSEL AKTİVİTE              FITR2035          Ders        Seçmeli   1    0     0      1           2        9
+SAĞLIKTA YAPAY ZEKA                        FITR2079          Ders        Seçmeli   2    0     0      2           2       10
+SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2    0     0      2           3       18
+SPORCU SAĞLIĞI                             FITR2050          Ders        Zorunlu   2    0     0      2           2        0
+TEDAVİ HAREKETLERİ VE PRENSİPLERİ II       FITR2025          Ders        Zorunlu   2    2     0      3           3        0
+ZORUNLU YAZ STAJI                          FITR2137          Staj        Zorunlu   0   10     0      5           5        0
+                                                                                            TOPLAM   47         59
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ERGOTERAPİ                                 FITR3149         Ders         Seçmeli   2   0      0      2          3        11
+FİZYOTERAPİDE ÖZEL KONULAR I               FITR3133         Ders         Zorunlu   1   0      0      1          2         0
+HALK SAĞLIĞINDA REHABİLİTASYON             FITR3150         Ders         Zorunlu   2   0      0      2          3         0
+KADIN DOĞUM HASTALIKLARI VE
+                                           FITR3055         Ders         Zorunlu   2   0      0      2          3        0
+REHABİLİTASYON
+KONUŞMA TERAPİSİ                           FITR3057         Ders         Seçmeli   2   0      0      2          3        12
+NÖROFİZYOLOJİK YAKLAŞIMLAR I               FITR3045         Ders         Zorunlu   2   4      0      4          4         0
+NÖROLOJİK HASTALIKLAR VE REHABİLİTASYONU   FITR3032         Ders         Zorunlu   2   2      0      3          3         0
+ONKOLOJİK FİZYOTERAPİ VE REHABİLİTASYON    FITR3152         Ders         Seçmeli   2   0      0      2          3        12
+ORTEZ REHABİLİTASYONU                      FITR3056         Ders         Zorunlu   1   2      0      2          3         0
+ORTOPEDİK HASTALIKLAR VE REHABİLİTASYONU   FITR3053         Ders         Zorunlu   2   2      0      3          3         0
+PEDİATRİK HASTALIKLAR VE REHABİLİTASYONU   FITR3054         Ders         Zorunlu   2   2      0      3          3         0
+REHABİLİTASYONDA SON TEKNOLOJİLERİN
+                                           FITR3137         Ders         Seçmeli   2   0      0      2          3        11
+KULLANIMI
+SAĞLIKTA GİRİŞİMCİLİK                      FITR3148         Ders         Seçmeli   2   0      0      2          3        12
+                                                                                            TOPLAM   30         39
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ALTERNATİF TEDAVİ YAKLAŞIMLARI             FITR3048         Ders         Seçmeli   2   0      0      2          2        14
+ENDÜSTRİDE FİZYOTERAPİ VE REHABİLİTASYON   FITR3041         Ders         Seçmeli   2   0      0      2          2        14
+FİZYOTERAPİDE ÖZEL KONULAR II              FITR3142         Ders         Zorunlu   1   0      0      1          1         0
+FİZYOTERAPİDE REKREASYONEL AKTİVİTELER     FITR3037         Ders         Seçmeli   2   0      0      2          2        13
+FİZYOTERAPİSTLER İÇİN FARMAKOLOJİ          FITR3140         Ders         Zorunlu   1   0      0      1          1         0
+GERİATRİK REHABİLİTASYON                   FITR3130         Ders         Zorunlu   1   0      0      1          1         0
+HASTA İLE İLETİŞİM                         FITR3147         Ders         Seçmeli   2   0      0      2          2        14
+KARDİYAK REHABİLİTASYONU                   FITR3047         Ders         Zorunlu   2   0      0      2          2         0
+KLİNİK TANI YÖNTEMLERİ                     FITR3141         Ders         Zorunlu   1   0      0      1          1         0
+MESLEKİ REHABİLİTASYON                     FITR3039         Ders         Seçmeli   2   0      0      2          2        13
+NÖROFİZYOLOJİK YAKLAŞIMLAR II              FITR3050         Ders         Zorunlu   2   4      0      4          4         0
+NÖROŞİRURJİK HASTALIKLAR VE
+                                           FITR3044         Ders         Zorunlu   2   0      0      2          2        0
+REHABİLİTASYON
+PROTEZ REHABİLİTASYONU                     FITR3059         Ders         Seçmeli   2   0      0      2          2        13
+PULMONER REHABİLİTASYON                    FITR3046         Ders         Zorunlu   2   2      0      3          3         0
+
+                                                                                                          Sayfa 2/4 24.06.2026 20:38:32
+ROMATOLOJİK HASTALIKLAR VE REHABİLİTASYON   FITR3042           Ders       Zorunlu   2       2          0    3         3        0
+SPOR FİZYOTERAPİSİ                          FITR3139           Ders       Zorunlu   2       2          0    3         3        0
+ZORUNLU YAZ STAJI                           FITR3079           Ders       Zorunlu   0      10          0    5         5        0
+                                                                                                 TOPLAM    38         38
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ      TİP      T       U          L   TK        AKTS     GRUP
+ARAŞTIRMA YÖNTEMLERİ VE DERGİ SAATİ         FITR4077           Ders       Zorunlu   2       0          0    2         2        0
+EL CERRAHİSİ VE ROMATOLOJİK
+                                            FITR4161           Ders       Zorunlu   2       8          0    6         6        0
+REHABİLİTASYON KLİNİK UYGULAMA
+EVDE BAKIM                                  FITR4079           Ders       Seçmeli   1       0          0    1         1        16
+FİZİK TEDAVİ VE REHABİLİTASYON KLİNİK
+                                            FITR4155           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+GÖĞÜS HASTALIKLARINDA REHABİLİTASYON
+                                            FITR4160           Ders       Zorunlu   2       8          0    6         6        0
+KLİNİK UYGULAMA
+KALP DAMAR CERRAHİSİ VE KARDİYAK
+                                            FITR4159           Ders       Zorunlu   2       8          0    6         6        0
+REHABİLİTASYON KLİNİK UYGULAMA
+KLİNİK PROBLEM ÇÖZME                        FITR4081           Ders       Zorunlu   2       0          0    2         2        0
+NÖROLOJİK VE NÖROŞİRURJİK REHABİLİTASYON
+                                            FITR4156           Ders       Zorunlu   2       8          0    6         6        0
+KLİNİK UYGULAMA
+ORTOPEDİK REHABİLİTASYON KLİNİK UYGULAMA    FITR4154           Ders       Zorunlu   2       8          0    6         6         0
+PEDİATRİK REHABİLİTASYON KLİNİK UYGULAMA    FITR4158           Ders       Zorunlu   2       8          0    6         6         0
+SAĞLIK HUKUKU                               FITR4148           Ders       Seçmeli   1       0          0    1         1        15
+SOSYAL SORUMLULUK KAVRAMI                   FITR4078           Ders       Seçmeli   1       0          0    1         1        16
+YOĞUN BAKIMDA REHABİLİTASYON KLİNİK
+                                            FITR4157           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+YÖNETİM ORGANİZASYON                        FITR4152           Ders       Seçmeli   1       0          0    1         1        15
+                                                                                                 TOPLAM    56         56
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ      TİP      T       U          L   TK        AKTS     GRUP
+BİTİRME PROJESİ                             FITR4080      Dönem Projesi   Zorunlu   4       0          0    4         6        0
+EL CERRAHİSİ VE ROMATOLOJİK
+                                            FITR4162           Ders       Zorunlu   2       8          0    6         6        0
+REHABİLİTASYON - KLİNİK UYGULAMA
+FİZİK TEDAVİ VE REHABİLİTASYON - KLİNİK
+                                            FITR4163           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+GÖĞÜS HASTALIKLARINDA REHABİLİTASYON -
+                                            FITR4164           Ders       Zorunlu   2       8          0    6         6        0
+KLİNİK UYGULAMA
+KALP DAMAR CERRAHİSİ VE KARDİYAK
+                                            FITR4165           Ders       Zorunlu   2       8          0    6         6        0
+REHABİLİTASYON - KLİNİK UYGULAMA
+NÖROLOJİK VE NÖROŞİRURJİK REHABİLİTASYON
+                                            FITR4166           Ders       Zorunlu   2       8          0    6         6        0
+- KLİNİK UYGULAMA
+ORTOPEDİK REHABİLİTASYON - KLİNİK
+                                            FITR4167           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+PEDİATRİK REHABİLİTASYON - KLİNİK
+                                            FITR4168           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+YOĞUN BAKIMDA REHABİLİTASYON - KLİNİK
+                                            FITR4169           Ders       Zorunlu   2       8          0    6         6        0
+UYGULAMA
+                                                                                                 TOPLAM    52         54
+
+                                                                                        GENEL TOPLAM       342        378
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       17. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       18. Grup İçerisinden Alınması Gereken Ders Sayısı: 5
+1       1       Dönemsel Seçmeli Ders Sayısı: 6
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 50
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 50
+1       1       Değişim Programı Dönemsel Maksimum AKTS: 50
+1       2       Dönemsel Seçmeli Ders Sayısı: 5
+
+                                                                                                                Sayfa 3/4 24.06.2026 20:38:32
+1   2   Dönemsel Maksimum AKTS: 30
+1   2   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+1   2   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+1   2   Değişim Programı Dönemsel Maksimum AKTS: 50
+2   3   Dönemsel Seçmeli Ders Sayısı: 6
+2   3   Dönemsel Maksimum AKTS: 45
+2   3   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+2   3   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+2   3   Değişim Programı Dönemsel Maksimum AKTS: 50
+2   4   Dönemsel Seçmeli Ders Sayısı: 7
+2   4   Dönemsel Maksimum AKTS: 55
+2   4   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+2   4   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+2   4   Değişim Programı Dönemsel Maksimum AKTS: 50
+2   4   Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3   5   Dönemsel Seçmeli Ders Sayısı: 5
+3   5   Dönemsel Maksimum AKTS: 30
+3   5   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+3   5   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+3   5   Değişim Programı Dönemsel Maksimum AKTS: 50
+3   6   Dönemsel Seçmeli Ders Sayısı: 5
+3   6   Dönemsel Maksimum AKTS: 30
+3   6   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+3   6   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+3   6   Değişim Programı Dönemsel Maksimum AKTS: 50
+4   7   Dönemsel Seçmeli Ders Sayısı: 5
+4   7   Dönemsel Maksimum AKTS: 50
+4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+4   7   Değişim Programı Dönemsel Maksimum AKTS: 50
+4   8   Dönemsel Seçmeli Ders Sayısı: 5
+4   8   Mezuniyet için Minumum Kredi: 192
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 50
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 50
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 50
+4   8   Değişim Programı Dönemsel Maksimum AKTS: 50
+
+
+
+                                                                        İMZA
+
+
+
+
+                                                                Sayfa 4/4 24.06.2026 20:38:32
+

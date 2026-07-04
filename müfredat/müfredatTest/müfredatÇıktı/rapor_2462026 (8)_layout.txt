@@ -1,0 +1,242 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                        Tarih :         24.06.2026
+Diploma Program Adı       : ÇEVRE MÜHENDİSLİĞİ (İNGİLİZCE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP            T   U     L        TK        AKTS     GRUP
+ENGLISH PREPARATORY PROGRAM                 PREP0004      Hazirlik Dersi      Zorunlu          0   0     0        0          0        0
+                                                                                                       TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP            T   U     L        TK        AKTS     GRUP
+CALCULUS I                                  CEMI1001     Uygulamalı Ders      Zorunlu          4   2     0        5          6        0
+COMPUTER PROGRAMMING                        CEMI1005     Uygulamalı Ders      Zorunlu          2   0     2        3          4        0
+FINE ARTS I                                 CEMI1011        Ortak Ders        Seçmeli          1   0     0        0          1        1
+GENERAL CHEMISTRY I                         CEMI1023           Ders           Zorunlu          2   0     2        3          6        0
+INTRODUCTION TO ENVIRONMENTAL ENGINEERING
+                                            CEMI1022           Ders           Zorunlu          2   0     0        2          3        0
+AND ETHICS
+PHYSICS I                                   CEMI1002     Uygulamalı Ders      Zorunlu          3   0     2        4          6        0
+PRINCIPLES OF RESEARCH AND WRITING          CEMI1024           Ders           Zorunlu          2   0     0        2          2        0
+TECHNICAL ENGLISH I                         CEMI1010           Ders           Zorunlu          2   0     0        2          2        0
+                                                                                                       TOPLAM     21         30
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP            T   U     L        TK        AKTS     GRUP
+CALCULUS II                                 CEMI1012     Uygulamalı Ders      Zorunlu          4   2     0        5          6        0
+ECOLOGY                                     CEMU1015           Ders           Zorunlu          2   0     0        2          5        0
+ENTREPRENEURSHIP AND CAREER PLANNING        CEMI1025           Ders           Zorunlu          2   0     0        2          2        0
+FINE ARTS II                                CEMI2021        Ortak Ders        Seçmeli          1   0     0        0          1        2
+PHYSICS II                                  CEMI1013     Uygulamalı Ders      Zorunlu          3   0     2        4          6        0
+STATIC AND STRENGTH                         CEMI1016     Uygulamalı Ders      Zorunlu          2   1     0       2.5         3        0
+STATISTICS AND PROBABILITY                  CEMI1014     Uygulamalı Ders      Zorunlu          2   1     0       2.5         5        0
+TECHNICAL ENGLISH II                        CEMI1021           Ders           Zorunlu          2   0     0        2          2        0
+                                                                                                       TOPLAM     20         30
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP            T   U     L        TK        AKTS     GRUP
+CLEAN ENERGY TECHNOLOGIES                   CEMI2024           Ders           Seçmeli          2   0     0        2          3        3
+CURRENT COMPUTER APPLICATIONS IN
+                                            CEMI2006     Uygulamalı Ders      Zorunlu          2   0     2        3          4        0
+ENVIRONMENTAL ENGINEERING
+DIFFERENTIAL EQUATIONS                      CEMI2002           Ders           Zorunlu          4   0     0        4          6        0
+FLUID MECHANICS                             CEMI2003     Uygulamalı Ders      Zorunlu          2   1     0       2.5         3        0
+GENERAL CHEMISTRY II                        CEMI2026           Ders           Zorunlu          2   0     2        3          7        0
+GEOGRAPHIC INFORMATION SYSTEMS              CEMI2029           Ders           Seçmeli          2   0     0        2          3        3
+MICROBIOLOGY                                CEMI2031           Ders           Zorunlu          2   0     2        3          4        0
+PUBLIC HEALTH AND ENVIRONMENT               CEMI2010           Ders           Seçmeli          2   0     0        2          3        3
+SUSTAINABILITY AND GREEN PRODUCTION         CEMI3009           Ders           Seçmeli          2   0     0        2          3        3
+THERMODYNAMICS                              CEMI2005     Uygulamalı Ders      Seçmeli          2   1     0       2.5         3        3
+URBANIZATION AND ENVIRONMENTAL PROBLEMS     CEMI2008           Ders           Seçmeli          2   0     0        2          3        3
+                                                                                                       TOPLAM     28         42
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP            T   U     L        TK        AKTS     GRUP
+CLIMATE CHANGE AND ITS ENVIRONMENTAL
+                                            CEMI2023           Ders           Seçmeli          2   0     0        2          3        4
+EFFECTS
+COMPUTER AIDED TECHNICAL DRAWING            CEMI2018     Uygulamalı Ders      Zorunlu          2   0     4        4          3        0
+ENGINEERING MATHEMATICS                     CEMI2028           Ders           Zorunlu          2   0     0        2          5        0
+ENVIRONMENTAL CHEMISTRY                     CEMI2027           Ders           Zorunlu          2   0     2        3          4        0
+ENVIRONMENTAL TOXICOLOGY                    CEMI2021           Ders           Seçmeli          2   0     0        2          3        4
+HYDRAULICS                                  CEMI2015     Uygulamalı Ders      Zorunlu          2   1     0       2.5         3        0
+HYDROLOGY                                   CEMI2016     Uygulamalı Ders      Zorunlu          2   1     0       2.5         3        0
+LABORATORY INTERNSHIP                       CEMI2025           Staj           Zorunlu          0   0     0        0          3        0
+MARINE AND LAKE SCIENCES                    CEMI2022           Ders           Seçmeli          2   0     0        2          3        4
+MATERIAL SCIENCE                            CEMI2017           Ders           Seçmeli          2   0     0        2          3        4
+
+                                                                                                                       Sayfa 1/3 24.06.2026 20:34:46
+RADIOACTIVITY AND NUCLEAR ENERGY            CEMI2030         Ders         Seçmeli   2   0     0       2         3        4
+TRANSPORT PROCESSES IN ENVIRONMENTAL
+                                            CEMI2014         Ders         Zorunlu   2   0     0       2         3        0
+ENGINEERING
+                                                                                            TOPLAM   26         39
+
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ATMOSPHERIC CHEMISTRY                       CEMI3004    Uygulamalı Ders   Zorunlu   2   1     0      2.5        2        0
+BIODIVERSITY AND NATURE CONSERVATION        CEMI3007          Ders        Seçmeli   2   0     0       2         3        5
+CHEMICAL PROCESSES                          CEMI3002    Uygulamalı Ders   Zorunlu   2   1     0      2.5        4        0
+ENVIRONMENTAL POLICY AND APPLICATIONS IN
+                                            CEMI2012         Ders         Seçmeli   2   0     0       2         3        5
+EUROPEAN UNION
+ENVIRONMENTAL RESOURCES MANAGEMENT          CEMI3006         Ders         Seçmeli   2   0     0       2         3        5
+ENVIRONMENTAL SAMPLING AND ANALYSIS         CEMI3021         Ders         Seçmeli   2   0     0       2         3        5
+MOLECULER TECHNIQUES IN ENVIRONMENTAL
+                                            CEMI4014         Ders         Seçmeli   2   0     0       2         3        5
+ENGINEERING
+NOISE CONTROL                               CEMI2020          Ders        Seçmeli   2   0     0       2         3        5
+SOLID WASTE MANAGEMENT                      CEMI3003          Ders        Zorunlu   3   0     0       3         3        0
+SOLID WASTE RECYCLING TECHNIQUES            CEMI3027          Ders        Seçmeli   2   0     0       2         3        5
+TOTAL QUALITY MANAGEMENT                    CEMI3010          Ders        Seçmeli   2   0     0       2         3        5
+TURKISH LANGUAGE FOR FOREIGN STUDENTS I     CEMI1007       Ortak Ders     Seçmeli   2   0     0       2         2        0
+TURKISH LANGUAGE I                          CEMI1006       Ortak Ders     Zorunlu   2   0     0       2         2        0
+UNIT OPERATIONS                             CEMI3001    Uygulamalı Ders   Zorunlu   2   0     2       3         4        0
+WATER SUPPLY                                CEMI3005    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+                                                                                            TOPLAM   33,5       44
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AIR POLLUTION AND CONTROL                   CEMI3015    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+AIR POLLUTION MEASUREMENT TECHNIQUES        CEMI3029          Ders        Seçmeli   1   0     2       2         3        6
+ANAEROBIC TREATMENT                         CEMI3022          Ders        Seçmeli   2   0     0       2         3        6
+BIOLOGICAL PROCESSES                        CEMI3017    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+BUSINESS INTERNSHIP                         CEMI3028          Staj        Zorunlu   0   0     0       0         2        0
+ENERGY AND ENVIRONMENT                      CEMI3023          Ders        Seçmeli   2   0     0       2         3        6
+HAZARDOUS AND SPECIAL WASTES                CEMI4008          Ders        Seçmeli   2   0     0       2         3        6
+INDUSTRIAL WASTE MANAGEMENT                 CEMI3024          Ders        Seçmeli   2   0     0       2         3        6
+INSTRUMENTAL ANALYSIS                       CEMI3008          Ders        Seçmeli   2   0     0       2         3        6
+PROJECT MANAGEMENT IN ENVIRONMENTAL
+                                            CEMI4024         Ders         Seçmeli   2   0     0       2         3        6
+ENGINEERING
+TREATMENT PLANT HYDRAULICS                  CEMI3025          Ders        Seçmeli   2   0     0       2         3        6
+TURKISH LANGUAGE FOR FOREIGN STUDENTS II    CEMI1018       Ortak Ders     Seçmeli   2   0     0       2         2        0
+TURKISH LANGUAGE II                         CEMI1017       Ortak Ders     Zorunlu   2   0     0       2         2        0
+WASTEWATER DISPOSAL                         CEMI3018    Uygulamalı Ders   Zorunlu   1   2     0       2         2        0
+WATER QUALITY CONTROL                       CEMI3016          Ders        Zorunlu   3   0     0       3         3        0
+WATER TREATMENT                             CEMI3014    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+                                                                                            TOPLAM   32,5       44
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED WATER TREATMENT TECHNOLOGIES I     CEMI4010         Ders         Seçmeli   2   0     0       2         3        7
+AIR POLLUTION MODELING                      CEMI4009         Ders         Seçmeli   2   0     0       2         3        7
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            CEMI1009      Ortak Ders      Seçmeli   2   0     0       2         2        0
+TURKISH REVOLUTION FOR FOREIGN STUDENTS I
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            CEMI1008      Ortak Ders      Zorunlu   2   0     0       2         2        0
+TURKISH REVOLUTION I
+CONSTRUCTION TECHNOLOGIES IN TREATMENT
+                                            CEMI4007         Ders         Seçmeli   2   0     0       2         3        7
+PLANTS
+ENVIRONMENTAL ECONOMICS                     CEMI4004    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3        0
+ENVIRONMENTAL IMPACT ASSESSMENT             CEMI4006          Ders        Seçmeli   2   0     0       2         3        7
+ENVIRONMENTAL LAW                           CEMI4003          Ders        Zorunlu   2   0     0       2         2        0
+FUNDAMENTALS OF LIFE CYCLE ANALYSIS         CEMI4011          Ders        Seçmeli   2   0     0       2         3        7
+GRADUATION PROJECT I                        CEMI4005    Uygulamalı Ders   Zorunlu   0   4     0       2         5        0
+HEAVY METAL REMOVAL FROM CONTAMINATED
+                                            CEMI4013         Ders         Seçmeli   2   0     0       2         3        7
+ENVIRONMENTS
+MARINE WASTEWATER OUTFALLS                  CEMI3012         Ders         Seçmeli   2   0     0       2         3        7
+SOIL AND GROUNDWATER REMEDIATION            CEMI4002         Ders         Zorunlu   3   0     0       3         2        0
+TREATMENT/STORAGE/DISPOSAL APPROACHES IN
+                                            CEMI4015         Ders         Seçmeli   2   0     0       2         3        7
+WASTE MANAGEMENT
+WASTEWATER TREATMENT                        CEMI4001    Uygulamalı Ders   Zorunlu   2   2     0       3         4        0
+                                                                                            TOPLAM   32,5       44
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ACTIVATED SLUDGE MICROBIOLOGY               CEMI4026         Ders         Seçmeli   2   0     0       2         3        8
+ADVANCED WATER TREATMENT TECHNOLOGIES II    CEMI4022         Ders         Seçmeli   2   0     0       2         3        8
+ATATURK'S PRINCIPLES AND HISTORY OF
+TURKISH REVOLUTION FOR FOREIGN STUDENTS     CEMI1020      Ortak Ders      Seçmeli   2   0     0       2         2        0
+II
+                                                                                                          Sayfa 2/3 24.06.2026 20:34:46
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            CEMI1019        Ortak Ders    Zorunlu   2       0          0     2         2           0
+TURKISH REVOLUTION II
+COMPLEX ENGINEERING DESIGN                  CEMI4032          Ders        Zorunlu   0       2          0     1         2           0
+GRADUATION PROJECT II                       CEMI4019      Dönem Projesi   Zorunlu   0       4          0     2         3           0
+INDUSTRIAL WASTEWATER CONTROL               CEMI4018          Ders        Zorunlu   2       1          0    2.5        4           0
+OCCUPATIONAL HEALTH AND SAFETY              CEMI4028          Ders        Seçmeli   2       0          0     2         3           8
+OPERATION OF TREATMENT PLANTS               CEMI4023          Ders        Seçmeli   2       0          0     2         3           8
+RECYCLING AND REUSE OF WASTEWATER           CEMI4021          Ders        Seçmeli   2       0          0     2         3           8
+SELECTED TOPICS IN SOLID WASTEWATER
+                                            CEMI4020           Ders       Seçmeli   2       0          0     2         3           8
+MANAGEMENT
+SLUDGE MANAGEMENT                           CEMI4016           Ders       Zorunlu   2       0          0     2         3           0
+SURFACE WATER MODELING                      CEMI4017           Ders       Zorunlu   2       1          0    2.5        4           0
+THERMAL PROCESSES AND APPLICATIONS IN
+                                            CEMI4027           Ders       Seçmeli   2       0          0     2         3           8
+ENVIRONMENTAL ENGINEERING
+URBAN AIR QUALITY MANAGEMENT                CEMI4025           Ders       Seçmeli   2       0          0     2         3           8
+                                                                                                 TOPLAM     30         44
+
+                                                                                        GENEL TOPLAM       223,5       317
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Değişim Programı Dönemsel Maksimum AKTS: 44
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 44
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Değişim Programı Dönemsel Maksimum Kredi: 44
+4       8       Değişim Programı Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                                            İMZA
+
+
+
+
+                                                                                                                 Sayfa 3/3 24.06.2026 20:34:46
+

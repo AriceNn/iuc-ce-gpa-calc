@@ -1,0 +1,236 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                  Tarih :         24.06.2026
+Diploma Program Adı       : MADEN MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu    0   0     0        0          0        0
+                                                                                                 TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+FİZİK I                                     MAMU1900     Uygulamalı Ders      Zorunlu    3   0     2        4          6        0
+GENERAL CHEMISTRY                            MAMU119           Ders           Zorunlu    3   0     2        4          6        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli    1   0     0        1          1        1
+İŞ SAĞLIĞI VE GÜVENLİĞİ                     MAMU1111           Ders           Zorunlu    2   0     0        2          2        0
+MADEN MÜHENDİSLİĞİNE GİRİŞ                  MAMU1902           Ders           Zorunlu    3   0     0        3          3        0
+MATHEMATICS I                               MAMU1924     Uygulamalı Ders      Zorunlu    4   2     0        5          6        0
+TECHNICAL ENGLISH I                         MAMU1110           Ders           Zorunlu    2   0     0        2          2        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+                                                                                                 TOPLAM     29         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+FİZİK II                                    MAMU1901     Uygulamalı Ders      Zorunlu    3   0     2        4          6        0
+GENEL JEOLOJİ                               MAMU1274           Ders           Zorunlu    2   1     0       2.5         3        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli    1   0     0        1          1        2
+INORGANIC CHEMISTRY                         MAMU1277           Ders           Zorunlu    3   0     2        4          6        0
+MATHEMATICS II                              MAMU1925     Uygulamalı Ders      Zorunlu    4   2     0        5          6        0
+TECHNICAL ENGLISH II                        MAMU1276           Ders           Zorunlu    2   0     0        2          2        0
+TEKNİK RESİM                               MAMU1275-Y          Ders           Zorunlu    3   1     0       3.5         2        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+                                                                                                 TOPLAM     30         34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+AGGREGATE AND CEMENT TECHNOLOGY             MAMU21101          Ders           Seçmeli    3   0     0        3          4        3
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                           MAMU2199-Y          Ders           Zorunlu    2   0     2        3          2        0
+GİRİŞ
+CHEMISTRY FOR MINING                         MAMU2190          Ders           Seçmeli    3   0     0        3          4        3
+DİFERANSİYEL DENKLEMLER                      MAMU2195          Ders           Zorunlu    4   0     0        4          6        0
+DİNAMİK                                     MAMU2192-Y         Ders           Zorunlu    2   0     0        2          2        0
+EĞİTİM PSİKOLOJİSİ [PF]                      PFOD0003    Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                           PFOD0001    Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+JEOİSTATİSTİK                                MAMU2191          Ders           Seçmeli    3   0     0        3          4        4
+KURUM STAJI                                    417             Staj           Zorunlu    0   0     0        0          5        0
+MADENLERDE HAZIRLIK VE KAZI                  MAMU2183          Ders           Seçmeli    3   0     0        3          4        4
+MAKİNE ELEMANLARI                          MAMU21102-İ         Ders           Seçmeli    3   0     0        3          4        4
+MALZEME                                    MAMU21103-İ         Ders           Seçmeli    3   0     0        3          4        4
+MINE VALUATION                               MAMU2180          Ders           Zorunlu    3   0     0        3          2        0
+MİNERALOJİ-PETROGRAFİ                       MAMU2196-Y         Ders           Zorunlu    2   0     1       2.5         3        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]              PFOD0002    Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                   PFOD0004    Formasyon Dersi      Seçmeli    2   0     0        2          3        0
+STATİK                                       MAMU2181          Ders           Zorunlu    3   0     0        3          2        0
+                                                                                                 TOPLAM    46,5        61
+
+
+                                                                                                                 Sayfa 1/3 24.06.2026 20:36:56
+4. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU       DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AÇIK İŞLETME YÖNTEMLERİ                   MAMU2123-Y          Ders        Zorunlu   2   0     0       2          4       0
+DRILLING TECHNIQUES                        MAMU22101          Ders        Seçmeli   3   0     0       3          4       5
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008     Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+ENERGY SOURCES                             MAMU22100          Ders        Seçmeli   3   0     0       3          4       5
+HARİTA BİLGİSİ                            MAMU2092-Y          Ders        Zorunlu   2   1     0      2.5         3       0
+İŞ HUKUKU                                  MAMU22105          Ders        Seçmeli   2   0     0       2          2       6
+KARİYER PLANLAMA                           ODKP0001           Ders        Seçmeli   1   0     0       1          2       0
+MADEN YATAKLARI                           MAMU2085-Y          Ders        Seçmeli   2   0     0       2          2       6
+MADENCİLİKTE NANOTEKNOLOJİ UYGULAMALARI    MAMU2203           Ders        Seçmeli   2   0     0       2          2       6
+MUKAVEMET                                  MAMU2184           Ders        Zorunlu   4   0     0       4          3       0
+ÖĞRETMENLİK UYGULAMASI [PF]                PFOD0009     Uygulamalı Ders   Seçmeli   1   8     0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006     Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007     Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+SAYISAL ANALİZ                             MAMU2201           Ders        Zorunlu   4   0     0       4          6       0
+SINIF YÖNETİMİ [PF]                        PFOD0005     Formasyon Dersi   Seçmeli   2   0     0       2          3       0
+SÜRDÜRÜLEBİLİR MADENCİLİK VE ETİK          MAMU2202           Ders        Zorunlu   3   0     0       3          2       0
+TERMODİNAMİK                              MAMU2068-Y          Ders        Zorunlu   2   0     0       2          2       0
+YERALTI ÜRETİM YÖNTEMLERİ                 MAMU2300-Y          Ders        Zorunlu   2   0     0       2          4       0
+                                                                                            TOPLAM   48,5       65
+
+5. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU       DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED EXPLOSIVE ENGINEERING            MAMU2212            Ders        Seçmeli   3   0     0       3         4        7
+CEVHER HAZIRLAMA I                        MAMU2207            Ders        Zorunlu   2   0     2       3         4        0
+ENDÜSTRİYEL MİNERALLER                    MAMU31103           Ders        Seçmeli   3   0     0       3         4        8
+FLUID MECHANICS                           MAMU2206            Ders        Zorunlu   3   0     0       3         3        0
+GENEL JEOFİZİK                            MAMU31100           Ders        Seçmeli   3   0     0       3         4        8
+KAYA MEKANİĞİ                             MAMU3101      Uygulamalı Ders   Zorunlu   2   0     2       3         4        0
+MADEN SİSTEM ANALİZİ                      MAMU2205            Ders        Zorunlu   3   0     0       3         3        0
+MADENCİLİK PROJELERİ HAZIRLAMA VE
+                                           MAMU2210          Ders         Seçmeli   3   0     0       3         4        8
+DEĞERLENDİRME
+MADENCİLİKTE İSG VE RİSK YÖNETİMİ          MAMU2208          Ders         Zorunlu   3   0     0       3         2        0
+MADENCİLİKTE ZEMİN MEKANİĞİ                MAMU2209          Ders         Zorunlu   3   0     0       3         2        0
+MADENLERDE NAKLİYAT                        MAMU2204          Ders         Zorunlu   4   0     0       4         4        0
+MINING ELECTROTECHNIQUES                   MAMU2207          Ders         Seçmeli   3   0     0       3         4        7
+PROCESS MINERALOGY                         MAMU2211          Ders         Seçmeli   3   0     0       3         4        7
+                                                                                            TOPLAM   40         46
+
+6. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU       DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AKIM ŞEMASI GELİŞTİRME                     MAMU3286          Ders         Seçmeli   3   0     0       3         4        10
+CEVHER HAZIRLAMA II                        MAMU3282          Ders         Zorunlu   2   0     1      2.5        4         0
+DELME VE PATLATMA TEKNOLOJİSİ              MAMU3006          Ders         Zorunlu   3   0     0       3         2         0
+İSTATİSTİK                                MAMU3279-Y         Ders         Zorunlu   2   0     0       2         6         0
+KAZI MEKANİZASYONU                        MAMU3283-Y         Ders         Zorunlu   2   1     0      2.5        4         0
+KRİTİK HAMMADDELER                         MAMU3009          Ders         Seçmeli   3   0     0       3         4        10
+MINERAL PROCESSING PLANT DESIGN            MAMU3007          Ders         Zorunlu   3   0     0       3         3         0
+MÜHENDİSLİK JEOLOJİSİ                      MAMU3278          Ders         Seçmeli   3   0     0       3         4        10
+ORE CHARACTERIZATION                       MAMU3008          Ders         Seçmeli   3   0     0       3         4         9
+ÖĞÜTME TEKNOLOJİLERİ                      MAMU3285-İ         Ders         Seçmeli   3   0     0       3         4        10
+ŞEV STABİLİTESİ                            MAMU3287          Ders         Seçmeli   3   0     0       3         4        10
+TAHKİMAT                                  MAMU3281-Y         Ders         Zorunlu   2   1     0      2.5        3         0
+WASTE MANAGEMENT                           MAMU3284          Ders         Seçmeli   3   0     0       3         4         9
+                                                                                            TOPLAM   36,5       50
+
+7. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU       DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİTİRME PROJESİ I                          MAMU4195     Uygulamalı Ders   Zorunlu   0   4     0       2         6         0
+CBS VE UZAKTAN ALGILAMA                    MAMU4106           Ders        Seçmeli   3   0     0       3         4        12
+COMPUTER APPLICATIONS IN MINERAL
+                                          MAMU41100     Uygulamalı Ders   Seçmeli   2   2     0       3         4        11
+PROCESSING
+KÖMÜR HAZIRLAMA                            MAMU4196-Y        Ders         Zorunlu   2   0     1      2.5        3         0
+MADEN MAKİNELERİ                           MAMU4197-Y        Ders         Zorunlu   2   2     0       3         3         0
+MADENLERDE HAVALANDIRMA                    MAMU4198-İ        Ders         Zorunlu   2   2     0       3         3         0
+MERMER TEKNOLOJİSİ                        MAMU41103-İ        Ders         Seçmeli   3   0     0       3         4        12
+METALİK CEVHERLERİ ZENGİNLEŞTİRME
+                                          MAMU41102-İ        Ders         Seçmeli   3   0     0       3         4        12
+YÖNTEMLERİ
+MINING AND ENVIRONMENT                     MAMU4103           Ders        Zorunlu   3   0     0       3         3         0
+MÜHENDİSLİK ETİĞİ                         MAMU41104-İ         Ders        Seçmeli   3   0     0       3         4        12
+ORGANIZATION AND MANAGEMENT IN MINES       MAMU4301           Ders        Seçmeli   3   0     0       3         4        11
+SOLID LIQUID SEPARATION                    MAMU4199     Uygulamalı Ders   Seçmeli   2   0     2       3         4        11
+YERALTI DOLGU YÖNTEMLERİ                   MAMU4104           Ders        Seçmeli   3   0     0       3         4        12
+                                                                                            TOPLAM   37,5       50
+
+8. YARIYIL DERSLERİ
+                                                                                                          Sayfa 2/3 24.06.2026 20:36:56
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS         GRUP
+ADVANCED TECHNOLOGIES IN MINING             MAMU4205           Ders        Seçmeli   2       0          0    2         3           15
+BİTİRME PROJESİ II                         MAMU4025-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         4            0
+COMPUTER APPLICATIONS IN MINING             MAMU4203           Ders        Seçmeli   2       0          2    3         4           13
+FLOTASYON                                   MAMU4202           Ders        Zorunlu   2       0          2    3         3            0
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0    1         2            0
+KİMYASAL ZENGİNLEŞTİRME YÖNTEMLERİ          MAMU4201           Ders        Zorunlu   2       0          2    3         3            0
+MADEN HUKUKU                                MAMU4200           Ders        Zorunlu   3       0          0    3         2            0
+MADENCİLİKTE ACİL DURUM VE KRİZ YÖNETİMİ    MAMU4204           Ders        Seçmeli   3       0          0    3         5           14
+MINING AND PROCESSING TERMINOLOGY           MAMU4108           Ders        Seçmeli   2       0          0    2         3           15
+SOLUTION CHEMISTRY IN MINERAL PROCESSING    MAMU4300     Uygulamalı Ders   Seçmeli   2       0          2    3         4           13
+SURFACE CHEMISTRY IN MINERAL PROCESSING     MAMU4298     Uygulamalı Ders   Seçmeli   2       0          2    3         4           13
+TÜNEL AÇMA YÖNTEMLERİ                       MAMU4105           Ders        Seçmeli   3       0          0    3         5           14
+UYGULAMALI GİRİŞİMCİLİK                     MAMU42101    Uygulamalı Ders   Seçmeli   2       2          0    3         5           14
+ÜRETİM METALURJİSİ                          MAMU42100    Uygulamalı Ders   Seçmeli   2       2          0    3         5           14
+                                                                                                  TOPLAM    37         52
+
+                                                                                         GENEL TOPLAM       305        392
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+           -    1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -    11. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+           -    13. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+1          1    Dönemsel Seçmeli Ders Sayısı: 30
+1          1    Dönemsel Maksimum AKTS: 30
+1          1    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1          1    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1          2    Dönemsel Seçmeli Ders Sayısı: 30
+1          2    Dönemsel Maksimum AKTS: 30
+1          2    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1          2    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2          3    Dönemsel Seçmeli Ders Sayısı: 30
+2          3    Dönemsel Maksimum AKTS: 30
+2          3    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2          3    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2          4    Dönemsel Seçmeli Ders Sayısı: 30
+2          4    Dönemsel Maksimum AKTS: 30
+2          4    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2          4    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3          5    Dönemsel Seçmeli Ders Sayısı: 30
+3          5    Dönemsel Maksimum AKTS: 30
+3          5    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3          5    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3          6    Dönemsel Seçmeli Ders Sayısı: 10
+3          6    Dönemsel Maksimum AKTS: 30
+3          6    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3          6    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4          7    Dönemsel Seçmeli Ders Sayısı: 30
+4          7    Dönemsel Maksimum AKTS: 44
+4          7    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4          7    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4          8    Dönemsel Seçmeli Ders Sayısı: 30
+4          8    Mezuniyet için Minumum AKTS: 240
+4          8    Dönemsel Maksimum AKTS: 44
+4          8    Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4          8    Dikey Geçiş Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                                            İMZA
+
+
+
+
+                                                                                                                 Sayfa 3/3 24.06.2026 20:36:56
+

@@ -1,0 +1,296 @@
+                                                      T.C.
+                                             İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                            CERRAHPAŞA TIP FAKÜLTESİ
+
+                                                   MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                  Tarih :         24.06.2026
+Diploma Program Adı       : TIP (TÜRKÇE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+1. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ         TİP      T    U      L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I         ODAI0001       Ortak Ders       Zorunlu   2    0      0        2          2        0
+CERRAHİ ROBOTİK SİSTEMLER VE TIPTA
+                                             CTFT1009          Ders          Seçmeli   2    0      0        2          2        0
+UYGULAMALARI
+GÜZEL SANATLAR I                             ODGS0001       Ortak Ders       Seçmeli   1    0      0         1          1       0
+HÜCRE DOKU VE ORGAN SİSTEMLERİ I             CTFT1002          Ders          Zorunlu   9    8      0        13         13       0
+ŞEHİR VE KÜLTÜR-İSTANBUL                     ODBSK001       Ortak Ders       Seçmeli   1    0      0         1          2       0
+TIBBİ TERMİNOLOJİ                            CTFT1005          Ders          Seçmeli   2    0      0         2          2       0
+TIP BİLİMLERİNE GİRİŞ                        CTFT1001          Ders          Zorunlu   9    8      0        13         13       0
+TÜRK DİLİ I                                  ODTD0001       Ortak Ders       Zorunlu   2    0      0         2          2       0
+YABANCI DİL I                                ODYD0001       Ortak Ders       Zorunlu   2    0      0         2          2       0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             CTFT1211       Ortak Ders       Seçmeli   2    0      0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I          CTFT1213       Ortak Ders       Seçmeli   2    0      0        2          2        0
+                                                                                                 TOPLAM     42         43
+
+2. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ         TİP      T    U      L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II        ODAI0002       Ortak Ders       Zorunlu   2    0      0         2          2       0
+GÜZEL SANATLAR II                            ODGS0002       Ortak Ders       Seçmeli   1    0      0         1          1       0
+HÜCRE DOKU VE ORGAN SİSTEMLERİ II            CTFT1003          Ders          Zorunlu   9    8      0        13         13       0
+İLETİŞİM BECERİLERİ                          ODBİB001       Ortak Ders       Seçmeli   2    0      0         2          2       0
+KLİNİK BİLİMLERE GİRİŞ                       CTFT1004          Ders          Zorunlu   9    8      0        13         13       0
+MEDİKAL RESİM                                CTFT1006          Ders          Seçmeli   0    2      0         1          1       0
+TÜRK DİLİ II                                 ODTD0002       Ortak Ders       Zorunlu   2    0      0         2          2       0
+YABANCI DİL II                               ODYD0002       Ortak Ders       Zorunlu   2    0      0         2          2       0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             CTFT1212       Ortak Ders       Seçmeli   2    0      0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II         CTFT1214       Ortak Ders       Seçmeli   2    0      0        2          2        0
+YAPAY ZEKA                                   CTFT1007          Ders          Seçmeli   1    0      0        1          1        0
+                                                                                                 TOPLAM     41         41
+
+3. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ         TİP      T    U      L        TK        AKTS     GRUP
+KALP VE DAMAR SİSTEMİ                        CTFT2006          Ders          Zorunlu   10   8      0        14         14       0
+LOKOMOTOR SİSTEM                             CTFT2005          Ders          Zorunlu    6   4      0         8          8       0
+SOLUNUM SİSTEMİ                              CTFT2007          Ders          Zorunlu    6   4      0         8          8       0
+                                                                                                 TOPLAM     30         30
+
+4. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ         TİP      T    U      L        TK        AKTS     GRUP
+ADLİ ANTROPOLOJİ                             CTFT2013          Ders          Seçmeli    2   0      0         2          2       0
+GASTROİNTESTİNAL SİSTEM                      CTFT2009          Ders          Zorunlu   10   8      0        14         14       0
+HEMATOPOETİK SİSTEM, İMMÜNOLOJİ,
+                                             CTFT2008          Ders          Zorunlu   12   8      0        16         16       0
+MİKROBİYOLOJİ
+İSTANBUL OKULU                               CTFT2012          Ders          Seçmeli   2    0      0        2          2        0
+KARİYER PLANLAMA                             CTFT2011          Ders          Seçmeli   1    0      0        1          2        0
+MOLEKÜLER TIPTA GELİŞMELER                   CTFT2010          Ders          Seçmeli   1    0      0        1          1        0
+                                                                                                 TOPLAM     36         37
+
+5. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU      DERS TÜRÜ         TİP      T    U      L        TK        AKTS     GRUP
+ANKET TEKNİĞİ VE DEĞERLENDİRME YÖNTEMLERİ    CTFT3021          Ders          Seçmeli   1     0     0         1          1       0
+BİYONFORMATİK                                CTFT3022          Ders          Seçmeli   1     0     0         1          1       0
+DAHİLİ TIP PRATİĞİNE GİRİŞ                   CTFT3015          Ders          Zorunlu   1     2     0         2          2       0
+GENİTOÜRİNER SİSTEM                          CTFT3011          Ders          Zorunlu   9     8     0        13         13       0
+SAĞLIK SOSYOLOJİSİ                           CTFT3018          Ders          Seçmeli   2     0     0         2          2       0
+SİNİR SİSTEMİ VE DUYU ORGANLARI              CTFT3010          Ders          Zorunlu   9    12     0        15         15       0
+
+                                                                                                                 Sayfa 1/4 24.06.2026 20:33:15
+TIBBİ MESLEKİ BECERİ UYGULAMALARI       CTFT3019        Ders         Seçmeli   1    0      0      1          1        0
+                                                                                         TOPLAM   35         35
+
+6. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU     DERS TÜRÜ       TİP      T    U      L      TK        AKTS     GRUP
+BİLİMSEL PROJE NASIL TASARLANIR NASIL
+                                        CTFT3017        Ders         Seçmeli   1    0      0      1          1        0
+YAPILIR
+BİYOETİK VE SİNEMA                      CTFT3023        Ders         Seçmeli   2    0      0       2          2       0
+ENDOKRİN SİSTEM VE METABOLİZMA          CTFT3013        Ders         Zorunlu   8    8      0      12         12       0
+KANITA DAYALI TIP OKULU                 CTFT3016        Ders         Seçmeli   1    0      0       1          1       0
+KLİNİK MİKROBİYOLOJİ VE ENFEKSİYON
+                                        CTFT3014        Ders         Zorunlu   7    6      0      10         10       0
+HASTALIKLARI
+SAĞLIKTA LİDERLİK İNOVASYON VE
+                                        CTFT3024        Ders         Seçmeli   1    0      0      1          2        0
+GİRİŞİMCİLİK
+TIPTA DİSİPLİNLERARASI ARAŞTIRMA VE
+                                        CTFT3020        Ders         Seçmeli   1    0      0      1          1        0
+TEKNOLOJİ TRANSFERİ
+TOPOGRAFİK ANATOMİ-BİYOİSTATİSTİK-
+                                        CTFT3012        Ders         Zorunlu   5    6      0      8          8        0
+DEONTOLOJİ
+                                                                                         TOPLAM   36         37
+
+7. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU     DERS TÜRÜ       TİP      T    U      L      TK        AKTS     GRUP
+AKUPUNKTUR                              CTFT4065        Ders         Seçmeli    1    0     0       1          1       0
+ANESTEZİYOLOJİ VE REANİMASYON           CTFT4059        Staj         Zorunlu    2    2     0       3          3       0
+ÇOCUK SAĞLIĞI VE HASTALIKLARI           CTFT4016        Staj         Zorunlu   10   10     0      15         15       0
+GENEL CERRAHİ                           CTFT4060        Staj         Zorunlu    7    6     0      10         10       0
+GENOMİK TIP VE NADİR HASTALIKLARA
+                                        CTFT4066        Ders         Seçmeli   2    0      0      2          2        0
+YAKLAŞIM
+HASTALIKLARIN EPİGENETİK TEMELLERİ VE
+                                        CTFT4067        Ders         Seçmeli   2    0      0      2          2        4
+KİŞİSELLEŞTİRİLMİŞ TIP UYGULAMALARI
+İÇ HASTALIKLARI                         CTFT4015        Staj         Zorunlu   10   10     0      15         15       0
+KADIN HASTALIKLARI VE DOĞUM             CTFT4061        Staj         Zorunlu    7    6     0      10         10       0
+KANSER SİTOGENETİĞİ VE OLGU TEMELLİ
+                                        CTFT4068        Ders         Seçmeli   2    0      0      2          2        4
+YAKLAŞIM
+RADYODİAGNOSTİK                         CTFT4062        Staj         Zorunlu   1    2      0      2          2        0
+ÜROLOJİ                                 CTFT4063        Staj         Zorunlu   3    4      0      5          5        0
+                                                                                         TOPLAM   67         67
+
+9. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU     DERS TÜRÜ       TİP      T    U      L      TK        AKTS     GRUP
+ACİL TIP                                CTFT5082        Staj         Zorunlu   2    0      0      2          2        0
+ADLİ TIP                                CTFT5066        Staj         Zorunlu   3    2      0      4          4        0
+AİLE HEKİMLİĞİ                          CTFT5080        Staj         Seçmeli   1    0      0      1          1        1
+ÇOCUK CERRAHİSİ                         CTFT5067        Staj         Zorunlu   2    2      0      3          3        0
+ÇOCUK PSİKİYATRİSİ                      CTFT5079        Staj         Zorunlu   1    0      0      1          1        0
+DERMATOLOJİ                             CTFT5068        Staj         Zorunlu   2    2      0      3          3        0
+ENFEKSİYON HASTALIKLARI                 CTFT5069        Staj         Zorunlu   2    4      0      4          4        0
+FİZİKSEL TIP VE REHABİLİTASYON          CTFT5027        Staj         Zorunlu   2    4      0      4          4        0
+GÖĞÜS CERRAHİSİ                         CTFT5070        Staj         Zorunlu   1    0      0      1          1        0
+GÖĞÜS HASTALIKLARI                      CTFT5033        Staj         Zorunlu   2    4      0      4          4        0
+GÖZ HASTALIKLARI                        CTFT5031        Staj         Zorunlu   2    2      0      3          3        0
+HALK SAĞLIĞI                            CTFT5071        Staj         Zorunlu   1    2      0      2          2        0
+KALP DAMAR CERRAHİSİ                    CTFT5072        Staj         Zorunlu   2    2      0      3          3        0
+KARDİYOLOJİ                             CTFT5073        Staj         Zorunlu   2    4      0      4          4        0
+KLİNİK BİYOKİMYADA AKILCI LABORATUVAR
+                                        CTFT5081        Ders         Seçmeli   1    2      0      2          2        0
+KULLANIMI
+KULAK BURUN BOĞAZ HASTALIKLARI          CTFT5032        Staj         Zorunlu   2    4      0      4          4        0
+NÖROLOJİ                                CTFT5028        Staj         Zorunlu   2    4      0      4          4        0
+NÖROŞİRURJİ                             CTFT5029        Staj         Zorunlu   2    0      0      2          2        0
+NÜKLEER TIP                             CTFT5074        Staj         Seçmeli   1    0      0      1          1        1
+ORTOPEDİ VE TRAVMATOLOJİ                CTFT5026        Staj         Zorunlu   3    2      0      4          4        0
+PLASTİK CERRAHİ                         CTFT5075        Staj         Zorunlu   2    2      0      3          3        0
+PSİKİYATRİ                              CTFT5030        Staj         Zorunlu   2    2      0      3          3        0
+RADYASYON ONKOLOJİSİ                    CTFT5076        Staj         Seçmeli   1    0      0      1          1        1
+TIBBİ GENETİK                           CTFT5078        Staj         Seçmeli   1    0      0      1          1        1
+                                                                                         TOPLAM   64         64
+
+11. YARIYIL DERSLERİ
+DERS ADI                                DERS KODU     DERS TÜRÜ       TİP      T    U      L      TK        AKTS     GRUP
+                                                       İşletmede
+ACİL TIP                                CTFT6001                     Zorunlu   0    0      0      0          9        0
+                                                    Mesleki Eğitim
+                                                       İşletmede
+AİLE HEKİMLİĞİ                          CTFT6047                     Seçmeli   0    0      0      0          4        2
+                                                    Mesleki Eğitim
+                                                       İşletmede
+ANESTEZİYOLOJİ VE REANİMASYON           CTFT6025                     Seçmeli   0    0      0      0          4        3
+                                                    Mesleki Eğitim
+                                                       İşletmede
+ÇOCUK CERRAHİSİ                         CTFT6041                     Seçmeli   0    0      0      0          4        3
+                                                    Mesleki Eğitim
+
+
+                                                                                                       Sayfa 2/4 24.06.2026 20:33:15
+                                                                İşletmede
+ÇOCUK PSİKİYATRİSİ                             CTFT6051                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+ÇOCUK SAĞLIĞI VE HASTALIKLARI                  CTFT6003                       Zorunlu   0       0          0    0         9        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+DERMATOLOJİ                                    CTFT6005                       Zorunlu   0       0          0    0         2        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+ENFEKSİYON HASTALIKLARI                        CTFT6045                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+FİZİKSEL TIP VE REHABİLİTASYON                 CTFT6043                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+GENEL CERRAHİ                                  CTFT6007                       Zorunlu   0       0          0    0         7        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+GÖĞÜS CERRAHİSİ                                CTFT6035                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                İşletmede
+GÖĞÜS HASTALIKLARI                             CTFT6023                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+İÇ HASTALIKLARI                                CTFT6009                       Zorunlu   0       0          0    0         9        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+KADIN HASTALIKLARI VE DOĞUM                    CTFT6011                       Zorunlu   0       0          0    0         4        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+KALP DAMAR CERRAHİSİ                           CTFT6033                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                İşletmede
+KARDİYOLOJİ                                    CTFT6021                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+KULAK BURUN BOĞAZ HASTALIKLARI                 CTFT6031                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                İşletmede
+NÖROLOJİ                                       CTFT6013                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+ORTOPEDİ VE TRAVMATOLOJİ                       CTFT6027                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                İşletmede
+PLASTİK CERRAHİ                                CTFT6037                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                İşletmede
+PSİKİYATRİ                                     CTFT6015                       Zorunlu   0       0          0    0         4        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+SEÇMELİ                                        CTFT6017                       Zorunlu   0       0          0    0         4        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+TIBBİ GENETİK                                  CTFT6053                       Seçmeli   0       0          0    0         4        2
+                                                             Mesleki Eğitim
+                                                                İşletmede
+TOPLUM HEKİMLİĞİ                               CTFT6019                       Zorunlu   0       0          0    0         4        0
+                                                             Mesleki Eğitim
+                                                                İşletmede
+ÜROLOJİ                                        CTFT6039                       Seçmeli   0       0          0    0         4        3
+                                                             Mesleki Eğitim
+                                                                                                     TOPLAM     0        116
+
+                                                                                            GENEL TOPLAM       351        470
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+           -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+           -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+           -       0. Grup İçerisinden Alınması Gereken Ders Sayısı: 56
+1          1       Dönemsel Seçmeli Ders Sayısı: 4
+1          1       Dönemsel Maksimum AKTS: 35
+1          1       Yatay Geçiş Dönemsel Maksimum Kredi: 35
+1          1       Yatay Geçiş Dönemsel Maksimum AKTS: 35
+1          2       Dönemsel Seçmeli Ders Sayısı: 4
+1          2       Dönemsel Maksimum AKTS: 35
+1          2       Yatay Geçiş Dönemsel Maksimum AKTS: 35
+2          3       Dönemsel Seçmeli Ders Sayısı: 4
+2          3       Dönemsel Maksimum AKTS: 30
+2          3       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2          3       Değişim Programı Dönemsel Maksimum AKTS: 30
+2          4       Dönemsel Seçmeli Ders Sayısı: 2
+2          4       Dönemsel Maksimum AKTS: 30
+2          4       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2          4       Değişim Programı Dönemsel Maksimum AKTS: 30
+2          4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3          5       Dönemsel Seçmeli Ders Sayısı: 2
+3          5       Dönemsel Maksimum AKTS: 30
+3          5       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+3          5       Değişim Programı Dönemsel Maksimum AKTS: 30
+3          6       Dönemsel Seçmeli Ders Sayısı: 4
+3          6       Dönemsel Maksimum AKTS: 30
+3          6       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+3          6       Değişim Programı Dönemsel Maksimum AKTS: 30
+4          7       Dönemsel Seçmeli Ders Sayısı: 7
+4          7       Dönemsel Maksimum AKTS: 60
+4          7       Yatay Geçiş Dönemsel Maksimum AKTS: 60
+
+                                                                                                                    Sayfa 3/4 24.06.2026 20:33:15
+4   7    Değişim Programı Dönemsel Maksimum AKTS: 60
+4   8    Dönemsel Maksimum Kredi: 60
+4   8    Dönemsel Maksimum AKTS: 60
+5   9    Dönemsel Seçmeli Ders Sayısı: 14
+5   9    Dönemsel Maksimum AKTS: 60
+5   9    Yatay Geçiş Dönemsel Maksimum AKTS: 60
+5   9    Değişim Programı Dönemsel Maksimum AKTS: 60
+5   10   Dönemsel Maksimum AKTS: 60
+5   10   Yatay Geçiş Dönemsel Maksimum AKTS: 60
+6   11   Dönemsel Seçmeli Ders Sayısı: 4
+6   11   Mezuniyet için Minumum AKTS: 360
+6   11   Dönemsel Maksimum AKTS: 60
+6   11   Yatay Geçiş Dönemsel Maksimum AKTS: 60
+6   11   Değişim Programı Dönemsel Maksimum AKTS: 60
+
+
+
+                                                               İMZA
+
+
+
+
+                                                       Sayfa 4/4 24.06.2026 20:33:15
+

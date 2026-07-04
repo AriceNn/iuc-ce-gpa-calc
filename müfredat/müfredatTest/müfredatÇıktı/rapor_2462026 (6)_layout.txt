@@ -1,0 +1,235 @@
+                                                 T.C.
+                                       İSTANBUL ÜNİVERSİTESİ-
+                                             CERRAHPAŞA
+                                  FLORENCE NİGHTİNGALE HEMŞİRELİK
+                                              FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                              Tarih :         24.06.2026
+Diploma Program Adı       : HEMŞİRELİK, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+ANATOMİ                                     HMSR1005           Ders        Zorunlu   2   2     0        3          5        0
+ATATÜRK İLKE VE İNKİLAPLARI I               ODAI0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+BİYOKİMYA                                   HMSR1007           Ders        Zorunlu   2   0     0        2          3        0
+FİZYOLOJİ                                   HMSR1001           Ders        Zorunlu   2   0     2        3          5        0
+HEMŞİRELİK FELSEFESİ TEMEL KAVRAM VE
+                                            HMSR1006           Ders        Zorunlu   3   0     4        5          8        0
+İLKELERİ
+İNSAN DAVRANIŞI VE İLİŞKİLER                HMSR1008           Ders        Zorunlu   2   0     0        2          3        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI DİL I                               ODYD0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            HMSR1010        Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         HMSR1011        Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM     25         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+AKILCI İLAÇ UYGULAMALARI                    HMSR2068           Ders        Seçmeli   2   0     0        2          3        0
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+FARMAKOLOJİ                                 HMSR1003           Ders        Zorunlu   2   0     0        2          4        0
+HEMŞİRELİK EĞİTİMİNDE YAPAY ZEKA VE
+                                            HMSR4079           Ders        Seçmeli   2   0     0        2          3        0
+GELECEK
+HEMŞİRELİK ESASLARI                         HEMR1004     Uygulamalı Ders   Zorunlu   4   9     4       10.5        15       0
+KARİYER PLANLAMA                            ODKP0001           Ders        Seçmeli   1   0     0         1          2       0
+MESLEKİ İNGİLİZCE I                         HMSR3034           Ders        Zorunlu   2   0     0         2          4       0
+MİKROBİYOLOJİ-PARAZİTOLOJİ                  HMSR1006           Ders        Zorunlu   2   2     0         3          5       0
+PATOLOJİ                                    HMSR1009           Ders        Zorunlu   2   0     0         2          4       0
+SOSYAL SORUMLULUK BİLİNCİ                   HMSR2066           Ders        Seçmeli   2   0     0         2          3       0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders     Zorunlu   2   0     0         2          2       0
+YABANCI DİL II                              ODYD0002        Ortak Ders     Zorunlu   2   0     0         2          2       0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            HMSR1012        Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        HMSR1013        Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM    36,5        53
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+BESLENME İLKELERİ                           HMSR2064           Ders        Seçmeli   2   0     0         2          3       0
+BİLGİSAYAR                                  HMSR2056           Ders        Zorunlu   0   0     2         1          2       0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi   Seçmeli   3   0     0         3          4       0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi   Seçmeli   3   0     0         3          4       0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders     Zorunlu   1   0     0         1          1       0
+HEMŞİRELİKTE ETİK                           HMSR2012           Ders        Zorunlu   2   0     0         2          3       0
+İÇ HASTALIKLARI HEMŞİRELİĞİ                 HEMR2010     Uygulamalı Ders   Zorunlu   4   9     4       10.5        15       0
+İKLİM DEĞİŞİKLİĞİ VE SAĞLIK                 HMSR4076           Ders        Seçmeli   2   0     0         2          3       0
+İLETİŞİM BECERİLERİ                         HMSR2014           Ders        Zorunlu   0   0     2         1          3       0
+İNOVASYON VE HEMŞİRELİK                     HMSR4067           Ders        Seçmeli   2   0     0         2          3       0
+KULAK BURUN BOĞAZ HEMŞİRELİĞİ               HMSR2027           Ders        Seçmeli   2   0     0         2          3       0
+MESLEKİ İNGİLİZCE II                        HMSR3039           Ders        Zorunlu   2   0     0         2          4       0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi   Seçmeli   3   0     0         3          4       0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi   Seçmeli   2   0     0         2          3       0
+PERİOPERATİF ENFEKSİYONLARIN ÖNLENMESİ VE
+                                            HMSR4082           Ders        Seçmeli   2   0     0        2          3        0
+KONTROLÜ
+SAĞLIK TANILAMASI                           HMSR2013           Ders        Zorunlu   2   0     2        3          5        0
+ŞEHİR VE KÜLTÜR-İSTANBUL                    ODBSK001        Ortak Ders     Seçmeli   1   0     0        1          2        0
+                                                                                             TOPLAM    42,5        65
+
+                                                                                                             Sayfa 1/3 24.06.2026 20:34:12
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+BAĞIMLILIKLAR                               HMSR4075          Ders        Seçmeli   2   0      0        2         3       0
+CERRAHİ HEMŞİRELİĞİ                         HEMR2016    Uygulamalı Ders   Zorunlu   4   9      4      10.5       15       0
+CİNSEL SAĞLIK                               HMSR2028          Ders        Seçmeli   2   0      0        2         3       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008    Formasyon Dersi   Seçmeli   3   0      0        3         4       0
+ELEŞTİREL DÜŞÜNME                           HMSR2029          Ders        Seçmeli   2   0      0        2         3       0
+ENGELLİLİK VE HEMŞİRELİK                    HMSR2070          Ders        Seçmeli   2   0      0        2         3       0
+ETKİLİ SUNUM BECERİLERİ                     HMSR2067          Ders        Seçmeli   2   0      0        2         3       0
+GİRİŞİMCİLİK                                HMSR4078          Ders        Seçmeli   2   0      0        2         3       0
+GÜZEL SANATLAR II                           ODGS0002       Ortak Ders     Zorunlu   1   0      0        1         1       0
+HASTA EĞİTİMİ                               HMSR2011          Ders        Zorunlu   2   0      0        2         3       0
+HEMŞİRELİK BİLİŞİMİ                         HMSR2023          Ders        Seçmeli   2   0      0        2         3       0
+HEMŞİRELİK EĞİTİMİNDE ÖĞRETİM
+                                            HMSR4080         Ders         Seçmeli   2   0      0       2         3        0
+TEKNOLOJİLERİ VE MATERYAL TASARIMI
+İLK YARDIM                                  HMSR2018          Ders        Zorunlu   2   0      2       3          5       0
+MESLEKİ İNGİLİZCE III                       HMSR4043          Ders        Zorunlu   3   0      0       3          5       0
+MOBBİNG-İŞYERİNDE PSİKOLOJİK ŞİDDET         HMSR4083          Ders        Seçmeli   2   0      0       2          3       0
+ÖĞRETMENLİK UYGULAMASI [PF]                 PFOD0009    Uygulamalı Ders   Seçmeli   1   8      0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]                PFOD0006    Formasyon Dersi   Seçmeli   3   0      0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]               PFOD0007    Formasyon Dersi   Seçmeli   3   0      0       3          4       0
+SAĞLIĞI GELİŞTİRME                          HMSR2019          Ders        Zorunlu   2   0      0       2          3       0
+SAĞLIK VE MEDYA                             HMSR2026          Ders        Seçmeli   2   0      0       2          3       0
+SAĞLIKLI YAŞAM İÇİN EGZERSİZ                HMSR2025          Ders        Seçmeli   2   0      0       2          3       0
+SINIF YÖNETİMİ [PF]                         PFOD0005    Formasyon Dersi   Seçmeli   2   0      0       2          3       0
+SOSYOLOJİ                                   HMSR2017          Ders        Zorunlu   2   0      0       2          3       0
+STRES YÖNETİMİ                              HMSR4048          Ders        Seçmeli   2   0      0       2          3       0
+ÜROLOJİ HEMŞİRELİĞİ                         HMSR2069          Ders        Seçmeli   2   0      0       2          3       0
+                                                                                             TOPLAM   65,5       99
+
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ÇOCUK SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİ   HEMR2033    Uygulamalı Ders   Zorunlu   4   9      4      10.5       15       0
+HEMŞİRELİKTE ARAŞTIRMA                      HMSR3038          Ders        Zorunlu   3   0      0        3         4       0
+KADIN SAĞLIĞI VE HASTALIKLARI HEMŞİRELİĞİ   HEMR2032    Uygulamalı Ders   Zorunlu   4   9      4      10.5       15       0
+MESLEKİ İNGİLİZCE IV                        HMSR4055          Ders        Zorunlu   3   0      0        3         5       0
+                                                                                             TOPLAM   27         39
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+BİOİSTATİSTİK                               HMSR3037         Ders         Zorunlu   2   0      0       2         3        0
+DOĞURGANLIĞIN DÜZENLENMESİ                  HMSR4058         Ders         Seçmeli   2   0      0       2         3        0
+FİZİKSEL HASTALIKLARDA PSİKOLOJİK
+                                            HMSR4069         Ders         Seçmeli   2   0      0       2         3        0
+ETKENLER VE LİYEZON
+GERİATRİ HEMŞİRELİĞİ                        HMSR4077          Ders        Seçmeli   2   0      0        2         3       0
+HEMŞİRELİKTE BAKIM TEKNOLOJİSİ              HMSR4044          Ders        Seçmeli   2   0      0        2         3       0
+HEMŞİRELİKTE EĞİTİM                         HEMR4041    Uygulamalı Ders   Zorunlu   3   9      0       7.5       10       0
+İNSAN KAYNAKLARI YÖNETİMİ                   HMSR4045          Ders        Seçmeli   2   0      0        2         3       0
+KADIN SAĞLIĞI VE KÜLTÜR                     HMSR4063          Ders        Seçmeli   2   0      0        2         3       0
+KİŞİLERARASI ŞİDDET VE YÖNETİMİ             HMSR4047          Ders        Seçmeli   2   0      0        2         3       0
+LİDERLİK                                    HMSR4046          Ders        Seçmeli   2   0      0        2         3       0
+PALYATİF BAKIM                              HMSR4068          Ders        Seçmeli   2   0      0        2         3       0
+PSİKOLOJİK İLK YARDIM                       HMSR4071          Ders        Seçmeli   2   0      0        2         3       0
+REHABİLİTASYON                              HMSR4065          Ders        Seçmeli   2   0      0        2         3       0
+RUH SAĞLIĞI VE PSİKİYATRİ HEMŞİRELİĞİ       HEMR3035    Uygulamalı Ders   Zorunlu   4   9      4      10.5       15       0
+SAĞLIK HUKUKU VE HEMŞİRELİK                 HMSR4050          Ders        Seçmeli   2   0      0        2         3       0
+TAMAMLAYICI VE BÜTÜNLEŞİK SAĞLIK
+                                            HMSR4070         Ders         Seçmeli   2   0      0       2         3        0
+UYGULAMALARI
+ÜREME SAĞLIĞI VE CİNSELLİK                  HMSR4073         Ders         Seçmeli   2   0      0       2         3        0
+YENİDOĞANIN HEMŞİRELİK BAKIMI               HMSR4072         Ders         Seçmeli   2   0      0       2         3        0
+YOĞUN BAKIM HEMŞİRELİĞİ                     HMSR4066         Ders         Seçmeli   2   0      0       2         3        0
+                                                                                             TOPLAM   52         76
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+EPİDEMİYOLOJİYE GİRİŞ VE BULAŞICI
+                                            HMSR4042         Ders         Zorunlu   2   0      0       2         3        0
+HASTALIKLAR HEMŞİRELİĞİ
+HEMŞİRELİKTE YÖNETİM                        HEMR3036    Uygulamalı Ders   Zorunlu   3   9      0      7.5        10       0
+                                                           İşletmede
+KLİNİK UYGULAMA I                           HEMR4053                      Zorunlu   2   27     0      15.5       26       0
+                                                        Mesleki Eğitim
+                                                                                             TOPLAM   25         39
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+HALK SAĞLIĞI HEMŞİRELİĞİ                    HEMR4040    Uygulamalı Ders   Zorunlu   4   9      0      8.5        12       0
+
+
+                                                                                                           Sayfa 2/3 24.06.2026 20:34:12
+                                                             İşletmede
+KLİNİK UYGULAMA II                          HEMR4081                       Zorunlu   2      27          0   15.5        26          0
+                                                          Mesleki Eğitim
+                                                                                                  TOPLAM     24         38
+
+                                                                                         GENEL TOPLAM       297,5       443
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+0       0       Dönemsel Maksimum Kredi: 35
+0       0       Dönemsel Seçmeli Ders Sayısı: 5
+0       0       Dikey Geçiş Dönemsel Maksimum Kredi: 35
+0       0       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+0       0       Değişim Programı Dönemsel Maksimum Kredi: 40
+0       0       Değişim Programı Dönemsel Maksimum AKTS: 35
+1       1       Dönemsel Maksimum Kredi: 35
+1       1       Dönemsel Maksimum AKTS: 45
+1       1       Yatay Geçiş Dönemsel Maksimum Kredi: 35
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+1       1       Dikey Geçiş Dönemsel Maksimum Kredi: 35
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+1       2       Dönemsel Maksimum Kredi: 35
+1       2       Dönemsel Seçmeli Ders Sayısı: 5
+1       2       Dönemsel Maksimum AKTS: 42
+1       2       Yatay Geçiş Dönemsel Maksimum Kredi: 35
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 41
+1       2       Dikey Geçiş Dönemsel Maksimum Kredi: 35
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       3       Dönemsel Seçmeli Ders Sayısı: 2
+2       3       Dönemsel Maksimum AKTS: 35
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 35
+2       3       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       3       Değişim Programı Dönemsel Maksimum AKTS: 40
+2       4       Dönemsel Seçmeli Ders Sayısı: 4
+2       4       Dönemsel Maksimum AKTS: 40
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       4       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       4       Değişim Programı Dönemsel Maksimum Kredi: 35
+2       4       Değişim Programı Dönemsel Maksimum AKTS: 40
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Maksimum AKTS: 40
+3       5       Yatay Geçiş Dönemsel Maksimum Kredi: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+3       5       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+3       5       Değişim Programı Dönemsel Maksimum AKTS: 40
+3       6       Dönemsel Seçmeli Ders Sayısı: 3
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+3       6       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+3       6       Değişim Programı Dönemsel Maksimum AKTS: 40
+4       7       Dönemsel Maksimum AKTS: 35
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 35
+4       7       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       7       Değişim Programı Dönemsel Maksimum AKTS: 30
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 35
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 35
+4       8       Dikey Geçiş Dönemsel Maksimum Kredi: 30
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       8       Değişim Programı Dönemsel Maksimum AKTS: 30
+
+
+
+                                                                                                                             İMZA
+
+
+
+
+                                                                                                                  Sayfa 3/3 24.06.2026 20:34:12
+

@@ -1,0 +1,205 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                              ECZACILIK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : ECZACILIK (İNGİLİZCE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ENGLISH PREPARATORY PROGRAM                 PHRM9999      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATURK'S PRINCIPLES AND HISTORY OF THE
+                                            PHRM1010        Ortak Ders        Zorunlu   2   0     0        2          2        0
+REVOLUTION I
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                            PHRM1028        Ortak Ders        Seçmeli   2   0     0        2          2        0
+TURKISH REVOLUTION FOR FOREIGN STUDENTS I
+CITY AND CULTURE-ISTANBUL                   PHRM1025        Ortak Ders        Seçmeli   1   0     0        1          2        0
+DEFINING GENERAL CONCEPTS IN HEALTH         PHRM1009           Ders           Seçmeli   2   0     0        2          4        0
+FINE ARTS I                                 PHRM1027        Ortak Ders        Seçmeli   1   0     0        1          1        0
+FUNDAMENTALS OF ARTIFICIAL INTELLIGENCE     ODFAI001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+GENERAL CHEMISTRY                           PHRM1003           Ders           Zorunlu   3   0     0        3          4        0
+GERMAN-I                                    PHRM1031           Ders           Seçmeli   2   0     0        2          3        0
+INTRODUCTION TO LABORATORIES IN PHARMACY
+                                            PHRM1002           Ders           Zorunlu   2   0     0        2          3        0
+AND LABORATORY SAFETY
+INTRODUCTION TO PHARMACY                    PHRM1024           Ders           Zorunlu   2   0     0        2          3        0
+MATHEMATICS                                 PHRM1005           Ders           Zorunlu   2   0     0        2          3        0
+MEDICAL BIOLOGY AND GENETICS                PHRM1004           Ders           Zorunlu   3   0     0        3          3        0
+MEDICAL TERMINOLOGY                         PHRM1008           Ders           Seçmeli   2   0     0        2          4        0
+PHYSICS                                     PHRM1006           Ders           Zorunlu   3   0     0        3          3        0
+PRESENTATION TECHNIQUES                     PHRM1026           Ders           Seçmeli   2   0     0        2          4        0
+PROFESSIONAL ENGLISH I                      PHRM1030           Ders           Seçmeli   2   0     0        2          3        0
+TURKISH LANGUAGE FOR FOREIGN STUDENTS I     PHRM1029        Ortak Ders        Seçmeli   2   0     0        2          2        0
+TURKISH LANGUAGE I                          PHRM1011        Ortak Ders        Zorunlu   2   0     0        2          2        0
+                                                                                                TOPLAM     37         50
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ANALYTICAL CHEMISTRY I                      PHRM1015           Ders           Zorunlu   3   0     3       4.5         6        0
+ANATOMY                                     PHRM1016           Ders           Zorunlu   2   0     0        2          3        0
+ARTIFICIAL INTELLIGENCE AND INFORMATION
+                                            PHRM1019           Ders           Seçmeli   2   0     0        2          3        0
+TECHNOLOGIES
+ATATURK'S PRINCIPLES AND HISTORY OF THE
+                                            PHRM1022        Ortak Ders        Zorunlu   2   0     0        2          2        0
+REVOLUTION II
+ATATURK'S PRINCIPLES AND HISTORY OF
+TURKISH REVOLUTION FOR FOREIGN STUDENTS     PHRM1033        Ortak Ders        Seçmeli   2   0     0        2          2        0
+II
+COMMUNICATION SKILLS                        ODCOS001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+DISCUSSION IN PHARMACEUTICAL SCIENCES       PHRM1036           Ders           Zorunlu   2   0     0        2          2        0
+FINE ARTS II                                PHRM1032        Ortak Ders        Seçmeli   1   0     0        1          1        0
+GERMAN-II                                   PHRM1037           Ders           Seçmeli   2   0     0        2          3        0
+INTERPERSONAL COMMUNICATION                 PHRM1020           Ders           Seçmeli   2   0     0        2          3        0
+ORGANIC CHEMISTRY I                         PHRM1013           Ders           Zorunlu   3   0     0        3          4        0
+PROFESSIONAL ENGLISH II                     PHRM1035           Ders           Seçmeli   2   0     0        2          3        0
+RESEARCH METHODOLOGY AND BIOSTATISTICS      PHRM1018           Ders           Zorunlu   2   0     0        2          2        0
+SOCIAL RESPONSIBILITY                       PHRM1021           Ders           Seçmeli   2   0     0        2          3        0
+TURKISH LANGUAGE FOR FOREIGN STUDENTS II    PHRM1034        Ortak Ders        Seçmeli   2   0     0        2          2        0
+TURKISH LANGUAGE II                         PHRM1023        Ortak Ders        Zorunlu   2   0     0        2          2        0
+                                                                                                TOPLAM    34,5        43
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ANALYTICAL CHEMISTRY II                     PHRM2001           Ders           Zorunlu   2   0     3       3.5         5        0
+BEHAVIORAL SCIENCES                         PHRM2010           Ders           Seçmeli   2   0     0        2          2        0
+BIOCHEMISTRY I                              PHRM2005           Ders           Zorunlu   2   0     0        2          4        0
+
+
+                                                                                                                Sayfa 1/3 24.06.2026 20:33:40
+CAREER PLANNING                            PHRM2007      Ders      Seçmeli   1   0     0       1         2        0
+GERMAN-III                                 PHRM2013      Ders      Seçmeli   2   0     0       2         4        0
+INTERPERSONAL VIOLENCE AND STRESS
+                                           PHRM2008      Ders      Seçmeli   2   0     0       2         4        0
+MANAGEMENT
+ORGANIC CHEMISTRY II                       PHRM2002      Ders      Zorunlu   2   0     0       2         3        0
+PHARMACEUTICAL MICROBIOLOGY                PHRM2003      Ders      Zorunlu   2   0     2       3         4        0
+PHYSIOLOGY                                 PHRM2012      Ders      Zorunlu   3   0     0       3         4        0
+PLANT BIOLOGY                              PHRM2014      Ders      Seçmeli   2   0     0       2         4        0
+PUBLIC HEALTH                              PHRM2006      Ders      Zorunlu   2   0     0       2         2        0
+STUDIES IN VOLUNTEERISM                    PHRM2011      Ders      Seçmeli   2   0     0       2         4        0
+THE JOURNEY OF PLANTS IN HISTORY           PHRM2015      Ders      Seçmeli   1   0     0       1         2        0
+                                                                                     TOPLAM   27,5       44
+
+4. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+ANALYTICAL METHOD VALIDATION IN INDUSTRY   PHRM2061      Ders      Seçmeli   3   0     0       3         4        0
+BIOCHEMISTRY II                            PHRM2051      Ders      Zorunlu   2   0     2       3         5        0
+COMBATING ADDICTION                        PHRM2064      Ders      Seçmeli   2   0     0       2         3        0
+FOOD TOXICOLOGY                            PHRM2060      Ders      Seçmeli   2   0     0       2         3        0
+GERMAN-IV                                  PHRM2063      Ders      Seçmeli   2   0     0       2         4        0
+GUIDANCE IN PHARMACY                       PHRM2065      Ders      Seçmeli   2   0     0       2         3        0
+IMMUNOLOGY                                 PHRM2054      Ders      Zorunlu   2   0     0       2         3        0
+INTERNSHIP I                               PHRM2057      Staj      Zorunlu   0   6     0       3         3        0
+ORGANIC REACTION MECHANISMS                PHRM2062      Ders      Seçmeli   2   0     0       2         3        0
+PATHOLOGY                                  PHRM2056      Ders      Zorunlu   2   0     0       2         2        0
+PHARMACEUTICAL BOTANY                      PHRM2052      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACEUTICAL HISTORY AND DEONTOLOGY      PHRM2055      Ders      Zorunlu   2   0     0       2         3        0
+PHARMACOLOGY I                             PHRM2053      Ders      Zorunlu   3   0     0       3         4        0
+                                                                                     TOPLAM   31,5       45
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+COMPUTER TECHNIQUES AND APPLICATIONS       PHRM3005      Ders      Zorunlu   1   0     0       1         2        0
+IMMUNITY AND TUMOUR BIOCHEMISTRY           PHRM3010      Ders      Seçmeli   2   0     0       2         4        0
+INDIVIDUAL AND COMMUNITY NUTRITION         PHRM3006      Ders      Seçmeli   2   0     0       2         4        0
+INSTRUMENTAL ANALYSIS                      PHRM3007      Ders      Seçmeli   2   0     0       2         4        0
+PHARMACEUTICAL CHEMISTRY I                 PHRM3003      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACEUTICAL TECHNOLOGY I                PHRM3002      Ders      Zorunlu   3   0     3      4.5        6        0
+PHARMACOGNOSY I                            PHRM3004      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACOLOGY II                            PHRM3001      Ders      Zorunlu   3   0     0       3         4        0
+SOCIOLOGY FOR PHARMACISTS                  PHRM3008      Ders      Seçmeli   2   0     0       2         4        0
+TRADITIONAL AND COMPLEMENTARY THERAPIES    PHRM3009      Ders      Seçmeli   2   0     0       2         4        0
+                                                                                     TOPLAM   25,5       42
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+INFECTION DISEASES                         PHRM3056      Ders      Seçmeli   2   0     0       2         4        0
+COMMUNICATION SKILLS FOR PHARMACISTS       PHRM3059      Ders      Seçmeli   2   0     0       2         4        0
+INTERNSHIP II                              PHRM3055      Staj      Zorunlu   0   6     0       3         3        0
+NUTRITIONAL BIOCHEMISTRY                   PHRM3058      Ders      Seçmeli   2   0     0       2         4        0
+PHARMACEUTICAL CHEMISTRY II                PHRM3053      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACEUTICAL TECHNOLOGY II               PHRM3052      Ders      Zorunlu   3   0     3      4.5        6        0
+PHARMACOGNOSY II                           PHRM3054      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACOLOGY III                           PHRM3051      Ders      Zorunlu   3   0     0       3         5        0
+PLANT MORPHOLOGY AND IDENTIFICATION        PHRM3061      Ders      Seçmeli   2   0     0       2         4        0
+POISONOUS PLANTS                           PHRM3060      Ders      Seçmeli   2   0     0       2         4        0
+SEPARATION TECHNIQUES IN DRUG ANALYSIS     PHRM3062      Ders      Seçmeli   2   0     0       2         4        0
+                                                                                     TOPLAM   29,5       48
+
+7. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+CLINICAL BIOCHEMISTRY                      PHRM4005      Ders      Zorunlu   2   0     0       2         2        0
+CLINICAL PHARMACY I                        PHRM4004      Ders      Zorunlu   3   0     0       3         4        0
+FIRST AID                                  PHRM4007      Ders      Zorunlu   1   0     0       1         1        0
+GENERAL TOXICOLOGY                         PHRM4006      Ders      Zorunlu   2   0     0       2         3        0
+PHARMACEUTICAL BIOTECHNOLOGY               PHRM4008      Ders      Zorunlu   2   0     0       2         2        0
+PHARMACEUTICAL CHEMISTRY III               PHRM4002      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACEUTICAL TECHNOLOGY III              PHRM4001      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACOGNOSY III                          PHRM4003      Ders      Zorunlu   2   0     3      3.5        5        0
+PHARMACOLOGY IV                            PHRM4010      Ders      Zorunlu   2   0     0       2         3        0
+RADIOPHARMACY                              PHRM4009      Ders      Zorunlu   1   0     0       1         2        0
+                                                                                     TOPLAM   23,5       32
+
+8. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU   DERS TÜRÜ    TİP      T   U     L      TK        AKTS     GRUP
+CLINICAL PHARMACY II                       PHRM4053      Ders      Zorunlu   3   4     0       5         6        0
+
+                                                                                                   Sayfa 2/3 24.06.2026 20:33:40
+COSMETOLOGY                                 PHRM4051     Ders   Zorunlu   2       0          2    3         4           0
+INTERNSHIP III                              PHRM4056     Staj   Zorunlu   0       6          0    3         3           0
+PHARMACEUTICAL CHEMISTRY IV                 PHRM4058     Ders   Zorunlu   2       0          0    2         2           0
+PHARMACEUTICAL MANAGEMENT AND REGULATION    PHRM4057     Ders   Zorunlu   2       0          0    2         3           0
+PHARMACEUTICAL TECHNOLOGY IV                PHRM4059     Ders   Zorunlu   3       0          3   4.5        6           0
+PHARMACEUTICAL TOXICOLOGY                   PHRM4054     Ders   Zorunlu   2       0          3   3.5        4           0
+PHARMACOKINETICS AND BIOPHARMACEUTICALS     PHRM4060     Ders   Zorunlu   2       0          0    2         2           0
+PHYTOPHARMACY                               PHRM4061     Ders   Zorunlu   2       0          0    2         2           0
+                                                                                       TOPLAM    27         32
+
+                                                                              GENEL TOPLAM       236        336
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+1       1       Dönemsel Seçmeli Ders Sayısı: 4
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+1       2       Dönemsel Seçmeli Ders Sayısı: 4
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2       3       Dönemsel Seçmeli Ders Sayısı: 4
+2       3       Dönemsel Maksimum AKTS: 32
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 32
+2       4       Dönemsel Seçmeli Ders Sayısı: 2
+2       4       Dönemsel Maksimum AKTS: 32
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 32
+3       5       Dönemsel Seçmeli Ders Sayısı: 2
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 30
+3       6       Dönemsel Seçmeli Ders Sayısı: 2
+3       6       Dönemsel Maksimum AKTS: 32
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 32
+4       7       Dönemsel Maksimum AKTS: 32
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 32
+4       8       Mezuniyet için Minumum AKTS: 300
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 32
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 32
+
+
+
+                                                                                                                 İMZA
+
+
+
+
+                                                                                                      Sayfa 3/3 24.06.2026 20:33:40
+

@@ -1,0 +1,267 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                 Tarih :         24.06.2026
+Diploma Program Adı       : İNŞAAT MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu   0   0     0        0          0        0
+                                                                                                TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                            INMU1920     Uygulamalı Ders      Zorunlu   2   0     2        3          5        0
+GİRİŞ
+FİZİK I                                     INMU1900     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GENEL KİMYA                                 INMU1906           Ders           Zorunlu   3   0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli   1   0     0        0          1        0
+İNŞAAT MÜHENDİSLİĞİNE GİRİŞ                 INMU1107           Ders           Zorunlu   3   0     0        3          4        0
+MATEMATİK I                                 INMU1902     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM     26         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+BİLGİSAYAR DESTEKLİ TEKNİK RESİM            INMU1070     Uygulamalı Ders      Zorunlu   3   2     0        4          6        0
+FİZİK II                                    INMU1901     Uygulamalı Ders      Zorunlu   3   0     2        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli   1   0     0        0          1        0
+MATEMATİK II                                INMU1903     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+STATICS                                     INMU1071     Uygulamalı Ders      Zorunlu   4   1     0       4.5         7        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0001        Ortak Ders        Seçmeli   2   0     0        2          2        0
+                                                                                                TOPLAM    25,5        34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+CASE STUDIES OF DISASTERS AND FAILURES IN
+                                            INMU2078           Ders           Seçmeli   3   0     0        3          5        3
+CIVIL ENGINEEERING
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+İNŞAAT MÜHENDİSLİĞİNDE DİNAMİK              INMU2109     Uygulamalı Ders      Zorunlu   2   1     0       2.5         5        0
+İNŞAAT MÜHENDİSLİĞİNDE İSTATİSTİK           INMU2110           Ders           Zorunlu   2   0     0        2          5        0
+LİNEER CEBİR                                INMU2072     Uygulamalı Ders      Zorunlu   2   1     0       2.5         4        0
+MALZEME BİLİMİ                              INMU2073     Uygulamalı Ders      Zorunlu   2   2     0        3          5        0
+MUKAVEMET I                                 INMU2108     Uygulamalı Ders      Zorunlu   4   2     0        5          6        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli   2   0     0        2          3        0
+PROFESSIONAL PRACTICE AND ETHICS IN
+                                            INMU2075           Ders           Seçmeli   3   0     0        3          5        3
+ENGINEERING
+TECHNICAL WRITING IN ENGLISH                INMU2074           Ders           Seçmeli   3   0     0        3          5        3
+                                                                                                TOPLAM     35         55
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP     T   U     L        TK        AKTS     GRUP
+ALGORİTMA VE PROGRAMLAMA                    INMU2116           Ders           Seçmeli   3   0     0        3          4        0
+DİFERANSİYEL DENKLEMLER                     INMU2922           Ders           Zorunlu   4   0     0        4          6        0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli   3   0     0        3          4        0
+FLUID MECHANICS                             INMU2076     Uygulamalı Ders      Zorunlu   3   1     0       3.5         5        0
+
+                                                                                                                Sayfa 1/4 24.06.2026 20:35:44
+KARİYER PLANLAMA                         ODKP0001           Ders        Seçmeli   1   0     0       1          2       0
+MUKAVEMET II                             INMU2113           Ders        Seçmeli   3   0     0       3          4       4
+MÜHENDİSLİK JEOLOJİSİ                    INMU2115           Ders        Seçmeli   3   0     0       3          4       4
+NÜMERİK YÖNTEMLER                        INMU2114           Ders        Seçmeli   3   0     0       3          4       4
+ÖĞRETMENLİK UYGULAMASI [PF]              PFOD0009     Uygulamalı Ders   Seçmeli   1   8     0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]             PFOD0006     Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]            PFOD0007     Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+SINIF YÖNETİMİ [PF]                      PFOD0005     Formasyon Dersi   Seçmeli   2   0     0       2          3       0
+SOIL MECHANICS I                         INMU2077     Uygulamalı Ders   Zorunlu   2   2     0       3          5       0
+STAJ                                     INMU2923           Staj        Zorunlu   0   0     0       0          2       0
+TOPOĞRAFYA                               INMU2112     Uygulamalı Ders   Zorunlu   2   2     0       3          4       0
+YAPI MALZEMESİ                           INMU2111     Uygulamalı Ders   Zorunlu   2   0     2       3          4       0
+                                                                                          TOPLAM   45,5       69
+
+5. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+CONCRETE MIX DESIGN                      INMU3079           Ders        Seçmeli   3   0     0       3         4        6
+EXPERIMENTAL HYDRAULICS                  INMU3151           Ders        Seçmeli   3   0     0       3         4        6
+EXPERIMENTAL SOIL MECHANICS              INMU3078           Ders        Seçmeli   3   0     0       3         4        6
+HYDRAULICS                               INMU3082     Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0
+İNŞAAT MÜHENDİSLİĞİNDE BİNA BİLGİ
+                                         INMU3156          Ders         Seçmeli   3   0     0       3         4        5
+MODELLEME TEKNİKLERİ
+MODELLING AND SIMULATION OF MECHANICAL
+                                         INMU3150          Ders         Seçmeli   3   0     0       3         4        6
+SYSTEMS
+PROJE YÖNETİMİ                           INMU3119           Ders        Seçmeli   3   0     0       3         4        5
+STRUCTURAL ANALYSIS I                    INMU3081     Uygulamalı Ders   Zorunlu   4   2     0       5         7        0
+SÜRDÜRÜLEBİLİR YAPI MALZEMELERİ          INMU3157           Ders        Seçmeli   3   0     0       3         4        5
+TAŞKIN YÖNETİMİ                          INMU3116           Ders        Seçmeli   3   0     0       3         4        0
+TRANSPORTATION SYSTEMS AND RAILWAY
+                                         INMU3155     Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0
+ENGINEERING
+YAPI ELEMANLARI VE YAPIM TEKNOLOJİLERİ   INMU3118          Ders         Seçmeli   3   0     0       3         4        5
+YAPI MALZEMELERİNDE DURABİLİTE ETKİSİ    INMU4126          Ders         Seçmeli   3   0     0       3         4        5
+ZEMİN MEKANİĞİ II                        INMU3117          Ders         Zorunlu   2   2     0       3         5        0
+                                                                                          TOPLAM   45         62
+
+6. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ADVANCED SOIL MECHANICS                   INMU3089          Ders        Seçmeli   3   0     0       3         4        8
+BETONARME I                               INMU3120    Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0
+ÇELİK YAPILAR I                          INMU3121-İ   Uygulamalı Ders   Zorunlu   3   1     0      3.5        5        0
+FOUNDATION ENGINEERING I                  INMU3084    Uygulamalı Ders   Zorunlu   2   2     0       3         4        0
+HYDROLOGY                                 INMU3086          Ders        Seçmeli   3   0     0       3         4        8
+INTRODUCTION TO TRAFFIC THEORY AND
+                                         INMU3154     Uygulamalı Ders   Zorunlu   2   2     0       3         5        0
+ROADWAY ENGINEERING
+İSTATİSTİKSEL SÜREÇ KONTROL               INMU3062         Ders         Seçmeli   3   0     0       3         4        7
+MÜHENDİSLİK EKONOMİSİ                     INMU3149         Ders         Seçmeli   3   0     0       3         4        0
+STAJ                                      INMU3059         Staj         Zorunlu   0   0     0       0         3        0
+STRUCTURAL ANALYSIS II                    INMU3088         Ders         Seçmeli   3   0     0       3         4        8
+STRUCTURAL MECHANICS                      INMU3087         Ders         Seçmeli   3   0     0       3         4        8
+SU KAYNAKLARI MÜHENDİSLİĞİ               INMU4050-İ        Ders         Seçmeli   3   0     0       3         4        7
+YAPI MALİYET ANALİZİ                      INMU3025         Ders         Seçmeli   3   0     0       3         4        7
+YAPI TAŞIYICI SİSTEMLERİ                  INMU3152         Ders         Seçmeli   3   0     0       3         4        7
+                                                                                          TOPLAM   40         58
+
+7. YARIYIL DERSLERİ
+DERS ADI                                 DERS KODU      DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+AHŞAP YAPILAR                            INMU4031           Ders        Seçmeli   3   0     0       3         4         9
+BETONARME II                             INMU4163           Ders        Seçmeli   3   0     0       3         4         0
+BİLGİSAYAR DESTEKLİ BETONARME PROJE      INMU4144           Ders        Seçmeli   3   0     0       3         4         9
+BİTİRME PROJESİ I                        INMU4044     Uygulamalı Ders   Zorunlu   0   4     0       2         6         0
+COMPUTER PROGRAMMING I                   INMU4159           Ders        Seçmeli   3   0     0       3         6        10
+ÇOK KATLI YAPILARA GİRİŞ                 INMU4158           Ders        Seçmeli   3   0     0       3         4         9
+DESIGNING WITH GEOSYNTHETICS             INMU4068           Ders        Seçmeli   3   0     0       3         6        10
+FLOOD MODELING                           INMU4151           Ders        Seçmeli   3   0     0       3         6        11
+FOUNDATION ENGINEERING II                INMU4095           Ders        Seçmeli   3   0     0       3         6        11
+IMPACT AND BLAST EFFECTS ON STRUCTURES   INMU4091           Ders        Seçmeli   3   0     0       3         6        10
+İNŞAAT MÜHENDİSLİĞİNDE OPTİMİZASYON
+                                         INMU4160          Ders         Seçmeli   3   0     0       3         4        9
+UYGULAMALARI
+İNŞAAT YÖNETİMİ                          INMU4157           Ders        Zorunlu   3   0     0       3         4         0
+MATRIX METHODS IN STRUCTURAL ANALYSIS    INMU4093           Ders        Seçmeli   3   0     0       3         6        10
+PREFABRICATION IN CIVIL ENGINEERING      INMU4161           Ders        Seçmeli   3   0     0       3         6        11
+REINFORCED CONCRETE DESIGN               INMU4097           Ders        Seçmeli   3   0     0       3         6        11
+STEEL STRUCTURES II                      INMU4094           Ders        Seçmeli   3   0     0       3         6        10
+STRUCTURAL DYNAMICS                      INMU4092           Ders        Seçmeli   3   0     0       3         6        10
+SU TEMİNİ VE ÇEVRE SAĞLIĞI               INMU4030     Uygulamalı Ders   Zorunlu   2   2     0       3         4         0
+ŞANTİYE YÖNETİMİ                         INMU4147           Ders        Seçmeli   3   0     0       3         4         9
+TRANSPORTATION ENGINEERING DESIGN        INMU4150           Ders        Seçmeli   3   0     0       3         6         0
+
+                                                                                                        Sayfa 2/4 24.06.2026 20:35:44
+YAPILARIN PERFORMANS ESASLI TASARIMI VE
+                                            INMU4101           Ders        Seçmeli   3       0          0    3         4        0
+DEĞERLENDİRİLMESİ
+                                                                                                  TOPLAM    62        108
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T       U          L   TK        AKTS     GRUP
+BARAJ TASARIMI                              INMU4100     Uygulamalı Ders   Seçmeli   2       2          0    3         4        0
+BETONARME YAPILARIN ANALİZ VE TASARIMI      INMU4162     Uygulamalı Ders   Seçmeli   2       2          0    3         4        0
+BİTİRME PROJESİ II                         INMU4045-İ    Uygulamalı Ders   Zorunlu   0       4          0    2         6        0
+COMPUTATIONAL METHODS IN STRUCTURAL
+                                            INMU4101           Ders        Seçmeli   3       0          0    3         6        14
+SYSTEM ANALYSIS
+COMPUTER AIDED PROJECT MANAGEMENT
+                                            INMU4099           Ders        Seçmeli   3       0          0    3         6        14
+APPLICATIONS
+COMPUTER PROGRAMMING II                     INMU4156           Ders        Seçmeli   3       0          0    3         6        14
+ÇELİK YAPI TASARIMI                         INMU4104     Uygulamalı Ders   Seçmeli   2       2          0    3         4        15
+ENDÜSTRİYEL ZEMİN BETONLARI                 INMU4166           Ders        Seçmeli   3       0          0    3         4        13
+GEOTEKNİK MÜHENDİSLİĞİNDE TASARIM           INMU4102     Uygulamalı Ders   Seçmeli   2       2          0    3         4        15
+INTRODUCTION TO COMPUTATIONAL MECHANICS     INMU4167           Ders        Seçmeli   3       0          0    3         6        14
+INTRODUCTION TO EARHQUAKE ENGINEERING       INMU4164           Ders        Seçmeli   3       0          0    3         6        14
+INTRODUCTION TO STRUCTURAL CONTROL
+                                            INMU90190          Ders        Seçmeli   3       0          0    3         6        14
+SYSTEMS
+İNŞAAT MÜHENDİSLİĞİ'NDE İŞ HUKUKU
+                                            INMU4128           Ders        Seçmeli   3       0          0    3         4        0
+KAVRAMLARI VE UYGULAMALARI
+İŞ SAĞLIĞI VE GÜVENLİĞİ                     INMU4154           Ders        Seçmeli   2       0          0    2         2        12
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0    1         2         0
+ÖNGERMELİ BETON KÖPRÜLERİN TASARIMI         INMU4105     Uygulamalı Ders   Seçmeli   2       2          0    3         4         0
+SLOPE STABILITY ANALYSIS AND
+                                            INMU4106           Ders        Seçmeli   3       0          0    3         6        14
+STABILIZATION
+SÜRDÜRÜLEBİLİR HAVZA YÖNETİMİ               INMU4148           Ders        Seçmeli   3       0          0    3         4        13
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001           Ders        Seçmeli   2       2          0    3         4         0
+YAPI STATİĞİNDE İLERİ YÖNTEMLER             INMU4057           Ders        Seçmeli   3       0          0    3         4        13
+                                                                                                  TOPLAM    56         92
+
+                                                                                         GENEL TOPLAM       335        512
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+1       1       Dönemsel Seçmeli Ders Sayısı: 30
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 30
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 30
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 30
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 50
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 30
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 30
+4       7       Dönemsel Maksimum AKTS: 44
+
+                                                                                                                 Sayfa 3/4 24.06.2026 20:35:44
+4   7   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   7   Değişim Programı Dönemsel Maksimum AKTS: 44
+4   8   Dönemsel Seçmeli Ders Sayısı: 10
+4   8   Mezuniyet için Minumum AKTS: 240
+4   8   Dönemsel Maksimum AKTS: 44
+4   8   Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4   8   Değişim Programı Dönemsel Maksimum Kredi: 44
+4   8   Değişim Programı Dönemsel Maksimum AKTS: 66
+
+
+
+                                                               İMZA
+
+
+
+
+                                                       Sayfa 4/4 24.06.2026 20:35:44
+

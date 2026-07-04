@@ -38,7 +38,7 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
       totalAkts += course.AKTS;
       totalCredits += course.TK;
 
-      if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
+      if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
         weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
         gpaAkts += course.AKTS;
         gradedCount++;
@@ -71,7 +71,7 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
         totalAkts += course.AKTS;
         totalCredits += course.TK;
 
-        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null) {
+        if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
           weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
           gpaAkts += course.AKTS;
           gradedCount++;

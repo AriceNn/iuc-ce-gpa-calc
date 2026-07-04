@@ -1,0 +1,231 @@
+                                                      T.C.
+                                             İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                           SAĞLIK BİLİMLERİ FAKÜLTESİ
+
+                                                   MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                              Tarih :         24.06.2026
+Diploma Program Adı       : EBELİK, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+1. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU       DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ANATOMİ                                      EBEK1001          Ders        Zorunlu   4   0     0        4          4        0
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I         ODAI0001       Ortak Ders     Zorunlu   2   0     0        2          2        0
+BİYOKİMYA                                    EBEK1004          Ders        Zorunlu   2   0     0        2          2        0
+DEZAVANTAJLI GRUPLARDA ÜREME SAĞLIĞI         EBEK1018          Ders        Seçmeli   2   0     0        2          2        1
+EBELİK FELSEFESİ VE TEMEL KAVRAMLAR          EBEK1003          Ders        Zorunlu   2   0     0        2          6        0
+EBELİKTE YENİLİK YÖNETİMİ                    EBEK1019          Ders        Seçmeli   2   0     0        2          2        2
+ELEŞTİREL DÜŞÜNME SÜRECİ                     EBEK1012          Ders        Seçmeli   2   0     0        2          2        2
+FİZYOLOJİ                                    EBEK1005          Ders        Zorunlu   3   0     0        3          4        0
+HİSTOLOJİ-EMBRİYOLOJİ                        EBEK1006          Ders        Zorunlu   2   0     0        2          2        0
+SAĞLIK OKUR-YAZARLIĞI                        EBEK1011          Ders        Seçmeli   2   0     0        2          2        1
+TEMEL YAPAY ZEKA                             ODBYZ001       Ortak Ders     Seçmeli   2   0     0        2          2        1
+TÜRK DİLİ I                                  ODTD0001       Ortak Ders     Zorunlu   2   0     0        2          2        0
+TÜTÜN KONTROLÜ VE BAĞIMLILIKLA MÜCADELE      EBEK1172          Ders        Zorunlu   2   0     0        2          2        0
+YABANCI DİL I                                ODYD0001       Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             ODAI0001       Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I          ODTD0001       Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM     35         40
+
+2. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU       DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II        ODAI0002       Ortak Ders     Zorunlu   2   0     0         2          2       0
+EBELİKTE TEMEL UYGULAMALAR                   EBEK1007          Ders        Zorunlu   4   8     4        10         14       0
+GENEL PSİKOLOJİ                              EBEK1015          Ders        Seçmeli   2   0     0         2          2       4
+HASTA GÜVENLİĞİ                              EBEK1016          Ders        Seçmeli   2   0     0         2          2       4
+İNSAN DAVRANIŞLARI VE İLETİŞİM BECERİLERİ    EBEK1008          Ders        Zorunlu   2   0     0         2          2       0
+İNSAN HAKLARI-KADIN VE HUKUK                 EBEK1013          Ders        Seçmeli   2   0     0         2          2       3
+MİKROBİYOLOJİ-PARAZİTOLOJİ                   EBEK1009          Ders        Zorunlu   2   0     2         3          4       0
+SAĞLIĞI KORUMA VE GELİŞTİRME                 EBEK1014          Ders        Seçmeli   2   0     0         2          2       3
+TRANSKÜLTÜREL EBELİK                         EBEK1017          Ders        Seçmeli   2   0     0         2          2       4
+TÜRK DİLİ II                                 ODTD0002       Ortak Ders     Zorunlu   2   0     0         2          2       0
+YABANCI DİL II                               ODYD0002       Ortak Ders     Zorunlu   2   0     0         2          2       0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                             ODAI0002       Ortak Ders     Seçmeli   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II         ODTD0002       Ortak Ders     Seçmeli   2   0     0        2          2        0
+                                                                                             TOPLAM     35         40
+
+3. YARIYIL DERSLERİ
+DERS ADI                                     DERS KODU       DERS TÜRÜ      TİP      T   U     L        TK        AKTS     GRUP
+AİLE PLANLAMASI YÖNTEMLERİ                   EBEK2168          Ders        Zorunlu   2   0     2        3          3         0
+CERRAHİ HASTALIKLAR                          EBEK2040          Ders        Zorunlu   2   4     0        4          6         0
+DOĞUM ÖNCESİ DÖNEM                           EBEK2169          Ders        Zorunlu   4   0     2        5          6         0
+EĞİTİM PSİKOLOJİSİ [PF]                      PFOD0003    Formasyon Dersi   Seçmeli   3   0     0        3          4        19
+EĞİTİME GİRİŞ [PF]                           PFOD0001    Formasyon Dersi   Seçmeli   3   0     0        3          4        19
+FARMAKOLOJİ                                  EBEK2014          Ders        Zorunlu   3   0     0        3          3         0
+GEBELİKTE FİZİKSEL AKTİVİTE                  EBEK2043          Ders        Seçmeli   1   0     0        1          1         6
+GÜZEL SANATLAR I                             ODGS0001       Ortak Ders     Seçmeli   1   0     0        1          1         5
+HASTA İLE İLETİŞİM                           EBEK2044          Ders        Seçmeli   2   0     0        2          2         7
+İÇ HASTALIKLARI                              EBEK2039          Ders        Zorunlu   2   4     0        4          6         0
+KADIN VE MEDYA                               EBEK2053          Ders        Seçmeli   1   0     0        1          1         5
+MEDYA VE ÇOCUK                               EBEK2051          Ders        Seçmeli   1   0     0        1          1         6
+MESLEKİ İNGİLİZCE I                          EBEK2170          Ders        Seçmeli   2   0     0        2          2         7
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]              PFOD0002    Formasyon Dersi   Seçmeli   3   0     0        3          4        19
+ÖĞRETİM TEKNOLOJİLERİ [PF]                   PFOD0004    Formasyon Dersi   Seçmeli   2   0     0        2          3        19
+PATOLOJİ                                     EBEK2015          Ders        Zorunlu   2   0     0        2          2         0
+SAĞLIĞI TANILAMA                             EBEK2045          Ders        Seçmeli   2   0     0        2          2         7
+TIBBİ TERMİNOLOJİ                            EBEK2042          Ders        Seçmeli   1   0     0        1          1         6
+
+                                                                                                             Sayfa 1/3 24.06.2026 20:38:21
+                                                                                            TOPLAM   43         52
+
+4. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+AKILCI İLAÇ KULLANIMI                      EBEK2048          Ders        Seçmeli   2   0      0      2           2        9
+ANTROPOLOJİ                                EBEK2047          Ders        Seçmeli   2   0      0      2           2        9
+BESLENME İLKELERİ                          EBEK2052          Ders        Zorunlu   2   0      0      2           2        0
+BULAŞICI HASTALIKLAR                       EBEK2018          Ders        Zorunlu   2   0      0      2           2        0
+EBELİK TARİHİ VE ETİK                      EBEK2016          Ders        Zorunlu   2   0      0      2           3        0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]       PFOD0008    Formasyon Dersi   Seçmeli   3   0      0      3           4       20
+EPİDEMİYOLOJİ                              EBEK2017          Ders        Zorunlu   2   0      0      2           2        0
+ETİK FİLM İZLEME VE TARTIŞMA               EBEK2054          Ders        Seçmeli   1   0      0      1           1        8
+GÜZEL SANATLAR II                          ODGS0002       Ortak Ders     Seçmeli   1   0      0      1           1        8
+İLKYARDIM                                  EBEK2020          Ders        Zorunlu   2   0      0      2           2        0
+KARİYER PLANLAMA                           EBEK2167          Ders        Seçmeli   1   0      0      1           2        0
+MESLEKİ İNGİLİZCE II                       EBEK2171          Ders        Seçmeli   2   0      0      2           2        9
+ÖĞRETMENLİK UYGULAMASI [PF]                PFOD0009    Uygulamalı Ders   Seçmeli   1   8      0      5          10       20
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]               PFOD0006    Formasyon Dersi   Seçmeli   3   0      0      3           4       20
+REHBERLİK VE ÖZEL EĞİTİM [PF]              PFOD0007    Formasyon Dersi   Seçmeli   3   0      0      3           4       20
+RİSKLİ GEBELİKLER                          EBEK2049          Ders        Zorunlu   4   8      0      8           8        0
+SAĞLIK SOSYOLOJİSİ                         EBEK2019          Ders        Zorunlu   2   0      0      2           2        0
+SINIF YÖNETİMİ [PF]                        PFOD0005    Formasyon Dersi   Seçmeli   2   0      0      2           3       20
+ZORUNLU YAZ STAJI I (TEMEL KLİNİK
+                                           EBEK2046         Ders         Zorunlu   0   12     0      6          6        0
+BECERİLER)
+                                                                                            TOPLAM   51         62
+
+5. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ACİL OBSTETRİK BAKIM                       EBEK3149         Ders         Seçmeli   2   0      0      2           2       11
+ADOLESAN SAĞLIĞI                           EBEK3146         Ders         Seçmeli   2   0      0      2           2       10
+BİOİSTATİSTİK                              EBEK3023         Ders         Zorunlu   2   0      0      2           2        0
+ÇEVRE SAĞLIĞI                              EBEK3148         Ders         Seçmeli   2   0      0      2           2       11
+DOĞUM VE DOĞUM SONU DÖNEM                  EBEK3154         Ders         Zorunlu   4   8      0      8          12        0
+EBELİKTE ÖĞRETİM                           EBEK3157         Ders         Zorunlu   2   0      2      3           7        0
+GENETİK                                    EBEK3025         Ders         Zorunlu   2   0      0      2           2        0
+KADIN SAĞLIĞI VE HASTALIKLARI              EBEK3161         Ders         Zorunlu   2   0      2      3           3        0
+KANITA DAYALI UYGULAMALAR                  EBEK3147         Ders         Seçmeli   2   0      0      2           2       11
+TERAPÖTİK İLİŞKİLERDE SANATIN KULLANIMI    EBEK3143         Ders         Seçmeli   2   0      0      2           2       10
+                                                                                            TOPLAM   28         36
+
+6. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ARAŞTIRMA YÖNTEMLERİ                       EBEK3159         Ders         Zorunlu   2   0      0      2          2         0
+BİLGİSAYAR KULLANIMI                       EBEK3144         Ders         Seçmeli   2   0      0      2          2        12
+CİNSEL SAĞLIK                              EBEK3031         Ders         Seçmeli   2   0      0      2          2        12
+DOĞUM AĞRISI VE YÖNETİMİ                   EBEK3158         Ders         Seçmeli   2   0      0      2          2        14
+KANSERLERDE FARKINDALIK YARATMA            EBEK3151         Ders         Seçmeli   2   0      0      2          2        13
+LAKTASYON VE EMZİRME DANIŞMANLIĞI          EBEK3152         Ders         Seçmeli   2   0      0      2          2        14
+RİSKLİ DOĞUM VE DOĞUM SONU DÖNEM           EBEK3160         Ders         Zorunlu   3   0      2      4          4         0
+RUH SAĞLIGI                                EBEK3029         Ders         Zorunlu   4   0      0      4          4         0
+TOPLUMSAL CİNSİYET                         EBEK3150         Ders         Seçmeli   2   0      0      2          2        13
+YENİDOĞAN VE ÇOCUK SAĞLIĞI                 EBEK3156         Ders         Zorunlu   4   8      0      8          8         0
+ZORUNLU YAZ STAJI II (DOĞUM VE YENİDOĞAN
+                                           EBEK3155         Ders         Zorunlu   0   12     0      6          6        0
+)
+                                                                                            TOPLAM   36         36
+
+7. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+ADLİ EBELİK                                EBEK4035         Ders         Seçmeli   2    0     0      2           2       16
+BÜYÜME VE GELİŞME                          EBEK4138         Ders         Seçmeli   2    0     0      2           2       15
+EBELİKTE TEMEL ULTRASONOGRAFİ              EBEK4146         Ders         Seçmeli   2    0     0      2           2       15
+EBELİKTE YÖNETİM                           EBEK4134         Ders         Zorunlu   2    0     0      2           2        0
+EVDE BAKIM HİZMETLERİ                      EBEK4144         Ders         Seçmeli   2    0     0      2           2       16
+HALK SAĞLIĞI HİZMETLERİ                    EBEK4142         Ders         Zorunlu   4    8     0      8          12        0
+İNTERNLİK PROGRAMI I                       EBEK4135         Ders         Zorunlu   0   16     0      8          12        0
+KADIN SAĞLIĞINDA TAMAMLAYICI TIP
+                                           EBEK4139         Ders         Seçmeli   2   0      0      2          2        16
+UYGULAMALARI
+MAKALE DEĞERLENDİRME                       EBEK4137         Ders         Seçmeli   2   0      0      2          2        15
+ŞİDDET VE YÖNETİMİ                         EBEK4136         Ders         Seçmeli   2   0      0      2          2        15
+UYGULAMALI GİRİŞİMCİLİK                    EBEK4145         Ders         Seçmeli   2   2      0      3          5         0
+                                                                                            TOPLAM   35         45
+
+8. YARIYIL DERSLERİ
+DERS ADI                                   DERS KODU     DERS TÜRÜ        TİP      T   U      L      TK        AKTS     GRUP
+HALK MÜZİĞİ                                EBEK4037         Ders         Seçmeli   2    0     0       2          2       17
+İNTERNLİK PROGRAMI II                      EBEK4141         Ders         Zorunlu   2   32     0      18         26        0
+İŞARET DİLİ                                ODID0001         Ders         Seçmeli   2    0     0       2          2       18
+                                                                                                          Sayfa 2/3 24.06.2026 20:38:21
+KRONİK HASTALIKLAR VE BAKIM                 EBEK4140           Ders    Seçmeli   2       0          0    2         2           17
+SAĞLIK VE İNOVASYON                         EBEK4143           Ders    Seçmeli   2       0          0    2         2           17
+TOPLUMU TANIMA VE DEĞERLENDİRME
+                                            EBEK4038           Ders    Seçmeli   2       0          0    2         2           18
+TEKNİKLERİ
+                                                                                              TOPLAM    28         36
+
+                                                                                     GENEL TOPLAM       291        347
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       17. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       18. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       19. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+        -       20. Grup İçerisinden Alınması Gereken Ders Sayısı: 5
+1       1       Dönemsel Seçmeli Ders Sayısı: 4
+1       1       Dönemsel Maksimum AKTS: 32
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+1       2       Dönemsel Seçmeli Ders Sayısı: 4
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+2       3       Dönemsel Seçmeli Ders Sayısı: 7
+2       3       Dönemsel Maksimum AKTS: 45
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+2       4       Dönemsel Seçmeli Ders Sayısı: 7
+2       4       Dönemsel Maksimum AKTS: 45
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+3       5       Dönemsel Seçmeli Ders Sayısı: 2
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+3       6       Dönemsel Seçmeli Ders Sayısı: 2
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+4       7       Dönemsel Seçmeli Ders Sayısı: 2
+4       7       Dönemsel Maksimum AKTS: 50
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+4       8       Dönemsel Seçmeli Ders Sayısı: 2
+4       -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+4       -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+4       -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+4       8       Mezuniyet için Minumum AKTS: 242
+4       8       Dönemsel Maksimum AKTS: 50
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 45
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 45
+
+
+
+                                                                                                                        İMZA
+
+
+
+
+                                                                                                             Sayfa 3/3 24.06.2026 20:38:21
+

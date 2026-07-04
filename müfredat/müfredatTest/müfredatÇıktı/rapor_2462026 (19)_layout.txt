@@ -1,0 +1,238 @@
+                                                      T.C.
+                                            İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                             MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                       Tarih :         24.06.2026
+Diploma Program Adı       : METALURJİ VE MALZEME MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu         0   0     0        0          0        0
+                                                                                                      TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu         2   0     0        2          2        0
+BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA
+                                            MEMM1920     Uygulamalı Ders      Zorunlu         2   0     2        3          5        0
+GİRİŞ
+FİZİK I                                     MEMM1900     Uygulamalı Ders      Zorunlu         3   0     2        4          6        0
+GENERAL CHEMISTRY                           MEMM1096           Ders           Zorunlu         3   0     0        3          4        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli         1   0     0        0          1        1
+MATHEMATICS I                               MEMM1095     Uygulamalı Ders      Zorunlu         4   2     0        5          6        0
+METALURJİ VE MALZEME MÜHENDİSLİĞİNE GİRİŞ   MEMM1076           Ders           Zorunlu         2   0     0        2          4        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu         2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli         2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli         2   0     0        2          2        0
+                                                                                                      TOPLAM     25         34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu         2   0     0        2          2        0
+FİZİK II                                    MEMM1901     Uygulamalı Ders      Zorunlu         3   0     2        4          6        0
+FİZİKSEL KİMYA                              MEMM1071     Uygulamalı Ders      Zorunlu         3   1     0        3          8        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli         1   0     0        0          1        2
+MATHEMATICS II                              MEMM1099     Uygulamalı Ders      Zorunlu         4   2     0        5          6        0
+TEKNİK RESİM                                MEMM1919     Uygulamalı Ders      Zorunlu         3   1     0       3.5         5        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu         2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli         2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli         2   0     0        2          2        0
+                                                                                                      TOPLAM    23,5        34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+CEVHER HAZIRLAMA                            MEMM2011           Ders           Seçmeli         2   0     0        2          3        3
+DIFFERANTIAL EQUATIONS                      MEMM2925           Ders           Zorunlu         4   0     0        4          6        0
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli         3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli         3   0     0        3          4        0
+GÖRSEL PROGRAMLAMA                          MEMM2059           Ders           Seçmeli         2   0     0        2          3        3
+MATERIALS SCIENCE I                         MEMM2078           Ders           Zorunlu         3   0     0        3          4        0
+METALURJİ MÜHENDİSLİĞİ TERMODİNAMİĞİ I      MEMM2006           Ders           Zorunlu         3   0     0        3          4        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli         3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli         2   0     0        2          3        0
+ÖLÇME TEKNİĞİ                               MEMM3021           Ders           Seçmeli         2   0     0        2          3        3
+PHASE DIAGRAMS                              MEMM2926           Ders           Zorunlu         3   0     0        3          3        0
+SAYISAL ANALİZ                              MEMM2010           Ders           Seçmeli         2   0     0        2          3        3
+STATICS FOR METALLURGICAL ENGINEERS         MEMM2927           Ders           Zorunlu         2   0     0        2          3        0
+TAŞINIM OLAYLARI I                          MEMM2002           Ders           Zorunlu         2   0     0        2          4        0
+                                                                                                      TOPLAM     36         51
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ           TİP           T   U     L        TK        AKTS     GRUP
+ACADEMIC WRITING AND PRESENTATION
+                                            MEMM2930           Ders           Seçmeli         2   0     0        2          2        4
+TECHNIQUES
+BİLİM TARİHİ                                MEMM2012           Ders           Seçmeli         2   0     0        2          2        4
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]        PFOD0008     Formasyon Dersi      Seçmeli         3   0     0        3          4        0
+
+                                                                                                                      Sayfa 1/3 24.06.2026 20:37:24
+İŞ HUKUKU                                   MEMM2924          Ders        Seçmeli   2   0     0       2          2       4
+İŞ SAĞLIĞI VE GÜVENLİĞİ                     MEMM2904          Ders        Seçmeli   2   0     0       2          2       4
+İŞARET DİLİ                                 ODID0001          Ders        Seçmeli   2   0     0       2          2       0
+KARİYER PLANLAMA                            ODKP0001          Ders        Seçmeli   1   0     0       1          2       0
+MALZEMELERİN ELEKTRONİK ÖZELLİKLERİ         MEMM4039          Ders        Zorunlu   3   0     0       3          4       0
+MANAGEMENT INFORMATION SYSTEMS              MEMM2931          Ders        Seçmeli   2   0     0       2          2       4
+MATERIALS SCIENCE II                        MEMM2928          Ders        Zorunlu   3   0     0       3          5       0
+METALURJİ MÜHENDİSLERİ İÇİN MATEMATİK       MEMM2932          Ders        Zorunlu   2   0     0       2          2       0
+METALURJİ MÜHENDİSLİĞİ TERMODİNAMİĞİ II     MEMM2005          Ders        Zorunlu   3   0     0       3          4       0
+ÖĞRETMENLİK UYGULAMASI [PF]                 PFOD0009    Uygulamalı Ders   Seçmeli   1   8     0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]                PFOD0006    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]               PFOD0007    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+SINIF YÖNETİMİ [PF]                         PFOD0005    Formasyon Dersi   Seçmeli   2   0     0       2          3       0
+STAJ                                        MEMM2934          Staj        Zorunlu   0   0     0       0          5       0
+STRENGTH FOR METALLURGICAL ENGINEERS        MEMM2929          Ders        Zorunlu   2   0     0       2          3       0
+TAŞINIM OLAYLARI II                         MEMM2009          Ders        Zorunlu   2   0     0       2          3       0
+YÖNETİM BİLİŞİM SİSTEMLERİ                  MEMM3063          Ders        Seçmeli   2   0     0       2          2       0
+                                                                                            TOPLAM   46         67
+
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ALUMINIUM FORMING TECHNOLOGIES              MEMM3077          Ders        Seçmeli   2   0     0       2         3        9
+ARKEOMETALURJİ                              MEMM3083          Ders        Seçmeli   2   0     0       2         3        5
+CAM BİLİMİ VE TEKNOLOJİSİ                   MEMM3070          Ders        Seçmeli   2   0     0       2         3        5
+ENDÜSTRİYEL FIRINLAR                        MEMM3022          Ders        Seçmeli   2   0     0       2         3        5
+EXTRACTIVE METALLURGY I                     MEMM3076          Ders        Zorunlu   3   0     0       3         4        0
+KÜTLE VE ENERJİ HESAPLAMALARI               MEMM3062          Ders        Seçmeli   2   0     0       2         3        5
+MALZEMELERİN MEKANİK ÖZELLİKLERİ I          MEMM3017          Ders        Zorunlu   3   0     0       3         5        0
+METALLERİN ISIL İŞLEMLERİ                   MEMM3015          Ders        Seçmeli   2   0     0       2         3        5
+METALLURGICAL ENGINEERING KINETICS          MEMM3078          Ders        Seçmeli   2   0     0       2         3        9
+METALURJİ MÜHENDİSLİĞİ LABORATUARI I        MEMM3018    Uygulamalı Ders   Zorunlu   0   0     3      1.5        5        0
+METALURJİK ATIK VE ÇEVRE                    MEMM3020          Ders        Seçmeli   2   0     0       2         3        5
+SERAMİK MALZEMELER                          MEMM3016          Ders        Zorunlu   3   0     0       3         4        0
+                                                                                            TOPLAM   26,5       42
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİYOMALZEMELER                              MEMM3064         Ders         Seçmeli   2   0     0       2         3         6
+CORROSION AND PROTECTION FROM CORROSION     MEMM3081         Ders         Seçmeli   2   0     0       2         3        10
+ENERGY CONVERSION AND STORAGE
+                                            MEMM4090         Ders         Seçmeli   2   0     0       2         3        10
+APPLICATIONS OF MATERIALS
+IRON-STEEL PRODUCTION                       MEMM3079          Ders        Zorunlu   3   0     0       3         5        0
+KOMPOZİT MALZEMELER                         MEMM3019          Ders        Seçmeli   2   0     0       2         3        6
+MALZEMELERİN MEKANİK ÖZELLİKLERİ II         MEMM3028          Ders        Seçmeli   2   0     0       2         3        6
+METALOGRAFİ                                 MEMM3026          Ders        Zorunlu   2   0     0       2         4        0
+METALURJİ MÜHENDİSLİĞİ LABORATUARI II       MEMM3029    Uygulamalı Ders   Zorunlu   0   0     3      1.5        5        0
+ÖZEL ÇELİKLER                               MEMM4057          Ders        Seçmeli   2   0     0       2         3        6
+POLİMER MALZEMELER                          MEMM3033          Ders        Seçmeli   2   0     0       2         3        6
+REFRAKTER MALZEMELER                        MEMM3032          Ders        Seçmeli   2   0     0       2         3        6
+STATISTICAL PROCESS CONTROL                 MEMM3082          Ders        Zorunlu   2   0     0       2         3        0
+TALAŞLI İMALAT TEKNOLOJİSİ                  MEMM3034          Ders        Seçmeli   2   0     0       2         3        6
+ÜRETİM METALURJİSİ II                       MEMM3075          Ders        Zorunlu   3   0     0       3         4        0
+                                                                                            TOPLAM   29,5       48
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BIOMEDICAL IMPLANT TECHNOLOGY               MEMM4081         Ders         Seçmeli   2   0     0       2         3        16
+BİYOMEDİKAL EKİPMANLAR VE STANDARDİZASYON
+                                            MEMM4092         Ders         Seçmeli   2   0     0       2         3        7
+SÜREÇLERİ
+DEMİR DIŞI METAL ÜRETİMİ I                  MEMM4036          Ders        Seçmeli   2   0     0       2         3         7
+DEMİR VE DEMİRDIŞI METAL ALAŞIMLARI         MEMM4042          Ders        Seçmeli   2   0     0       2         3         7
+KAYNAK METALURJİSİ VE TEKNOLOJİSİ           MEMM4044          Ders        Seçmeli   2   0     0       2         3         7
+MALZEME SEÇİMİ VE TASARIMI                  MEMM4065          Ders        Seçmeli   2   0     0       2         3         7
+METALLERİN YENİDEN KAZANILMASI              MEMM4043          Ders        Seçmeli   2   0     0       2         3         7
+METALURJİ MÜHENDİSLİĞİ LABORATUARI III      MEMM4039    Uygulamalı Ders   Zorunlu   0   0     3      1.5        5         0
+POWDER METALLURGY                           MEMM4082          Ders        Seçmeli   2   0     0       2         3        16
+PRINCIPLES OF CASTING                       MEMM4080          Ders        Zorunlu   3   0     0       3         5         0
+PROJE TASARIMI                              MEMM4088    Uygulamalı Ders   Zorunlu   0   4     0       2         5         0
+TAHRİBATSIZ MUAYENE YÖNTEMLERİ              MEMM4046          Ders        Seçmeli   2   0     0       2         3         7
+ÜRETİM TASARIMI VE MALİYET HESAPLAMALARI    MEMM4037          Ders        Seçmeli   2   0     0       2         3         7
+                                                                                            TOPLAM   26,5       45
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ADLİ METALURJİ                              MEMM4069          Ders        Seçmeli   3   0     0       3         5        13
+BİTİRME PROJESİ                             MEMM4089    Uygulamalı Ders   Zorunlu   0   4     0       2         3         0
+
+
+                                                                                                          Sayfa 2/3 24.06.2026 20:37:24
+BİYONANOTEKNOLOJİK SİSTEMLER                MEMM4093           Ders        Seçmeli   3       0          0     3         5           13
+DEMİRDIŞI METAL ÜRETİMİ II                  MEMM4055           Ders        Seçmeli   2       0          0     2         3            8
+DÖKÜM TEKNOLOJİLERİ                         MEMM4054           Ders        Seçmeli   2       0          0     2         3            8
+FONKSİYONEL SERAMİKLER                      MEMM4067           Ders        Seçmeli   2       0          0     2         3            8
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0     1         2            0
+MALZEME KARAKTERİZASYONU                    MEMM4086           Ders        Zorunlu   3       0          0     3         3            0
+MALZEMELERİN YÜZEY İŞLEMLERİ                MEMM4049           Ders        Seçmeli   2       0          0     2         3            8
+MATERIALS CHARACTERIZATION                  MEMM4083           Ders        Zorunlu   3       0          0     3         3            0
+METALİK MALZEMELERİN MEKANİK ŞEKİL.         MEMM4058           Ders        Zorunlu   3       0          0     3         3            0
+METALURJİ MÜHENDİSLİĞİ LABORATUARI IV       MEMM4052     Uygulamalı Ders   Zorunlu   0       0          3    1.5        5            0
+MÜHENDİSLİK PLASTİKLERİ                     MEMM4091           Ders        Zorunlu   2       0          0     2         3            0
+PRODUCTION OF FERROALLOYS                   MEMM4084           Ders        Seçmeli   2       0          0     2         3           11
+PRODUCTION PROCESSES AND CHARACTERISTICS
+                                            MEMM4085           Ders        Seçmeli   2       0          0     2         3           11
+OF NANOSTRUCTURED MATERIAL
+TOPLAM KALİTE YÖNETİMİ                      MEMM4051           Ders        Seçmeli   3       0          0     3         5           13
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0     3         5           13
+                                                                                                  TOPLAM    39,5        60
+
+                                                                                         GENEL TOPLAM       252,5       381
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 2
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 3
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 4
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 44
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                                             İMZA
+
+
+
+
+                                                                                                                  Sayfa 3/3 24.06.2026 20:37:24
+

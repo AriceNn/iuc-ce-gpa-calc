@@ -1,0 +1,233 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                            MÜHENDİSLİK FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                                  Tarih :         24.06.2026
+Diploma Program Adı       : KİMYA MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+HAZIRLIK SINIFI (İNGİLİZCE)                 PREP0004      Hazirlik Dersi      Zorunlu    0   0     0        0          0        0
+                                                                                                 TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+CALCULUS I                                  KIMU1084     Uygulamalı Ders      Zorunlu    2   1     0       2.5         6        0
+FİZİK I                                     KIMU1900     Uygulamalı Ders      Zorunlu    3   0     2        4          6        0
+GENEL VE ANORGANİK KİMYA                    KIMU1082           Ders           Zorunlu    3   0     0        3          4        0
+GENEL VE ANORGANİK KİMYA LABORATUVARI       KIMU1083     Uygulamalı Ders      Zorunlu    0   0     2        1          2        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders        Seçmeli    1   0     0        0          1        1
+KİMYA MÜHENDİSLİĞİNE GİRİŞ                  KIMU1006           Ders           Zorunlu    2   0     0        2          2        0
+TECHNICAL ENGLISH I                         KIMU1003           Ders           Zorunlu    3   0     0        3          5        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         YUTD0001        Ortak Ders        Seçmeli    2   0     0        2          2        0
+                                                                                                 TOPLAM    23,5        34
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+CALCULUS II                                 KIMU1087     Uygulamalı Ders      Zorunlu    2   1     0       2.5         6        0
+FİZİK II                                    KIMU1901     Uygulamalı Ders      Zorunlu    3   0     2        4          6        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders        Seçmeli    1   0     0        0          1        2
+KİMYA MÜHENDİSLİĞİNDE BİLGİSAYAR
+                                            KIMU1086     Uygulamalı Ders      Zorunlu    1   0     2        2          4        0
+PROGRAMLAMA
+KİMYA MÜHENDİSLİĞİNDE TEKNİK RESİM          KIMU1085     Uygulamalı Ders      Zorunlu    1   2     0        2          4        0
+TECHNICAL ENGLISH II                        KIMU1008           Ders           Zorunlu    3   0     0        3          5        0
+TÜRK DİLİ II                                ODTD0002        Ortak Ders        Zorunlu    2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            YUAI0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        YUTD0002        Ortak Ders        Seçmeli    2   0     0        2          2        0
+                                                                                                 TOPLAM    21,5        34
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+CALCULUS III                                KIMU2090     Uygulamalı Ders      Zorunlu    2   1     0       2.5         6        0
+ÇEVRE TEKNOLOJİSİ                           KIMU2017           Ders           Seçmeli    2   0     0        2          3        3
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+ENERJİ TEKNOLOJİLERİ                        KIMU2025           Ders           Seçmeli    2   0     0        2          3        3
+FİZİKOKİMYA                                 KIMU2088           Ders           Zorunlu    3   0     0        3          4        0
+FİZİKOKİMYA LABORATUVARI                    KIMU2089     Uygulamalı Ders      Zorunlu    0   0     2        1          2        0
+İŞLETME YÖNETİMİ                            KIMU2093           Ders           Seçmeli    2   0     0        2          3        4
+NUMERICAL ANALYSIS                          KIMU2115     Uygulamalı Ders      Zorunlu    2   1     0       2.5         5        0
+ORGANİK KİMYA I                             KIMU2011           Ders           Zorunlu    3   0     0        3          4        0
+ORGANİK KİMYA LABORATUVARI I                KIMU3028     Uygulamalı Ders      Zorunlu    0   0     2        1          3        0
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi      Seçmeli    3   0     0        3          4        0
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi      Seçmeli    2   0     0        2          3        0
+YEŞİL KİMYA                                 KIMU2094           Ders           Seçmeli    2   0     0        2          3        4
+                                                                                                 TOPLAM     32         51
+
+4. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ              TİP   T   U     L        TK        AKTS     GRUP
+ANALİTİK KİMYA                              KIMU2014     Uygulamalı Ders      Zorunlu    2   1     0       2.5         4        0
+ANALİTİK KİMYA LABORATUVARI                 KIMU2015     Uygulamalı Ders      Zorunlu    0   0     2        1          3        0
+
+                                                                                                                 Sayfa 1/3 24.06.2026 20:36:23
+BİLİM VE KİMYA TARİHİ                     KIMU2096          Ders        Seçmeli   2   0     0       2          3       5
+CHEMICAL PROCESS CALCULATIONS             KIMU3032          Ders        Zorunlu   3   0     0       3          3       0
+DIFFERENTIAL EQUATIONS                    KIMU2013          Ders        Zorunlu   3   0     0       3          4       0
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]      PFOD0008    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+İŞ SAĞLIĞI VE GÜVENLİĞİ                   KIMU2904          Ders        Seçmeli   2   0     0       2          2       6
+İŞARET DİLİ                               ODID0001          Ders        Seçmeli   2   0     0       2          2       0
+KARİYER PLANLAMA                          ODKP0001          Ders        Seçmeli   1   0     0       1          2       0
+MESLEKİ ETİK                              KIMU2119          Ders        Seçmeli   2   0     0       2          3       5
+MÜHENDİSLİK EKONOMİSİ                     KIMU2095          Ders        Seçmeli   2   0     0       2          3       5
+ORGANİK KİMYA II                          KIMU2019          Ders        Zorunlu   2   0     0       2          3       0
+ORGANİK KİMYA LABORATUVARI II             KIMU3038    Uygulamalı Ders   Zorunlu   0   0     2       1          3       0
+ÖĞRETMENLİK UYGULAMASI [PF]               PFOD0009    Uygulamalı Ders   Seçmeli   1   8     0       5         10       0
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]              PFOD0006    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+REHBERLİK VE ÖZEL EĞİTİM [PF]             PFOD0007    Formasyon Dersi   Seçmeli   3   0     0       3          4       0
+SINIF YÖNETİMİ [PF]                       PFOD0005    Formasyon Dersi   Seçmeli   2   0     0       2          3       0
+STAJ                                      KIMU2907          Staj        Zorunlu   0   0     0       0          5       0
+                                                                                          TOPLAM   39,5       65
+
+5. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BESİN KİMYASI I                           KIMU3033    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        8
+BİOKİMYA                                  KIMU3034    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        7
+BOYA VE BİLEŞENLERİ (5B1)                 KIMU3098    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        8
+EXPERIMENTAL DESIGN                       KIMU3120    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        9
+FLUID MECHANICS                           KIMU3097    Uygulamalı Ders   Zorunlu   2   1     0      2.5        5        0
+ISI TRANSFERİ                             KIMU3031    Uygulamalı Ders   Zorunlu   2   1     0      2.5        4        0
+İLAÇ KİMYASINA GİRİŞ                      KIMU3121    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        8
+KİMYA MÜHENDİSLİĞİ TERMODİNAMİĞİ I        KIMU3029          Ders        Zorunlu   2   1     0      2.5        4        0
+MATHEMATICAL MODELLING IN CHEMICAL ENG.   KIMU3040    Uygulamalı Ders   Zorunlu   2   1     0      2.5        5        0
+NANOTECHNOLOGY AND NANOMATERIALS          KIMU3099    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        9
+POLİMER FİZİĞİ                            KIMU3035    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        7
+SERAMİK MALZEMELER                        KIMU1040    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        8
+SURFACE CHEMISTRY                         KIMU3100    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        9
+TEKSTİL KİMYASI                           KIMU3036    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        7
+                                                                                          TOPLAM   35         58
+
+6. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANORGANİK TEKNOLOJİLER                    KIMU4049          Ders        Zorunlu   3   0     0       3         3         0
+BESİN KİMYASI II                          KIMU3044    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        11
+BOYA ÜRETİMİ                              KIMU3101    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        11
+ELECTROCHEMİSTRY                          KIMU3028    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        12
+ENDÜSTRİYEL MİKROBİYOLOJİ                 KIMU3045    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        10
+İLAÇ ÜRETİM TEKNOLOJİLERİ                 KIMU3122    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        11
+KİMYA MÜHENDİSLİĞİ TERMODİNAMİĞİ II       KIMU3042    Uygulamalı Ders   Zorunlu   2   1     0      2.5        4         0
+KİMYASAL REAKSİYON MÜHENDİSLİĞİ           KIMU3027    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3         0
+KOMPOZİT MALZEMELER                       KIMU3102    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        11
+KÜTLE TRANSFERİ                           KIMU3039          Ders        Zorunlu   2   1     0      2.5        4         0
+MATERIALS SCIENCE                         KIMU3041    Uygulamalı Ders   Zorunlu   3   0     0       3         4         0
+POLİMER KİMYASI                           KIMU3046    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        10
+TEKSTİL HAZIRLAMA TEKNOLOJİLERİ           KIMU3047    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        10
+TRANSPORT PHENOMENA                       KIMU3103    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        12
+                                                                                          TOPLAM   36         54
+
+7. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BESİN TEKNOLOJİSİ                         KIMU4054    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        14
+BİOREAKTÖR TASARIMI                       KIMU4055    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        13
+BOYA TEST YÖNTEMLERİ                      KIMU4106    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        14
+FACTORY ORGANIZATION                      KIMU4109    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        15
+INSTRUMENTAL ANALYSİS                     KIMU4108    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        15
+İLAÇ ÜRETİMİNDE KALİTE YÖNETİMİ           KIMU4117    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        14
+KİMYA MÜHENDİSLİĞİ LABORATUVARI I         KIMU4105    Uygulamalı Ders   Zorunlu   0   0     5      2.5        3         0
+KİMYA MÜHENDİSLİĞİ TASARIMI               KIMU4115     Dönem Projesi    Zorunlu   0   4     0       2         4         0
+METAL MALZEMELER VE KOROZYON              KIMU4107    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        14
+ORGANİK TEKNOLOJİLER                      KIMU4059    Uygulamalı Ders   Zorunlu   2   1     0      2.5        3         0
+POLİMER ÜRETİM TEKNOLOJİLERİ              KIMU4056    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        13
+REACTOR DESİGN                            KIMU4053          Ders        Zorunlu   3   0     0       3         5         0
+TEKSTİL BOYAMA TEKNOLOJİSİ                KIMU4057    Uygulamalı Ders   Seçmeli   2   0     1      2.5        4        13
+TEMEL İŞLEMLER I                          KIMU4048          Ders        Zorunlu   3   0     0       3         3         0
+                                                                                          TOPLAM   35,5       54
+
+8. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BİTİRME PROJESİ                           KIMU4061    Uygulamalı Ders   Zorunlu   0   4     0       2         2         0
+FUNDAMENTALS OF BİOTECHNOLOGY             KIMU4112    Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        16
+
+                                                                                                        Sayfa 2/3 24.06.2026 20:36:23
+İYON DEĞİŞTİRME VE EKSTRAKSİYON             KIMU4114     Uygulamalı Ders   Seçmeli   2       2          0    3         5           18
+KARMAŞIK MÜHENDİSLİK TASARIMI               MUHORT01     Uygulamalı Ders   Zorunlu   0       2          0    1         2            0
+KİMYA MÜHENDİSLİĞİ LABORATUVARI II          KIMU4110     Uygulamalı Ders   Zorunlu   0       0          5   2.5        3            0
+PROCESS DESIGN                              KIMU4051           Ders        Zorunlu   3       0          0    3         5            0
+PROCESS SAFETY                              KIMU4111     Uygulamalı Ders   Seçmeli   2       1          0   2.5        4           16
+PROSES KONTROL                              KIMU4109     Uygulamalı Ders   Zorunlu   2       1          0   2.5        4            0
+SU ARITMA TEKNOLOJİLERİ                     KIMU4064     Uygulamalı Ders   Seçmeli   2       0          2    3         5           18
+TEMEL İŞLEMLER II                           KIMU4058           Ders        Zorunlu   3       0          0    3         3            0
+TEMEL PROSESLER                             KIMU3037           Ders        Seçmeli   2       0          0    2         2           17
+UYGULAMALI GİRİŞİMCİLİK                     MUHG0001     Uygulamalı Ders   Seçmeli   2       2          0    3         5           18
+YAKIT HÜCRELERİ TEORİSİ VE UYGULAMALARI     KIMU4113           Ders        Seçmeli   2       0          0    2         2           17
+                                                                                                  TOPLAM    32         46
+
+                                                                                         GENEL TOPLAM       255        396
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       17. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       18. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+1       1       Dönemsel Seçmeli Ders Sayısı: 10
+1       1       Dönemsel Maksimum AKTS: 30
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dönemsel Seçmeli Ders Sayısı: 10
+1       2       Dönemsel Maksimum AKTS: 30
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dönemsel Seçmeli Ders Sayısı: 10
+2       3       Dönemsel Maksimum AKTS: 30
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dönemsel Seçmeli Ders Sayısı: 10
+2       4       Dönemsel Maksimum AKTS: 30
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 10
+3       5       Dönemsel Maksimum AKTS: 30
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dönemsel Seçmeli Ders Sayısı: 10
+3       6       Dönemsel Maksimum AKTS: 30
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dönemsel Seçmeli Ders Sayısı: 10
+4       7       Dönemsel Maksimum AKTS: 44
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dönemsel Seçmeli Ders Sayısı: 10
+4       8       Mezuniyet için Minumum AKTS: 240
+4       8       Dönemsel Maksimum AKTS: 44
+4       8       Yatay Geçiş Dönemsel Maksimum AKTS: 44
+4       8       Dikey Geçiş Dönemsel Maksimum AKTS: 44
+
+
+
+                                                                                                                            İMZA
+
+
+
+
+                                                                                                                 Sayfa 3/3 24.06.2026 20:36:23
+

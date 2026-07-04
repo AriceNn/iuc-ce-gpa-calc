@@ -1,0 +1,1251 @@
+{
+  "meta": {
+    "sayi": "302.10.00",
+    "tarih": "24.06.2026",
+    "diploma_program_adi": "JEOFİZİK MÜHENDİSLİĞİ, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)",
+    "akademik_yil": "2025 - 2026",
+    "fakulte": "MÜHENDİSLİK FAKÜLTESİ",
+    "kaynak_dosya": "rapor_2462026 (13).pdf"
+  },
+  "yariyillar": [
+    {
+      "yariyil_no": 0,
+      "dersler": [
+        {
+          "ders_adi": "HAZIRLIK SINIFI (İNGİLİZCE)",
+          "ders_kodu": "PREP0004",
+          "ders_turu": "Hazirlik Dersi",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 0,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 0,
+        "AKTS": 0
+      }
+    },
+    {
+      "yariyil_no": 1,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "ODAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BEDEN EĞİTİMİ I",
+          "ders_kodu": "ODBE0001",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 1
+        },
+        {
+          "ders_adi": "FİZİK I",
+          "ders_kodu": "JFMU1900",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL CHEMISTRY",
+          "ders_kodu": "JFMU1923",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR I",
+          "ders_kodu": "ODGS0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 1
+        },
+        {
+          "ders_adi": "JEOFİZİK MÜHENDİSLİĞİNE GİRİŞ",
+          "ders_kodu": "JFMU1925",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MATHEMATICS I",
+          "ders_kodu": "JFMU1931",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH I",
+          "ders_kodu": "JFMU1924",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ I",
+          "ders_kodu": "ODTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+          "ders_kodu": "YUAI0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I",
+          "ders_kodu": "YUTD0001",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 25,
+        "AKTS": 35
+      }
+    },
+    {
+      "yariyil_no": 2,
+      "dersler": [
+        {
+          "ders_adi": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "ODAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BEDEN EĞİTİMİ II",
+          "ders_kodu": "ODBE0002",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 2
+        },
+        {
+          "ders_adi": "BİLGİSAYAR TEMELLERİ VE PROGRAMLAMAYA GİRİŞ",
+          "ders_kodu": "JFMU1929",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "FİZİK II",
+          "ders_kodu": "JFMU1901",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 0,
+          "L": 2,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GENERAL GEOLOGY",
+          "ders_kodu": "JFMU1927",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GÜZEL SANATLAR II",
+          "ders_kodu": "ODGS0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 1,
+          "GRUP": 2
+        },
+        {
+          "ders_adi": "MATHEMATICS II",
+          "ders_kodu": "JFMU1926",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 4,
+          "U": 2,
+          "L": 0,
+          "TK": 5,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TECHNICAL ENGLISH II",
+          "ders_kodu": "JFMU1930",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "TÜRK DİLİ II",
+          "ders_kodu": "ODTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+          "ders_kodu": "YUAI0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II",
+          "ders_kodu": "YUTD0002",
+          "ders_turu": "Ortak Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 26,
+        "AKTS": 35
+      }
+    },
+    {
+      "yariyil_no": 3,
+      "dersler": [
+        {
+          "ders_adi": "DESIGN IN EARTH SCIENCE",
+          "ders_kodu": "JFMU2927",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ENGINEERING MATHEMATICS",
+          "ders_kodu": "JFMU2925",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOFİZİKTE POTANSİYEL TEORİ                JFMU2924İNG.   Uygulamalı Ders     Zorunlu   2   1     0       2.5         4        0 JEOFİZİKTE VERİ İŞLEM",
+          "ders_kodu": "JFMU2926",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MİNEROLOJİ VE PETROGRAFİ",
+          "ders_kodu": "JFMU2929",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "STATISTICS AND PROBABILITY",
+          "ders_kodu": "JFMU2928",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YERBİLİMLERİNDE FORTRAN UYGULAMA",
+          "ders_kodu": "JFMU2931",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 3
+        },
+        {
+          "ders_adi": "YERBİLİMLERİNDE MATLAB",
+          "ders_kodu": "JFMU2930",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 2,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 3
+        }
+      ],
+      "toplam": {
+        "TK": 21.5,
+        "AKTS": 35
+      }
+    },
+    {
+      "yariyil_no": 4,
+      "dersler": [
+        {
+          "ders_adi": "AFET KÜLTÜRÜ",
+          "ders_kodu": "JFMU2941",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "AFET YÖNETİMİ",
+          "ders_kodu": "JFMU2950",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "BİLİM FELSEFESİ VE TARİHİ",
+          "ders_kodu": "JFMU2939",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "BİLİMSEL YAZIM KURALLARI VE ETİK",
+          "ders_kodu": "JFMU2937",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DIFFERANTIAL EQUATIONS",
+          "ders_kodu": "JFMU2935",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ELASTİK DALGA YAYINIMI",
+          "ders_kodu": "JFMU2933",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEODİNAMİK",
+          "ders_kodu": "JFMU2944",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "JEOFİZİK VE TARİHSEL GELİŞİMİ",
+          "ders_kodu": "JFMU2940",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "JEOFİZİKTE ELEKTROMANYETİK ALAN",
+          "ders_kodu": "JFMU2934",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KARİYER PLANLAMA",
+          "ders_kodu": "ODKP0001",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 1,
+          "U": 0,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÖLÇME BİLGİSİ",
+          "ders_kodu": "JFMU2938",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "PALEOİKLİM VE ATMOSFER FİZİĞİ",
+          "ders_kodu": "JFMU2949",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 5
+        },
+        {
+          "ders_adi": "ŞEHİR VE KÜLTÜR-İSTANBUL",
+          "ders_kodu": "JFMU2942",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 4
+        },
+        {
+          "ders_adi": "YAPISAL JEOLOJİ",
+          "ders_kodu": "JFMU2936",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YERMAĞNETİZMASI",
+          "ders_kodu": "JFMU2943",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 5
+        }
+      ],
+      "toplam": {
+        "TK": 33,
+        "AKTS": 48
+      }
+    },
+    {
+      "yariyil_no": 5,
+      "dersler": [
+        {
+          "ders_adi": "ELEKTRİK PROSPEKSİYON                    JFMU3941-ING   Uygulamalı Ders   Zorunlu   3   2     0       4         6        0 ENGİNEERİNG GEOLOGY",
+          "ders_kodu": "JFMU3926",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "GRAVİMETRİ",
+          "ders_kodu": "JFMU3928",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "GRAVİTE PROSPEKSİYON",
+          "ders_kodu": "JFMU3925",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 6,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOTERMİK",
+          "ders_kodu": "JFMU3932",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "PALEOMANYETİZMA",
+          "ders_kodu": "JFMU3943",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "RADYOAKTİF YÖNTEMLER",
+          "ders_kodu": "JFMU3927",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 6
+        },
+        {
+          "ders_adi": "SİSMOLOJİ                               JFMU3942-İNG.         Ders        Zorunlu   3   0     0       3         5        0 SONDAJ TEKNİĞİ",
+          "ders_kodu": "JFMU3931",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "STRATİGRAFİ İLKELERİ",
+          "ders_kodu": "JFMU3930",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 7
+        },
+        {
+          "ders_adi": "TÜRKİYE JEOLOJİSİ",
+          "ders_kodu": "JFMU3929",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 7
+        }
+      ],
+      "toplam": {
+        "TK": 31,
+        "AKTS": 50
+      }
+    },
+    {
+      "yariyil_no": 6,
+      "dersler": [
+        {
+          "ders_adi": "APPLIED SEISMOLOGY",
+          "ders_kodu": "JFMU3940",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 1,
+          "U": 2,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÇEVRE MANYETİZMASI",
+          "ders_kodu": "JFMU3939",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "ELEKTROMANYETİK PROSPEKSİYON",
+          "ders_kodu": "JFMU3945",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "İŞ HUKUKU",
+          "ders_kodu": "JFMU3935",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "İŞ SAĞLIĞI VE GÜVENLİĞİ",
+          "ders_kodu": "JFMU3904",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "KAMP STAJI",
+          "ders_kodu": "JFMU2946",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "KURUM STAJI",
+          "ders_kodu": "JFMU3947",
+          "ders_turu": "Staj",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 0,
+          "L": 0,
+          "TK": 0,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MANYETİK PROSPEKSİYON",
+          "ders_kodu": "JFMU3944",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 3,
+          "U": 2,
+          "L": 0,
+          "TK": 4,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MÜHENDİSLİK EKONOMİSİ",
+          "ders_kodu": "JFMU3937",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 2,
+          "GRUP": 8
+        },
+        {
+          "ders_adi": "SAYISAL ANALİZ",
+          "ders_kodu": "JFMU3946",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 4,
+          "GRUP": 9
+        },
+        {
+          "ders_adi": "SİSMİK PROSPEKSİYON                      JFMU3949İNG    Uygulamalı Ders   Zorunlu   3   2     0       4         5        0 SİSMİK PROSPEKSİYON                     JFMU3016TÜRK.   Uygulamalı Ders   Zorunlu   2   2     0       3         6        0 ZEMİN MEKANİĞİ",
+          "ders_kodu": "JFMU3934",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 3,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 31.5,
+        "AKTS": 44
+      }
+    },
+    {
+      "yariyil_no": 7,
+      "dersler": [
+        {
+          "ders_adi": "ACADEMIC READING",
+          "ders_kodu": "JFMU4059",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 11
+        },
+        {
+          "ders_adi": "ARTIFICIAL INTELLIGENCE IN GEOPHYSICS",
+          "ders_kodu": "JFMU4071",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 11
+        },
+        {
+          "ders_adi": "BİTİRME PROJESİ I",
+          "ders_kodu": "JFMU4051",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 7,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "DENİZ JEOFİZİĞİ                             100         Uygulamalı Ders   Seçmeli   2   1     0      2.5        4        10 DENİZ JEOFİZİĞİNE GİRİŞ",
+          "ders_kodu": "JFMU3042",
+          "ders_turu": "Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "JEOFİZİK SEMİNERİ",
+          "ders_kodu": "JFMU4050",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 3,
+          "L": 0,
+          "TK": 1.5,
+          "AKTS": 3,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "JEOFİZİKTE MODELLEME",
+          "ders_kodu": "JFMU4934",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "JEOTERMAL ARAMA JEOFİZİĞİ",
+          "ders_kodu": "JFMU4058",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "MADEN JEOLOJİSİ VE JEOFİZİĞİ",
+          "ders_kodu": "JFMU4054",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "MICROZONATION",
+          "ders_kodu": "JFMU4060",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 11
+        },
+        {
+          "ders_adi": "SİSMİK VERİ İŞLEM",
+          "ders_kodu": "JFMU4057",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "SİSMOTEKTONİK",
+          "ders_kodu": "JFMU4053",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "UZAKTAN ALGILAMA VE CBS",
+          "ders_kodu": "JFMU4052",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        },
+        {
+          "ders_adi": "WELL LOGGING",
+          "ders_kodu": "JFMU4049",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "YERALTI SUYU ARAMA JEOFİZİĞİ",
+          "ders_kodu": "JFMU4055",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 10
+        }
+      ],
+      "toplam": {
+        "TK": 36,
+        "AKTS": 62
+      }
+    },
+    {
+      "yariyil_no": 8,
+      "dersler": [
+        {
+          "ders_adi": "ACADEMIC WRITING",
+          "ders_kodu": "JFMU4068",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 14
+        },
+        {
+          "ders_adi": "BİTİRME PROJESİ II",
+          "ders_kodu": "JFMU4048",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 4,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 5,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "ÇEVRE VE MÜHENDİSLİK JEOFİZİĞİ",
+          "ders_kodu": "JFMU9090",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 13
+        },
+        {
+          "ders_adi": "GEOPHYSICAL IMAGING IN ARCHEOLOGY",
+          "ders_kodu": "JFMU4070",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 14
+        },
+        {
+          "ders_adi": "GEORADAR",
+          "ders_kodu": "JFMU4069",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 4,
+          "GRUP": 14
+        },
+        {
+          "ders_adi": "HİDRAKARBON ARAMA JEOFİZİĞİ",
+          "ders_kodu": "JFMU4065",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 5,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "HİDROGRAFİ VE OŞİNOGRAFİ",
+          "ders_kodu": "JFMU4063",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 5,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "KARMAŞIK MÜHENDİSLİK TASARIMI",
+          "ders_kodu": "MUHORT01",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Zorunlu",
+          "T": 0,
+          "U": 2,
+          "L": 0,
+          "TK": 1,
+          "AKTS": 2,
+          "GRUP": 0
+        },
+        {
+          "ders_adi": "MÜHENDİSLİK SİSMOLOJİSİ",
+          "ders_kodu": "JFMU1931",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 13
+        },
+        {
+          "ders_adi": "SİSMİK STRATİGRAFİ",
+          "ders_kodu": "JFMU4064",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 5,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "UYGULAMALI GİRİŞİMCİLİK",
+          "ders_kodu": "JFMU4067",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 2,
+          "L": 0,
+          "TK": 3,
+          "AKTS": 6,
+          "GRUP": 13
+        },
+        {
+          "ders_adi": "YAPILARDA JEOFİZİK UYGULAMALAR",
+          "ders_kodu": "JFMU4066",
+          "ders_turu": "Uygulamalı Ders",
+          "tip": "Seçmeli",
+          "T": 2,
+          "U": 1,
+          "L": 0,
+          "TK": 2.5,
+          "AKTS": 5,
+          "GRUP": 12
+        },
+        {
+          "ders_adi": "YERFİZİĞİ",
+          "ders_kodu": "JFMU4062",
+          "ders_turu": "Ders",
+          "tip": "Zorunlu",
+          "T": 2,
+          "U": 0,
+          "L": 0,
+          "TK": 2,
+          "AKTS": 4,
+          "GRUP": 0
+        }
+      ],
+      "toplam": {
+        "TK": 31.5,
+        "AKTS": 61
+      }
+    }
+  ],
+  "genel_toplam": {
+    "TK": 235.5,
+    "AKTS": 370
+  },
+  "mufredat_kurallari": [
+    "-      1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1",
+    "-      14. Grup İçerisinden Alınması Gereken Ders Sayısı: 2",
+    "-      10. Grup İçerisinden Alınması Gereken Ders Sayısı: 3",
+    "1      1      Dönemsel Seçmeli Ders Sayısı: 10",
+    "1      1      Dönemsel Maksimum AKTS: 30",
+    "1      1      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1      1      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "1      2      Dönemsel Seçmeli Ders Sayısı: 10",
+    "1      2      Dönemsel Maksimum AKTS: 30",
+    "1      2      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "1      2      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2      3      Dönemsel Seçmeli Ders Sayısı: 10",
+    "2      3      Dönemsel Maksimum AKTS: 30",
+    "2      3      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2      3      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2      4      Dönemsel Seçmeli Ders Sayısı: 10",
+    "2      4      Dönemsel Maksimum AKTS: 30",
+    "2      4      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "2      4      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "2      4      Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120",
+    "3      5      Dönemsel Seçmeli Ders Sayısı: 10",
+    "3      5      Dönemsel Maksimum AKTS: 30",
+    "3      5      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3      5      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "3      6      Dönemsel Seçmeli Ders Sayısı: 10",
+    "3      6      Dönemsel Maksimum AKTS: 30",
+    "3      6      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "3      6      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4      7      Dönemsel Seçmeli Ders Sayısı: 10",
+    "4      7      Dönemsel Maksimum AKTS: 44",
+    "4      7      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4      7      Dikey Geçiş Dönemsel Maksimum AKTS: 44",
+    "4      8      Dönemsel Seçmeli Ders Sayısı: 10",
+    "4      8      Mezuniyet için Minumum AKTS: 240",
+    "4      8      Dönemsel Maksimum AKTS: 44",
+    "4      8      Yatay Geçiş Dönemsel Maksimum AKTS: 44",
+    "4      8      Dikey Geçiş Dönemsel Maksimum AKTS: 44"
+  ]
+}

@@ -1,0 +1,221 @@
+                                                      T.C.
+                                             İSTANBUL ÜNİVERSİTESİ-
+                                                   CERRAHPAŞA
+                                            DİŞ HEKİMLİĞİ FAKÜLTESİ
+
+                                                    MÜFREDAT DERS LİSTESİ
+Sayı                        : 302.10.00                                                                   Tarih :         24.06.2026
+Diploma Program Adı         : DİŞ HEKİMLİĞİ (İNGİLİZCE), LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl                : 2025 - 2026
+
+
+
+0. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ           TİP       T   U     L        TK        AKTS     GRUP
+ENGLISH PREPARATORY PROGRAM                    DNT1000      Hazirlik Dersi      Zorunlu     0   0     0        0          0        0
+                                                                                                    TOPLAM     0          0
+
+1. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ           TİP       T   U     L        TK        AKTS     GRUP
+ATATURK’S PRINCIPLES AND HISTORY OF
+                                              ODATAI01        Ortak Ders        Zorunlu     2   0     0        2          2        0
+TURKISH REVOLUTION FOR FOREIGN STUDENTS I
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                              ODAI0001        Ortak Ders        Zorunlu     2   0     0        2          2        0
+TURKISH REVOLUTION I
+BASIC INFORMATION TECHNOLOGIES                 DNT1024           Ders           Seçmeli     2   0     0        2           2       0
+BEHAVIORAL SCIENCES                            DNT1023           Ders           Seçmeli     2   0     0        2           2       0
+BIOPHYSICS                                     DNT1003           Ders           Zorunlu     2   0     2        3           6       0
+DENTAL ANATOMY AND MORPHOLOGY                  DNT1001           Ders           Zorunlu     2   0    14        9          14       0
+EPIDEMIOLOGY                                   DNT1007           Ders           Zorunlu     1   0     0        1           2       0
+FINE ARTS I                                   ODGS0001        Ortak Ders        Seçmeli     1   0     0        1           1       0
+MEDICAL BIOLOGY                                DNT1005           Ders           Zorunlu     2   0     1       2.5          4       0
+PROGRAMMING AND CODING IN DENTISTRY            DNT1021           Ders           Seçmeli     1   0     0        1           1       0
+TURKISH LANGUAGE FOR FOREIGN STUDENTS I        ODTDI01        Ortak Ders        Zorunlu     2   0     0        2           2       0
+TURKISH LANGUAGE I                            ODTD0001        Ortak Ders        Zorunlu     2   0     0        2           2       0
+                                                                                                    TOPLAM    29,5        40
+
+2. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ           TİP       T   U     L        TK        AKTS     GRUP
+ANATOMY I                                      DNT1002           Ders           Zorunlu     2   0     2        3          6        0
+ARTIFICIAL INTELLIGENCE IN DENTISTRY           DNT1025           Ders           Seçmeli     2   0     0        2          2        1
+ATATURK’S PRINCIPLES AND HISTORY OF
+TURKISH REVOLUTION FOR FOREIGN STUDENTS       ODATAII2        Ortak Ders        Zorunlu     2   0     0        2          2        0
+II
+ATATURK'S PRINCIPLES AND HISTORY OF
+                                              ODAI0002        Ortak Ders        Zorunlu     2   0     0        2          2        0
+TURKISH REVOLUTION II
+BIOSTATISTICS                                  DNT1008           Ders           Zorunlu     2   0     2        3          3        0
+CAREER PLANNING                               ODKP0001           Ders           Seçmeli     1   0     0        1          2        0
+COMMUNICATION SKILLS                          ODCOS001        Ortak Ders        Seçmeli     2   0     0        2          2        1
+FINE ARTS II                                  ODGS0002        Ortak Ders        Seçmeli     1   0     0        1          1        0
+HISTORY OF DENTISTRY                           DNT1022           Ders           Seçmeli     1   0     0        1          2        0
+MEDICAL GENETICS                               DNT1006           Ders           Zorunlu     2   0     1       2.5         4        0
+TURKISH LANGUAGE FOR FOREIGN STUDENTS II      ODTDII02        Ortak Ders        Zorunlu     2   0     0        2          2        0
+TURKISH LANGUAGE II                           ODTD0002        Ortak Ders        Zorunlu     2   0     0        2          2        0
+                                                                                                    TOPLAM    23,5        30
+
+3. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ           TİP       T   U     L        TK        AKTS     GRUP
+ANATOMY II                                     DNT2005           Ders           Zorunlu     4   0     4         6          6       0
+BIOCHEMISTRY                                   DNT2004           Ders           Zorunlu     2   0     2         3          4       0
+ENDODONTICS II                                 DNT2009           Ders           Zorunlu     2   0     6         5          6       0
+HISTOLOGY-EMBRIOLOGY                           DNT2001           Ders           Zorunlu     3   0     3       4.5          6       0
+PROSTHODONTICS II                              DNT2007           Ders           Zorunlu     4   0    14        11         13       0
+RESTORATIVE DENTISTRY II                       DNT2008           Ders           Zorunlu     4   0     8         8         10       0
+                                                                                                    TOPLAM    37,5        45
+
+4. YARIYIL DERSLERİ
+DERS ADI                                      DERS KODU       DERS TÜRÜ           TİP       T   U     L        TK        AKTS     GRUP
+DENTAL MATERIALS                               DNT2023           Ders           Seçmeli     2   0     0        2          3        0
+MICROBIOLOGY-PARASITOLOGY                      DNT2003           Ders           Zorunlu     4   0     2        5          6        0
+PHYSIOLOGY                                     DNT2002           Ders           Zorunlu     4   0     4        6          6        0
+                                                                                                    TOPLAM     13         15
+
+
+                                                                                                                    Sayfa 1/3 24.06.2026 20:33:26
+5. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+DENTAL ANESTHESIA                           DNT3021           Ders        Seçmeli   2   0     0       2         2        0
+ENDODONTICS III                             DNT3012     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+ORAL AND MAXILLOFACIAL RADIOLOGY III        DNT3007     Uygulamalı Ders   Zorunlu   4   2     0       5         5        0
+ORAL SURGERY III                            DNT3008     Uygulamalı Ders   Zorunlu   4   2     0       5         5        0
+ORTHODONTICS III                            DNT3006     Uygulamalı Ders   Zorunlu   4   2     0       5         5        0
+PATHOLOGY                                   DNT3001           Ders        Zorunlu   2   0     1      2.5        4        0
+PEDODONTICS III                             DNT3010     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+PERIODONTOLOGY III                          DNT3009     Uygulamalı Ders   Zorunlu   4   2     0       5         5        0
+PROSTHODONTICS III                          DNT3005     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+RESTORATIVE DENTISTRY III                   DNT3011     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+                                                                                            TOPLAM   48,5       50
+
+6. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+CLINICAL BIOCHEMISTRY                       DNT3003          Ders         Zorunlu   2   0     1      2.5        4        0
+ORAL MICROBIOLOGY                           DNT3004          Ders         Zorunlu   2   0     2       3         3        0
+PHARMACOLOGY                                DNT3002          Ders         Zorunlu   3   0     0       3         3        0
+                                                                                            TOPLAM   8,5        10
+
+7. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+DERMATOLOGY                                 DNT4005           Ders        Zorunlu   1   0     0       1         1        0
+ENDODONTICS IV                              DNT4013     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+GENERAL SURGERY                             DNT4003           Ders        Zorunlu   1   0     0       1         1        0
+ORAL AND MAXILLOFACIAL RADIOLOGY IV         DNT4006     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+ORAL DISEASES                               DNT4022           Ders        Seçmeli   2   0     0       2         2        0
+ORAL SURGERY IV                             DNT4011     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+ORTHODONTICS IV                             DNT4007     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+PEDODONTICS IV                              DNT4010     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+PERIODONTOLOGY IV                           DNT4008     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+PROSTHODONTICS IV                           DNT4012     Uygulamalı Ders   Zorunlu   4   8     0       8         8        0
+RESTORATIVE DENTISTRY IV                    DNT4009     Uygulamalı Ders   Zorunlu   4   4     0       6         6        0
+                                                                                            TOPLAM   54         54
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+GENERAL ANESTHESIA                          DNT4021          Ders         Seçmeli   1   0     0       1         2        0
+INTERNAL MEDICINE                           DNT4004          Ders         Zorunlu   1   0     0       1         1        0
+ORAL PATHOLOGY                              DNT4002          Ders         Zorunlu   2   0     1      2.5        3        0
+                                                                                            TOPLAM   4,5        6
+
+9. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+DENTAL PUBLIC HEALTH                        DNT5001           Ders        Zorunlu   2   0     0       2         2        0
+DEONTOLOGY                                  DNT5007           Ders        Zorunlu   1   0     0       1         1        0
+ENDODONTICS CLINICAL PRACTICE V             DNT5041     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+ENDODONTICS V                               DNT5042           Ders        Seçmeli   1   0     0       1         2        0
+FORENSIC MEDICINE                           DNT5005           Ders        Zorunlu   1   0     0       1         1        0
+GRADUATION ASSIGNMENT                       DNT5043     Uygulamalı Ders   Zorunlu   0   2     0       1         1        0
+IMPLANTOLOGY                                DNT5001           Ders        Seçmeli   1   0     0       1         1        0
+OPTHALMOLOGY                                DNT5006           Ders        Zorunlu   1   0     0       1         1        0
+ORAL AND MAXILLOFACIAL RADIOLOGY CLINICAL
+                                            DNT5029     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+PRACTICE V
+ORAL SURGERY CLINICAL PRACTICE V            DNT5027     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+ORTHODONTICS CLINICAL PRACTICE V            DNT5031     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+OTORHINOLARYNGOLOGY                         DNT5003           Ders        Zorunlu   1   0     0       1         1        0
+PEDODONTICS CLINICAL PRACTICE V             DNT5033     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+PEDODONTICS V                               DNT5034           Ders        Seçmeli   1   0     0       1         2        0
+PERIODONTOLOGY CLINICAL PRACTICE V          DNT5035     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+PERIODONTOLOGY V                            DNT5036           Ders        Seçmeli   1   0     0       1         2        0
+PROSTHODONTICS CLINICAL PRACTICE V          DNT5037     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+RESTORATIVE DENTISTRY CLINICAL PRACTICE V   DNT5039     Uygulamalı Ders   Zorunlu   0   2     0       1         4        0
+RESTORATIVE DENTISTRY V                     DNT5040           Ders        Seçmeli   1   0     0       1         2        0
+                                                                                            TOPLAM   20         48
+
+10. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+DENTAL PRACTICE MANAGEMENT AND ERGONOMY     DNT5024          Ders         Seçmeli   1   0     0       1         1        0
+FIRST AID AND MEDICAL EMERGENCY             DNT5026          Ders         Seçmeli   1   0     0       1         1        0
+NEUROLOGY                                   DNT5004          Ders         Zorunlu   1   0     0       1         1        0
+ORAL AND MAXILLOFACIAL RADIOLOGY V          DNT5030          Ders         Seçmeli   1   0     0       1         2        0
+ORAL SURGERY V                              DNT5028          Ders         Seçmeli   1   0     0       1         2        0
+ORTHODONTICS V                              DNT5032          Ders         Seçmeli   1   0     0       1         2        0
+PROSTHODONTICS V                            DNT5038          Ders         Seçmeli   1   0     0       1         2        0
+
+                                                                                                          Sayfa 2/3 24.06.2026 20:33:26
+PSYCHIATRY                                 DNT5002           Ders   Zorunlu   1       0          0    1         1           0
+                                                                                           TOPLAM     8         12
+
+                                                                                  GENEL TOPLAM       247        310
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -     1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+1       1     Dönemsel Maksimum Kredi: 29,5
+1       1     Dönemsel Seçmeli Ders Sayısı: 4
+1       1     Dönemsel Maksimum AKTS: 40
+1       1     Yatay Geçiş Dönemsel Maksimum Kredi: 29,5
+1       1     Yatay Geçiş Dönemsel Maksimum AKTS: 40
+1       2     Dönemsel Maksimum Kredi: 23,5
+1       2     Dönemsel Seçmeli Ders Sayısı: 5
+1       2     Dönemsel Maksimum AKTS: 30
+1       2     Yatay Geçiş Dönemsel Maksimum Kredi: 23,5
+1       2     Yatay Geçiş Dönemsel Maksimum AKTS: 30
+2       3     Dönemsel Maksimum Kredi: 37,5
+2       3     Dönemsel Maksimum AKTS: 45
+2       3     Yatay Geçiş Dönemsel Maksimum Kredi: 37,5
+2       3     Yatay Geçiş Dönemsel Maksimum AKTS: 45
+2       4     Dönemsel Maksimum Kredi: 13
+2       4     Dönemsel Seçmeli Ders Sayısı: 1
+2       4     Dönemsel Maksimum AKTS: 15
+2       4     Yatay Geçiş Dönemsel Maksimum Kredi: 13
+2       4     Yatay Geçiş Dönemsel Maksimum AKTS: 15
+3       5     Dönemsel Maksimum Kredi: 48,5
+3       5     Dönemsel Seçmeli Ders Sayısı: 1
+3       5     Dönemsel Maksimum AKTS: 50
+3       5     Yatay Geçiş Dönemsel Maksimum Kredi: 48,5
+3       5     Yatay Geçiş Dönemsel Maksimum AKTS: 50
+3       6     Dönemsel Maksimum Kredi: 8,5
+3       6     Dönemsel Maksimum AKTS: 10
+3       6     Yatay Geçiş Dönemsel Maksimum Kredi: 8,5
+3       6     Yatay Geçiş Dönemsel Maksimum AKTS: 10
+4       7     Dönemsel Maksimum Kredi: 54
+4       7     Dönemsel Seçmeli Ders Sayısı: 1
+4       7     Dönemsel Maksimum AKTS: 54
+4       7     Yatay Geçiş Dönemsel Maksimum Kredi: 54
+4       7     Yatay Geçiş Dönemsel Maksimum AKTS: 54
+4       8     Dönemsel Maksimum Kredi: 4,5
+4       8     Dönemsel Seçmeli Ders Sayısı: 1
+4       8     Dönemsel Maksimum AKTS: 6
+4       8     Yatay Geçiş Dönemsel Maksimum Kredi: 4,5
+4       8     Yatay Geçiş Dönemsel Maksimum AKTS: 6
+5       9     Dönemsel Maksimum Kredi: 20
+5       9     Dönemsel Seçmeli Ders Sayısı: 5
+5       9     Dönemsel Maksimum AKTS: 48
+5       9     Yatay Geçiş Dönemsel Maksimum Kredi: 20
+5       9     Yatay Geçiş Dönemsel Maksimum AKTS: 48
+5       10    Dönemsel Maksimum Kredi: 9
+5       10    Dönemsel Seçmeli Ders Sayısı: 6
+5       10    Dönemsel Maksimum AKTS: 13
+5       10    Yatay Geçiş Dönemsel Maksimum Kredi: 9
+5       10    Yatay Geçiş Dönemsel Maksimum AKTS: 13
+
+
+
+                                                                                                                     İMZA
+
+
+
+
+                                                                                                          Sayfa 3/3 24.06.2026 20:33:26
+

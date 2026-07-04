@@ -1,0 +1,346 @@
+                                                     T.C.
+                                           İSTANBUL ÜNİVERSİTESİ-
+                                                  CERRAHPAŞA
+                                             VETERİNER FAKÜLTESİ
+
+                                                  MÜFREDAT DERS LİSTESİ
+Sayı                      : 302.10.00                                                              Tarih :         24.06.2026
+Diploma Program Adı       : VETERİNER, LİSANS PROGRAMI, (ÖRGÜN ÖĞRETİM)
+Akademik Yıl              : 2025 - 2026
+
+
+
+1. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+ANATOMİ I                                   VTRN1135           Ders        Zorunlu   3   6     0        6          8        0
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ I        ODAI0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+BİLGİ OKURYAZARLIĞI VE VERİ YÖNETİMİ        VTRN1200           Ders        Zorunlu   1   0     0        1          2        0
+BİYOMETRİ                                   VTRN1139           Ders        Zorunlu   2   0     0        2          2        0
+DİJİTAL TEKNOLOJİLER VE YAPAY ZEKA'NIN
+VETERİNER HEKİMLİK EĞİTİMİNDE               VTRN1201           Ders        Seçmeli   1   0     0        1          2        1
+UYGULAMALARI
+GENETİK                                     VTRN1140           Ders        Zorunlu   2   0     0        2          2        0
+GÜZEL SANATLAR I                            ODGS0001        Ortak Ders     Seçmeli   1   0     0        1          2        1
+KİMYA                                       VTRN1137           Ders        Zorunlu   1   2     0        2          2        0
+MEDİKAL BİYOLOJİ                            VTRN1138           Ders        Zorunlu   1   2     0        2          2        0
+MEDİKAL FİZİK                               VTRN1136           Ders        Zorunlu   1   0     0        1          2        0
+TÜRK DİLİ I                                 ODTD0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+UYGARLIK TARİHİ                             VTRN1143           Ders        Seçmeli   1   0     0        1          2        1
+VETERİNER HEKİMLİĞİ TARİHİ                  VTRN1151           Ders        Zorunlu   2   0     0        2          2        0
+VETERİNER HEKİMLİĞİ TERMİNOLOJİSİ           VTRN1141           Ders        Zorunlu   1   0     0        1          2        0
+YABANCI DİL I                               ODYD0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            ODAI0001        Ortak Ders     Zorunlu   2   0     0        2          2        0
+VE İNKILAP TARİHİ I
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ I         VTRN1131        Ortak Ders     Zorunlu   2   0     0        2          2        0
+                                                                                             TOPLAM     32         40
+
+2. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+ANATOMİ II                                  VTRN1144           Ders        Zorunlu   4   6     0        7          8        0
+ATATÜRK İLKELERİ VE İNKILAP TARİHİ II       ODAI0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+BİLİMSEL ARAŞTIRMA TEKNİKLERİ               VTRN1150           Ders        Seçmeli   1   0     0        1          2        2
+BİYOKİMYA I                                 VTRN1147           Ders        Zorunlu   2   2     0        3          5        0
+FİZYOLOJİ I                                 VTRN1146           Ders        Zorunlu   3   2     0        4          5        0
+GÜZEL SANATLAR II                           ODGS0002        Ortak Ders     Seçmeli   1   0     0        1          2        2
+HAYVAN HAKLARI                              VTRN1134           Ders        Seçmeli   1   0     0        1          2        2
+HİSTOLOJİ I                                 VTRN1145           Ders        Zorunlu   2   2     0        3          4        0
+İLETİŞİM TEKNİKLERİ                         VTRN1149           Ders        Seçmeli   1   0     0        1          2        2
+KARİYER PLANLAMA                            VTRN1152           Ders        Seçmeli   1   0     0        1          2        2
+TÜRK DİLİ II                                ODTD0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI DİL II                              ODYD0002        Ortak Ders     Zorunlu   2   0     0        2          2        0
+YABANCI ÖĞRENCİLER İÇİN ATATÜRK İLKELERİ
+                                            VTRN1132        Ortak Ders     Zorunlu   2   0     0        2          2        0
+VE İNKILAP TARİHİ II
+YABANCI ÖĞRENCİLER İÇİN TÜRK DİLİ II        VTRN1133        Ortak Ders     Zorunlu   2   0     0        2          2        0
+                                                                                             TOPLAM     32         42
+
+3. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ       TİP      T   U     L        TK        AKTS     GRUP
+BİYOKİMYA II                                VTRN2018           Ders        Zorunlu   3   2     0        4          5         0
+EGZOTİK HAYVAN ANATOMİSİ                    VTRN3168           Ders        Seçmeli   1   0     0        1          2         3
+EĞİTİM PSİKOLOJİSİ [PF]                     PFOD0003     Formasyon Dersi   Seçmeli   3   0     0        3          4        17
+EĞİTİME GİRİŞ [PF]                          PFOD0001     Formasyon Dersi   Seçmeli   3   0     0        3          4        17
+EMBRİYOLOJİ                                 VTRN2173           Ders        Zorunlu   1   0     0        1          2         0
+FİZYOLOJİ II                                VTRN2019           Ders        Zorunlu   3   2     0        4          5         0
+GENEL MİKROBİYOLOJİ                         VTRN2015           Ders        Zorunlu   2   0     2        3          4         0
+GENOM BİLGİSİ VE KALITSAL HASTALIKLARIN
+                                            VTRN2169           Ders        Seçmeli   1   0     0        1          2        3
+MOLEKÜLER TANISI
+HİSTOLOJİ II                                VTRN2175           Ders        Zorunlu   2   2     0        3          4         0
+LABORATUVAR HAYVAN ANATOMİSİ                VTRN2135           Ders        Seçmeli   1   0     0        1          2         3
+ÖĞRETİM İLKE VE YÖNTEMLERİ [PF]             PFOD0002     Formasyon Dersi   Seçmeli   3   0     0        3          4        17
+ÖĞRETİM TEKNOLOJİLERİ [PF]                  PFOD0004     Formasyon Dersi   Seçmeli   2   0     0        2          3        17
+YEM MADDELERİ VE YEM TEKNOLOJİSİ            VTRN2022           Ders        Zorunlu   2   2     0        3          4         0
+
+                                                                                                             Sayfa 1/5 24.06.2026 20:38:09
+YEM MEVZUATI VE KALİTE KONTROLÜ           VTRN2131         Ders         Seçmeli   1   0     0       1         2        3
+ZOOTEKNİ I                                VTRN2171         Ders         Zorunlu   2   2     0       3         4        0
+                                                                                          TOPLAM   36         51
+
+4. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+EĞİTİMDE ÖLÇME VE DEĞERLENDİRME [PF]      PFOD0008    Formasyon Dersi   Seçmeli   3   0     0       3         4        18
+EPİZOOTİYOLOJİ                            VTRN2180          Ders        Zorunlu   1   0     0       1         2         0
+ETHOLOJİ                                  VTRN2065          Ders        Zorunlu   2   0     0       2         2         0
+EV HAYVANLARI YETİŞTİRİCİLİĞİ             VTRN2182          Ders        Seçmeli   1   0     0       1         2         4
+GENEL PARAZİTOLOJİ                        VTRN2101          Ders        Zorunlu   1   1     0      1.5        2         0
+HAYVAN BESLEME VE BESLENME HASTALIKLARI   VTRN2177          Ders        Zorunlu   3   2     0       4         4         0
+HAYVAN ISLAHI                             VTRN2179          Ders        Zorunlu   1   0     0       1         2         0
+HAYVAN KAN BANKASI VE TRANSFUZYONU        VTRN2181          Ders        Seçmeli   1   0     0       1         2         4
+HAYVAN REFAHI                             VTRN2099          Ders        Zorunlu   2   0     0       2         2         0
+İMMÜNOLOJİ SEROLOJİ                       VTRN2021          Ders        Zorunlu   2   2     0       3         4         0
+LABORATUAR HAYVANLARI BİLİMİ VE TEMEL
+                                          VTRN2178         Ders         Zorunlu   2   1     0      2.5        3        0
+UYGULAMALARI
+LABORATUVAR HAYVANLARININ BESLENMESİ      VTRN2139          Ders        Seçmeli   1   0     0       1          2        4
+ORGANİK HAYVAN BESLEME                    VTRN2137          Ders        Seçmeli   1   0     0       1          2        4
+ÖĞRETMENLİK UYGULAMASI [PF]               PFOD0009    Uygulamalı Ders   Seçmeli   1   8     0       5         10       18
+ÖZEL ÖĞRETİM YÖNTEMLERİ [PF]              PFOD0006    Formasyon Dersi   Seçmeli   3   0     0       3          4       18
+REHBERLİK VE ÖZEL EĞİTİM [PF]             PFOD0007    Formasyon Dersi   Seçmeli   3   0     0       3          4       18
+SINIF YÖNETİMİ [PF]                       PFOD0005    Formasyon Dersi   Seçmeli   2   0     0       2          3       18
+STAJ I (HAYVAN YETİŞTİRİCİLİĞİ VE
+                                          VTRN2185         Staj         Zorunlu   0   0     0       0         3        0
+BESLENMESİ)
+ZOOTEKNİ II                               VTRN2176         Ders         Zorunlu   2   2     0       3         4        0
+                                                                                          TOPLAM   40         61
+
+5. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ARI HASTALIKLARI                          VTRN3024         Ders         Zorunlu   1   0     0       1         2        0
+BAKTERİYOLOJİ VE MİKOLOJİ                 VTRN3175         Ders         Zorunlu   3   2     0       4         4        0
+BALIK ANATOMİSİ VE FİZYOLOJİSİ            VTRN3181         Ders         Seçmeli   1   0     0       1         2        5
+CERRAHİ KLİNİK MUAYENE YÖNTEMLERİ         VTRN3178         Ders         Zorunlu   1   0     0       1         2        0
+DAHİLİ KLİNİK MUAYENE YÖNTEMLERİ          VTRN3177         Ders         Zorunlu   1   0     0       1         2        0
+EGZOTİK HAYVAN BESLENMESİ                 VTRN3151         Ders         Seçmeli   1   0     0       1         2        5
+EGZOTİK HAYVAN FİZYOLOJİSİ                VTRN3167         Ders         Seçmeli   1   0     0       1         2        5
+ENTOMOLOJİ                                VTRN3103         Ders         Zorunlu   1   1     0      1.5        2        0
+GIDA GÜVENLİĞİ                            VTRN3176         Ders         Zorunlu   1   0     0       1         2        0
+GIDA HİJYENİ                              VTRN3105         Ders         Zorunlu   2   0     0       2         2        0
+HELMİNTOLOJİ                              VTRN3104         Ders         Zorunlu   2   2     0       3         4        0
+KLİNİK ANATOMİ                            VTRN3179         Ders         Zorunlu   1   2     0       2         2        0
+KLİNİK UYGULAMALARI (A)                   VTRN3190         Ders         Zorunlu   0   4     0       2         2        0
+LABORATUVAR HAYVAN PARAZİTLERİ            VTRN3149         Ders         Seçmeli   1   0     0       1         2        5
+VEKTÖR KONTROLÜ                           VTRN3145         Ders         Seçmeli   1   0     0       1         2        5
+VİRAL AŞI HAZIRLAMA TEKNİKLERİ            VTRN3148         Ders         Seçmeli   1   0     0       1         2        5
+VİROLOJİ                                  VTRN3039         Ders         Zorunlu   3   2     0       4         4        0
+                                                                                          TOPLAM   28,5       40
+
+6. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANESTEZİ VE REANİMASYON                   VTRN3184         Ders         Zorunlu   2   0     0       2         2        0
+BALIK HASTALIKLARI                        VTRN3186         Ders         Zorunlu   2   0     0       2         2        0
+EGZOTİK HAYVAN PARAZİTLERİ                VTRN3156         Ders         Seçmeli   1   0     0       1         2        6
+ET VE ET ÜRÜNLERİ TEKNOLOJİSİ             VTRN3182         Ders         Zorunlu   1   0     0       1         2        0
+FARMAKOLOJİ I                             VTRN3028         Ders         Zorunlu   3   2     0       4         4        0
+GENEL PATOLOJİ                            VTRN3185         Ders         Zorunlu   3   2     0       4         4        0
+GIDA UYGULAMALARI I                       VTRN3188         Ders         Zorunlu   0   3     0      1.5        2        0
+KLİNİK BAKTERİYOLOJİK TANI                VTRN3165         Ders         Seçmeli   1   0     0       1         2        6
+KLİNİK UYGULAMALARI (B)                   VTRN3187         Ders         Zorunlu   0   4     0       2         2        0
+KÜLTÜR BALIKÇILIĞINDA BESLENME            VTRN3157         Ders         Seçmeli   1   0     0       1         2        6
+LABORATUVAR HAYVAN PATOLOJİSİ             VTRN3189         Ders         Seçmeli   1   0     0       1         2        6
+PROTOZOOLOJİ                              VTRN3110         Ders         Zorunlu   2   2     0       3         3        0
+RADYOLOJİ                                 VTRN3032         Ders         Zorunlu   1   0     0       1         2        0
+STAJ II (GIDA HİJYENİ VE TEKNOLOJİSİ)     VTRN3193         Staj         Zorunlu   0   0     0       0         3        0
+SÜT VE SÜT ÜRÜNLERİ TEKNOLOJİSİ           VTRN3183         Ders         Zorunlu   2   0     0       2         2        0
+                                                                                          TOPLAM   26,5       36
+
+7. YARIYIL DERSLERİ
+DERS ADI                                  DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+BARINAK FİZİBİLİTESİ VE PROJELENDİRME     VTRN4230         Ders         Seçmeli   1   0     0       1         2        7
+ÇİFTLİK HAYVANLARINDA ACİL MÜDAHALE       VTRN4233         Ders         Seçmeli   1   0     0       1         2        8
+DOĞUM BİLGİSİ VE JİNEKOLOJİ I             VTRN4227         Ders         Zorunlu   3   0     0       3         4        0
+EGZOTİK HAYVAN VİRAL HASTALIKLARI         VTRN4189         Ders         Seçmeli   1   0     0       1         2        9
+ET MUAYENE                                VTRN3107         Ders         Zorunlu   2   0     0       2         2        0
+
+
+                                                                                                        Sayfa 2/5 24.06.2026 20:38:09
+FARMAKOLOJİ II                              VTRN3036         Ders         Zorunlu   3   0     0       3         3        0
+GENEL CERRAHİ VE OPERASYON BİLGİSİ          VTRN4113         Ders         Zorunlu   2   0     0       2         2        0
+GIDA İŞLETMELERİNDE HİJYEN KONTROLLERİ      VTRN3153         Ders         Seçmeli   1   0     0       1         2        7
+GIDA KİMYASI                                VTRN3170         Ders         Seçmeli   1   0     0       1         2        8
+GIDA UYGULAMALARI II                        VTRN4237         Ders         Zorunlu   0   2     0       1         1        0
+İÇ HASTALIKLARI (A)                         VTRN4228         Ders         Zorunlu   3   0     0       3         3        0
+İÇ HASTALIKLARINDA İLERİ GÖRÜNTÜLEME
+                                            VTRN4236         Ders         Seçmeli   1   0     0       1         2        9
+TEKNİKLERİ
+KANATLI HAYVAN ANATOMİSİ VE FİZYOLOJİSİ     VTRN4232         Ders         Seçmeli   1   0     0       1         2        7
+KANATLI HAYVAN BİYOKİMYASI                  VTRN3160         Ders         Seçmeli   1   0     0       1         2        9
+KANATLI HAYVAN YETİŞTİRME TEKNİKLERİ        VTRN4235         Ders         Seçmeli   1   0     0       1         2        8
+KLİNİK BİYOKİMYA                            VTRN4222         Ders         Zorunlu   1   1     0      1.5        2        0
+KLİNİK FARMAKOKİNETİK                       VTRN4181         Ders         Seçmeli   1   0     0       1         2        9
+KÜÇÜK HAYVAN ACİL MÜDAHALE                  VTRN4231         Ders         Seçmeli   1   0     0       1         2        7
+KÜÇÜK HAYVAN GÖZ HASTALIKLARI               VTRN4234         Ders         Seçmeli   1   0     0       1         2        8
+MANDALARIN BESLENMESİ                       VTRN4168         Ders         Seçmeli   1   0     0       1         2        9
+ÖZEL PATOLOJİ (A)                           VTRN4226         Ders         Zorunlu   3   2     0       4         5        0
+ZOONOTİK PARAZİTLER                         VTRN4179         Ders         Seçmeli   1   0     0       1         2        9
+                                                                                            TOPLAM   33,5       50
+
+8. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ANTİNEOPLASTİK İLAÇLAR                      VTRN4175         Ders         Seçmeli   1   0     0       1         1        12
+ÇİFTLİK HAYVANLARINDA YARDIMLI ÜREME
+                                            VTRN4249         Ders         Seçmeli   1   0     0       1         1        11
+TEKNİKLERİ
+DOĞUM BİLGİSİ VE JİNEKOLOJİ II              VTRN4240         Ders         Zorunlu   3   0     0       3         4        0
+EGZOTİK HAYVAN BAKTERİYEL VE MİKOTİK
+                                            VTRN4184         Ders         Seçmeli   1   0     0       1         1        12
+HASTALIKLARI
+ENDÜSTRİYEL GIDA TEKNOLOJİSİ                VTRN4243          Ders        Seçmeli   1   0     0       1         1        10
+FİZİK TEDAVİ YÖNTEMLERİ                     VTRN5212          Ders        Seçmeli   1   0     0       1         1        12
+GIDA İŞLEME VE MUHAFAZA TEKNİKLERİ          VTRN3144          Ders        Seçmeli   1   0     0       1         1        11
+HAYVAN DAVRANIŞ BOZUKLUKLARI                VTRN4192          Ders        Seçmeli   1   0     0       1         1        12
+İÇ HASTALIKLARI (B)                         VTRN4241          Ders        Zorunlu   3   0     0       3         3         0
+KANATLI HAYVAN BESLENMESİ                   VTRN4176          Ders        Seçmeli   1   0     0       1         1        10
+KANATLI HAYVAN PARAZİTLERİ                  VTRN4247          Ders        Seçmeli   1   0     0       1         1        11
+KLİNİK PARAZİTOLOJİ                         VTRN4195          Ders        Seçmeli   1   0     0       1         1        12
+KLİNİK VE PATOLOJİ UYGULAMA (B)             VTRN4121    Uygulamalı Ders   Zorunlu   0   4     0       2         3         0
+KÜÇÜK HAYVAN ORTOPEDİSİ                     VTRN4239          Ders        Zorunlu   2   0     0       2         2         0
+KÜÇÜK HAYVANLARDA GERİATRİK HASTALIKLAR     VTRN4246          Ders        Seçmeli   1   0     0       1         1        11
+KÜÇÜK HAYVANLARDA KLİNİK ONKOLOJİ           VTRN4244          Ders        Seçmeli   1   0     0       1         1        10
+ÖZEL CERRAHİ                                VTRN4119          Ders        Zorunlu   3   0     0       3         3         0
+ÖZEL PATOLOJİ (B)                           VTRN4238          Ders        Zorunlu   3   2     0       4         4         0
+REPRODÜKSİYON VE SUNİ TOHUMLAMA I           VTRN4059          Ders        Zorunlu   2   0     0       2         2         0
+STAJ III (HAYVAN SAĞLIĞI)                   VTRN4252          Staj        Zorunlu   0   0     0       0         4         0
+SÜRÜ SAĞLIĞI VE YÖNETİMİ                    VTRN4185          Ders        Seçmeli   1   0     0       1         1        10
+TAVŞAN : ÇİFTLİK HAYVANI, PET VE DENEYSEL
+                                            VTRN5000         Ders         Seçmeli   2   2     0       3         9        0
+MODEL
+TAVŞAN VE KEMİRGENLERİN KLİNİK
+                                            VTRN4248         Ders         Seçmeli   1   0     0       1         1        12
+PROBLEMLERİ VE TEDAVİSİ
+UYGULAMALI GİRİŞİMCİLİK                     VTRN4224         Ders         Seçmeli   2   2     0       3         5        0
+YABAN HAYVANLARININ KLİNİK PROBLEMLERİ VE
+                                            VTRN4242         Ders         Zorunlu   2   0     0       2         2        0
+TEDAVİSİ
+                                                                                            TOPLAM   41         55
+
+9. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU     DERS TÜRÜ        TİP      T   U     L      TK        AKTS     GRUP
+ARI VE BALIKLARDA REPRODÜKSİYON VE SUNİ
+                                            VTRN5231         Ders         Seçmeli   1   0     0       1         1        15
+TOHUMLAMA
+ARI, BALIK VE EGZOTİK HAYVANLARDA İLAÇ
+                                            VTRN4187         Ders         Seçmeli   1   0     0       1         1        16
+KULLANIMI
+BÜYÜK HAYVAN ORTOPEDİSİ                     VTRN5225          Ders        Zorunlu   2   0     0       2         2         0
+EGZOTİK HAYVAN PATOLOJİSİ                   VTRN4167          Ders        Seçmeli   1   0     0       1         1        15
+GIDA MEVZUATI                               VTRN3158          Ders        Seçmeli   1   0     0       1         2        13
+GİRİŞİMSEL RADYOLOJİ                        VTRN5232          Ders        Seçmeli   1   0     0       1         1        15
+HAYVANCILIK İŞLETME EKONOMİSİ               VTRN5054          Ders        Zorunlu   2   0     0       2         2         0
+İÇ HASTALIKLARI (C)                         VTRN5224          Ders        Zorunlu   3   0     0       3         4         0
+İLERİ GÖRÜNTÜLEME TEKNİKLERİ                VTRN5216          Ders        Seçmeli   1   0     0       1         1        16
+KANATLI HAYVAN HASTALIKLARI                 VTRN5056          Ders        Zorunlu   2   1     0      2.5        3         0
+KANATLI PATOLOJİSİ                          VTRN4193          Ders        Seçmeli   1   0     0       1         2        13
+KANATLILARDA YARDIMCI ÜREME TEKNİKLERİ      VTRN5209          Ders        Seçmeli   1   0     0       1         2        14
+KLİNİK ENDOKRİNOLOJİ                        VTRN5217          Ders        Seçmeli   1   0     0       1         1        15
+KLİNİK UYGULAMALARI (C)                     VTRN5238    Uygulamalı Ders   Zorunlu   0   8     0       4         4         0
+KÜÇÜK HAYVAN DİŞ HASTALIKLARI               VTRN5220          Ders        Seçmeli   1   0     0       1         2        14
+KÜÇÜK HAYVANLARDA YARDIMLI ÜREME
+                                            VTRN5229         Ders         Seçmeli   1   0     0       1         2        13
+TEKNİKLERİ
+MEME SAĞLIĞI VE KONTROL PROGRAMLARI         VTRN5215         Ders         Seçmeli   1   0     0       1         2        13
+MESLEKİ ETİK VE VETERİNER HEKİMLİK
+                                            VTRN5124         Ders         Zorunlu   1   0     0       1         1        0
+MEVZUATI
+                                                                                                          Sayfa 3/5 24.06.2026 20:38:09
+MESLEKİ STRES YÖNETİMİ VE KİŞİSEL GELİŞİM   VTRN5251           Ders     Seçmeli   1       0          0    1         2        15
+NÖROŞİRURJİ                                 VTRN5213           Ders     Seçmeli   1       0          0    1         1        15
+PET BESLENMESİ                              VTRN5233           Ders     Seçmeli   1       0          0    1         1        16
+REPRODÜKSİYON VE SUNİ TOHUMLAMA II          VTRN5060           Ders     Zorunlu   2       0          0    2         2         0
+REPRODÜKTİF ULTRASONOGRAFİ                  VTRN4183           Ders     Seçmeli   1       0          0    1         1        15
+SU VE SU ÜRÜNLERİ TEKNOLOJİSİ               VTRN5230           Ders     Seçmeli   1       0          0    1         2        14
+SÜRÜNGENLERİN KLİNİK PROBLEMLERİ VE
+                                            VTRN5235           Ders     Seçmeli   1       0          0    1         1        16
+TEDAVİSİ
+TOKSİKOLOJİ                                 VTRN5058           Ders     Zorunlu   2       2          0    3         3         0
+VETERİNER ADLİ BİLİMLER                     VTRN5227           Ders     Zorunlu   1       0          0    1         1         0
+VETERİNER HALK SAĞLIĞI                      VTRN5226           Ders     Zorunlu   1       0          0    1         2         0
+VETERİNER KLİNİK İDARESİ                    VTRN5250           Ders     Seçmeli   1       0          0    1         2        16
+YENİ DOĞANLARDA REANİMASYON VE
+                                            VTRN4196           Ders     Seçmeli   1       0          0    1         2        14
+NEONATOLOJİ
+                                                                                               TOPLAM    41,5       54
+
+10. YARIYIL DERSLERİ
+DERS ADI                                    DERS KODU       DERS TÜRÜ    TİP      T       U          L   TK        AKTS     GRUP
+VETERİNER HEKİMLİĞİ OLGUNLAŞMA UYGULAMA
+                                            VTRN5236           Ders     Zorunlu   0      40          0   20         30       0
+EĞİTİMİ
+                                                                                               TOPLAM    20         30
+
+                                                                                      GENEL TOPLAM       331        459
+
+MÜFREDAT KURALLARI
+SINIF YARIYIL KURAL
+        -       1. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       10. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       11. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       12. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       13. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       14. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       15. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       16. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       17. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       2. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       3. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       4. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       5. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       6. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       7. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       8. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       9. Grup İçerisinden Alınması Gereken Ders Sayısı: 1
+        -       18. Grup İçerisinden Alınması Gereken Ders Sayısı: 5
+1       1       Dönemsel Seçmeli Ders Sayısı: 1
+1       1       Dönemsel Maksimum AKTS: 40
+1       1       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+1       1       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+1       2       Dönemsel Seçmeli Ders Sayısı: 3
+1       2       Dönemsel Maksimum AKTS: 40
+1       2       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+1       2       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       3       Dönemsel Seçmeli Ders Sayısı: 5
+2       3       Dönemsel Maksimum AKTS: 80
+2       3       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       3       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       4       Dönemsel Seçmeli Ders Sayısı: 6
+2       4       Dönemsel Maksimum AKTS: 80
+2       4       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+2       4       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+2       4       Mezuniyet için Minumum AKTS (Lisanstan Önlisans): 120
+3       5       Dönemsel Seçmeli Ders Sayısı: 5
+3       5       Dönemsel Maksimum AKTS: 40
+3       5       Yatay Geçiş Dönemsel Maksimum AKTS: 55
+3       5       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+3       6       Dönemsel Seçmeli Ders Sayısı: 1
+3       6       Dönemsel Maksimum AKTS: 40
+3       6       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+3       6       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       7       Dönemsel Seçmeli Ders Sayısı: 3
+4       7       Dönemsel Maksimum AKTS: 40
+4       7       Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4       7       Dikey Geçiş Dönemsel Maksimum AKTS: 40
+4       8       Dönemsel Seçmeli Ders Sayısı: 4
+4       8       Dönemsel Maksimum AKTS: 40
+
+                                                                                                              Sayfa 4/5 24.06.2026 20:38:09
+4   8    Yatay Geçiş Dönemsel Maksimum AKTS: 40
+4   8    Dikey Geçiş Dönemsel Maksimum AKTS: 40
+5   9    Dönemsel Seçmeli Ders Sayısı: 4
+5   9    Dönemsel Maksimum AKTS: 80
+5   9    Yatay Geçiş Dönemsel Maksimum AKTS: 40
+5   9    Dikey Geçiş Dönemsel Maksimum AKTS: 40
+5   10   Mezuniyet için Minumum AKTS: 300
+5   10   Dönemsel Maksimum AKTS: 40
+5   10   Yatay Geçiş Dönemsel Maksimum AKTS: 70
+5   10   Dikey Geçiş Dönemsel Maksimum AKTS: 40
+
+
+
+                                                          İMZA
+
+
+
+
+                                                  Sayfa 5/5 24.06.2026 20:38:09
+
