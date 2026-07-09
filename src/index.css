@@ -66,8 +66,8 @@
 [data-theme="light"] {
   --bg-primary: #f2f4f8;
   --bg-secondary: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.85);
-  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-card: rgba(255, 255, 255, 0.98);
+  --bg-card-hover: #ffffff;
   --bg-glass: rgba(255, 255, 255, 0.6);
   --border: rgba(19, 38, 61, 0.1);
   --border-active: rgba(213, 169, 64, 0.45);
@@ -98,6 +98,22 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-active);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--iuc-gold);
 }
 
 /* ── Background decoration ── */
