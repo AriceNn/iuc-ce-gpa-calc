@@ -4,7 +4,7 @@ import { PROGRAM_REGISTRY } from '../data/programRegistry';
 import CourseSearch from './CourseSearch';
 import SettingsModal from './SettingsModal';
 
-export default function Header({ onReset, meta, activeProgramId, onOpenProgramPicker, curriculum, courseOverrides, currentSemester, onMoveCourse }) {
+export default function Header({ onReset, meta, activeProgramId, onOpenProgramPicker, curriculum, courseOverrides, currentSemester, onMoveCourse, calculationSystem, setCalculationSystem }) {
   const { user, signOut, isConfigured } = useAuth();
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
 
@@ -92,7 +92,7 @@ export default function Header({ onReset, meta, activeProgramId, onOpenProgramPi
         </div>
       </div>
       
-      {isSettingsOpen && <SettingsModal onClose={() => setIsSettingsOpen(false)} />}
+      {isSettingsOpen && <SettingsModal onClose={() => setIsSettingsOpen(false)} calculationSystem={calculationSystem} setCalculationSystem={setCalculationSystem} />}
     </header>
   );
 }

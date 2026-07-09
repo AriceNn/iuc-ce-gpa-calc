@@ -33,6 +33,13 @@ function Dashboard() {
   const [currentSemester, setCurrentSemester] = useState(null);
   const [activeView, setActiveView] = useState('courses'); // 'courses' | 'transcript'
   const [showProgramPicker, setShowProgramPicker] = useState(false);
+  const [calculationSystem, setCalculationSystem] = useState(() => {
+    return localStorage.getItem('gpa-calc-system') || 'akts';
+  });
+
+  useEffect(() => {
+    localStorage.setItem('gpa-calc-system', calculationSystem);
+  }, [calculationSystem]);
 
   // İlk yarıyılı seç
   useEffect(() => {
@@ -183,6 +190,8 @@ function Dashboard() {
         courseOverrides={courseOverrides}
         currentSemester={currentSemester}
         onMoveCourse={handleMoveCourse}
+        calculationSystem={calculationSystem}
+        setCalculationSystem={setCalculationSystem}
       />
 
       {/* Görünüm Sekmeleri */}
@@ -231,6 +240,7 @@ function Dashboard() {
               curriculum={curriculum}
               courseOverrides={courseOverrides}
               effectiveCourses={effectiveCourses}
+              calculationSystem={calculationSystem}
             />
           </main>
         </>
@@ -241,6 +251,7 @@ function Dashboard() {
             semesterNumbers={semesterNumbers}
             selections={selections}
             courseOverrides={courseOverrides}
+            calculationSystem={calculationSystem}
           />
         </main>
       )}

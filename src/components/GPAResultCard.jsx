@@ -21,13 +21,13 @@ function getGPAText(gpa) {
   return '';
 }
 
-function GPAResultCard({ currentSemester, selections, curriculum, courseOverrides, effectiveCourses }) {
+function GPAResultCard({ currentSemester, selections, curriculum, courseOverrides, effectiveCourses, calculationSystem }) {
   // Calculate semester GPA (effectiveCourses = override uygulanmış aktif dönem)
   const semesterStats = useMemo(() => {
     let weightedSum = 0;
     let totalAkts = 0; // Toplam AKTS (G/M dahil)
     let totalCredits = 0;
-    let gpaAkts = 0; // GPA hesabına katılan AKTS (AA-FF ve K)
+    let gpaWeight = 0; // GPA hesabına katılan ağırlık (AA-FF ve K)
     let selectedCount = 0;
     let gradedCount = 0;
 
@@ -39,22 +39,23 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
       totalCredits += course.TK;
 
       if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
-        weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
-        gpaAkts += course.AKTS;
+        const weight = calculationSystem === 'kredi' ? course.TK : course.AKTS;
+        weightedSum += weight * GRADE_MAP[sel.grade].point;
+        gpaWeight += weight;
         gradedCount++;
       }
     });
 
-    const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
+    const gpa = gpaWeight > 0 ? weightedSum / gpaWeight : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [effectiveCourses, selections]);
+  }, [effectiveCourses, selections, calculationSystem]);
 
   // Calculate cumulative GPA (all semesters with overrides)
   const cumulativeStats = useMemo(() => {
     let weightedSum = 0;
     let totalAkts = 0; // Toplam AKTS (G/M dahil)
     let totalCredits = 0;
-    let gpaAkts = 0; // GPA hesabına katılan AKTS
+    let gpaWeight = 0; // GPA hesabına katılan ağırlık
     let selectedCount = 0;
     let gradedCount = 0;
 
@@ -72,16 +73,17 @@ function GPAResultCard({ currentSemester, selections, curriculum, courseOverride
         totalCredits += course.TK;
 
         if (sel.grade && GRADE_MAP[sel.grade]?.point !== null && course.TK > 0) {
-          weightedSum += course.AKTS * GRADE_MAP[sel.grade].point;
-          gpaAkts += course.AKTS;
+          const weight = calculationSystem === 'kredi' ? course.TK : course.AKTS;
+          weightedSum += weight * GRADE_MAP[sel.grade].point;
+          gpaWeight += weight;
           gradedCount++;
         }
       });
     });
 
-    const gpa = gpaAkts > 0 ? weightedSum / gpaAkts : 0;
+    const gpa = gpaWeight > 0 ? weightedSum / gpaWeight : 0;
     return { gpa, totalAkts, totalCredits, selectedCount, gradedCount };
-  }, [curriculum, selections]);
+  }, [curriculum, selections, calculationSystem]);
 
   const semPercent = Math.min((semesterStats.gpa / 4) * 100, 100);
   const cumPercent = Math.min((cumulativeStats.gpa / 4) * 100, 100);

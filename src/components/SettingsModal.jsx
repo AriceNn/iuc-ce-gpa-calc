@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 
-export default function SettingsModal({ onClose }) {
+export default function SettingsModal({ onClose, calculationSystem, setCalculationSystem }) {
   const { user, deleteAccount } = useAuth();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -55,6 +55,32 @@ export default function SettingsModal({ onClose }) {
           <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>E-posta Adresiniz</label>
           <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-primary)', borderRadius: 'var(--radius-sm)' }}>
             {user?.email || 'Bilinmiyor'}
+          </div>
+        </div>
+
+        <div style={{ marginBottom: '2rem' }}>
+          <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>Hesaplama Sistemi</label>
+          <div style={{ display: 'flex', gap: '1rem' }}>
+            <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.9rem' }}>
+              <input 
+                type="radio" 
+                name="calcSystem" 
+                value="akts" 
+                checked={calculationSystem === 'akts'}
+                onChange={(e) => setCalculationSystem(e.target.value)}
+              />
+              AKTS'ye Göre
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.9rem' }}>
+              <input 
+                type="radio" 
+                name="calcSystem" 
+                value="kredi" 
+                checked={calculationSystem === 'kredi'}
+                onChange={(e) => setCalculationSystem(e.target.value)}
+              />
+              Krediye Göre
+            </label>
           </div>
         </div>
 
