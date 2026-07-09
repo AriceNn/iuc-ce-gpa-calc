@@ -35,7 +35,7 @@ export default function LandingPage() {
               alt="İÜC Logo" 
               className="landing-logo-large"
             />
-            <span className="motto-tag">İÜC GPA &amp; AGNO Hesaplama</span>
+            <span className="motto-tag">"To be The best"</span>
           </div>
 
           <h1 className="landing-title">
