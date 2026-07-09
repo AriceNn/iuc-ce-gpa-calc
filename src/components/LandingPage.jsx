@@ -35,7 +35,7 @@ export default function LandingPage() {
               alt="İÜC Logo" 
               className="landing-logo-large"
             />
-            <span className="motto-tag">"To be The best"</span>
+            <span className="motto-tag">İÜC GPA &amp; AGNO Hesaplama</span>
           </div>
 
           <h1 className="landing-title">
@@ -44,7 +44,7 @@ export default function LandingPage() {
           
           <p className="landing-subtitle">
             İstanbul Üniversitesi-Cerrahpaşa öğrencileri için tasarlanmış modern, hızlı ve güvenli not ortalaması hesaplama platformu. 
-            Mühendislikten Tıpa tüm müfredat parmaklarınızın ucunda.
+            Mühendislikten Tıpa tüm bölümlerin güncel müfredatı ile anında dönem ve genel ortalamanızı hesaplayın.
           </p>
 
           <div className="landing-actions centered-actions">
