@@ -6,6 +6,7 @@ export const databaseId = import.meta.env.VITE_APPWRITE_DATABASE_ID || 'gpa-calc
 export const prefCollectionId = import.meta.env.VITE_APPWRITE_PREF_COLLECTION_ID || 'user-preferences';
 export const gradesCollectionId = import.meta.env.VITE_APPWRITE_GRADES_COLLECTION_ID || 'user-grades';
 export const overridesCollectionId = import.meta.env.VITE_APPWRITE_OVERRIDES_COLLECTION_ID || 'course-overrides';
+export const userDataCollectionId = import.meta.env.VITE_APPWRITE_USER_DATA_COLLECTION_ID || 'user-data-v2';
 
 // Appwrite istemcisini başlat
 export const client = new Client();

@@ -1,13 +1,12 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { databases, databaseId, gradesCollectionId, overridesCollectionId, prefCollectionId, isAppwriteConfigured } from '../lib/appwrite';
+import { databases, databaseId, userDataCollectionId, prefCollectionId, isAppwriteConfigured } from '../lib/appwrite';
 import { Query, ID } from 'appwrite';
 
 /**
  * Appwrite + localStorage senkronizasyon hook'u.
  * Offline-first: localStorage her zaman güncellenir,
  * Appwrite async olarak senkronize edilir.
- *
- * Bölüm bazlı izolasyon: Her bölümün verileri program_id ile ayrılır.
+ * V2 JSON Schema: Sadece 1 adet döküman ile tüm dersler kaydedilir.
  */
 export function useSync(user, programId) {
   const [selections, setSelections] = useState({});
@@ -15,8 +14,10 @@ export function useSync(user, programId) {
   const [saving, setSaving] = useState(false);
   const [syncError, setSyncError] = useState(null);
   const [loaded, setLoaded] = useState(false);
-  const debounceRef = useRef(null);
-  const overrideDebounceRef = useRef(null);
+  
+  const saveTimeoutRef = useRef(null);
+  const selectionsRef = useRef({});
+  const overridesRef = useRef({});
 
   // Appwrite user objesinde id '$id' altındadır
   const userId = user?.$id;
@@ -46,222 +47,150 @@ export function useSync(user, programId) {
     if (!isAppwriteConfigured || !userId) {
       setSelections(localSelections);
       setCourseOverrides(localOverrides);
+      selectionsRef.current = localSelections;
+      overridesRef.current = localOverrides;
       setLoaded(true);
       return;
     }
 
-    // Load from Appwrite
+    // Load from Appwrite (V2 JSON schema)
     const loadFromAppwrite = async () => {
       try {
-        const [gradesRes, overridesRes] = await Promise.all([
-          databases.listDocuments(databaseId, gradesCollectionId, [
-            Query.equal('user_id', userId),
-            Query.equal('program_id', programId),
-            Query.limit(150)
-          ]),
-          databases.listDocuments(databaseId, overridesCollectionId, [
-            Query.equal('user_id', userId),
-            Query.equal('program_id', programId),
-            Query.limit(100)
-          ]),
+        const res = await databases.listDocuments(databaseId, userDataCollectionId, [
+          Query.equal('user_id', userId),
+          Query.equal('program_id', programId),
+          Query.limit(1)
         ]);
 
-        // Grades
-        if (gradesRes.documents.length > 0) {
-          const sel = {};
-          gradesRes.documents.forEach((row) => {
-            sel[row.course_code] = { selected: row.selected, grade: row.grade || '' };
-          });
-          setSelections(sel);
-          localStorage.setItem(lsGradesKey, JSON.stringify(sel));
-        } else {
-          setSelections(localSelections);
-        }
+        if (res.documents.length > 0) {
+          const doc = res.documents[0];
+          
+          let appwriteSelections = {};
+          let appwriteOverrides = {};
+          
+          if (doc.selections_data) {
+            try { appwriteSelections = JSON.parse(doc.selections_data); } catch { /* ignore */ }
+          }
+          if (doc.overrides_data) {
+            try { appwriteOverrides = JSON.parse(doc.overrides_data); } catch { /* ignore */ }
+          }
 
-        // Overrides
-        if (overridesRes.documents.length > 0) {
-          const ov = {};
-          overridesRes.documents.forEach((row) => {
-            ov[row.course_code] = {
-              originalSemester: row.original_semester,
-              targetSemester: row.target_semester,
-            };
-          });
-          setCourseOverrides(ov);
-          localStorage.setItem(lsOverridesKey, JSON.stringify(ov));
+          setSelections(appwriteSelections);
+          setCourseOverrides(appwriteOverrides);
+          selectionsRef.current = appwriteSelections;
+          overridesRef.current = appwriteOverrides;
+          
+          localStorage.setItem(lsGradesKey, JSON.stringify(appwriteSelections));
+          localStorage.setItem(lsOverridesKey, JSON.stringify(appwriteOverrides));
         } else {
+          // If no V2 document exists, fallback to localStorage
+          setSelections(localSelections);
           setCourseOverrides(localOverrides);
+          selectionsRef.current = localSelections;
+          overridesRef.current = localOverrides;
         }
       } catch (err) {
-        console.error('Appwrite load error:', err);
-        // Fallback to localStorage
+        console.error('Appwrite V2 load error:', err);
         setSelections(localSelections);
         setCourseOverrides(localOverrides);
+        selectionsRef.current = localSelections;
+        overridesRef.current = localOverrides;
       } finally {
         setLoaded(true);
       }
     };
 
     loadFromAppwrite();
-  }, [userId, programId, lsGradesKey, lsOverridesKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [userId, programId, lsGradesKey, lsOverridesKey]);
 
-  // ── Save grades (debounced) ──
-  const saveGrades = useCallback(
-    (newSelections) => {
-      localStorage.setItem(lsGradesKey, JSON.stringify(newSelections));
+  // ── Unified Save (debounced 1 request) ──
+  const triggerSave = useCallback(() => {
+    if (!isAppwriteConfigured || !userId) return;
 
-      if (!isAppwriteConfigured || !userId) return;
+    setSaving(true);
+    setSyncError(null);
 
-      setSaving(true);
-      setSyncError(null);
+    if (saveTimeoutRef.current) clearTimeout(saveTimeoutRef.current);
+    
+    saveTimeoutRef.current = setTimeout(async () => {
+      try {
+        const currentSelections = selectionsRef.current;
+        const currentOverrides = overridesRef.current;
 
-      if (debounceRef.current) clearTimeout(debounceRef.current);
-      debounceRef.current = setTimeout(async () => {
-        try {
-          // Appwrite bulk upsert desteklemediği için önce mevcut kayıtları buluyoruz
-          const existing = await databases.listDocuments(databaseId, gradesCollectionId, [
-             Query.equal('user_id', userId),
-             Query.equal('program_id', programId),
-             Query.limit(150)
-          ]);
-          
-          const existingMap = {};
-          existing.documents.forEach(doc => {
-             existingMap[doc.course_code] = doc.$id;
-          });
+        const existing = await databases.listDocuments(databaseId, userDataCollectionId, [
+          Query.equal('user_id', userId),
+          Query.equal('program_id', programId),
+          Query.limit(1)
+        ]);
 
-          const promises = Object.entries(newSelections).map(([code, sel]) => {
-             const data = {
-                user_id: userId,
-                program_id: programId,
-                course_code: code,
-                grade: sel.grade || null,
-                selected: sel.selected
-             };
-             
-             if (existingMap[code]) {
-                return databases.updateDocument(databaseId, gradesCollectionId, existingMap[code], data);
-             } else {
-                return databases.createDocument(databaseId, gradesCollectionId, ID.unique(), data);
-             }
-          });
+        const dataToSave = {
+          user_id: userId,
+          program_id: programId,
+          selections_data: JSON.stringify(currentSelections),
+          overrides_data: JSON.stringify(currentOverrides)
+        };
 
-          if (promises.length > 0) {
-            await Promise.all(promises);
-          }
-        } catch (err) {
-          console.error('Error saving grades:', err);
-          setSyncError(err.message || 'Senkronizasyon hatası');
-        } finally {
-          setSaving(false);
+        if (existing.documents.length > 0) {
+          await databases.updateDocument(databaseId, userDataCollectionId, existing.documents[0].$id, dataToSave);
+        } else {
+          await databases.createDocument(databaseId, userDataCollectionId, ID.unique(), dataToSave);
         }
-      }, 800);
-    },
-    [userId, programId, lsGradesKey]
-  );
-
-  // ── Save overrides (debounced) ──
-  const saveOverrides = useCallback(
-    (newOverrides) => {
-      localStorage.setItem(lsOverridesKey, JSON.stringify(newOverrides));
-
-      if (!isAppwriteConfigured || !userId) return;
-
-      setSaving(true);
-      setSyncError(null);
-
-      if (overrideDebounceRef.current) clearTimeout(overrideDebounceRef.current);
-      overrideDebounceRef.current = setTimeout(async () => {
-        try {
-          // Önce bu programdaki eski override'ları bul ve sil
-          const existing = await databases.listDocuments(databaseId, overridesCollectionId, [
-            Query.equal('user_id', userId),
-            Query.equal('program_id', programId),
-            Query.limit(100)
-          ]);
-
-          if (existing.documents.length > 0) {
-            await Promise.all(existing.documents.map(doc => 
-              databases.deleteDocument(databaseId, overridesCollectionId, doc.$id)
-            ));
-          }
-
-          // Yeni override'ları ekle
-          const promises = Object.entries(newOverrides).map(([code, ov]) => {
-             return databases.createDocument(databaseId, overridesCollectionId, ID.unique(), {
-                user_id: userId,
-                program_id: programId,
-                course_code: code,
-                original_semester: ov.originalSemester,
-                target_semester: ov.targetSemester
-             });
-          });
-
-          if (promises.length > 0) {
-            await Promise.all(promises);
-          }
-        } catch (err) {
-          console.error('Error saving overrides:', err);
-          setSyncError(err.message || 'Senkronizasyon hatası');
-        } finally {
-          setSaving(false);
-        }
-      }, 800);
-    },
-    [userId, programId, lsOverridesKey]
-  );
+      } catch (err) {
+        console.error('Error saving JSON data:', err);
+        setSyncError(err.message || 'Senkronizasyon hatası');
+      } finally {
+        setSaving(false);
+      }
+    }, 800);
+  }, [userId, programId]);
 
   // ── Mutation helpers ──
   const updateSelections = useCallback(
     (updater) => {
       setSelections((prev) => {
         const next = typeof updater === 'function' ? updater(prev) : updater;
-        saveGrades(next);
+        selectionsRef.current = next;
+        localStorage.setItem(lsGradesKey, JSON.stringify(next));
+        triggerSave();
         return next;
       });
     },
-    [saveGrades]
+    [triggerSave, lsGradesKey]
   );
 
   const updateOverrides = useCallback(
     (updater) => {
       setCourseOverrides((prev) => {
         const next = typeof updater === 'function' ? updater(prev) : updater;
-        saveOverrides(next);
+        overridesRef.current = next;
+        localStorage.setItem(lsOverridesKey, JSON.stringify(next));
+        triggerSave();
         return next;
       });
     },
-    [saveOverrides]
+    [triggerSave, lsOverridesKey]
   );
 
   // ── Reset ──
   const resetAll = useCallback(async () => {
     setSelections({});
     setCourseOverrides({});
+    selectionsRef.current = {};
+    overridesRef.current = {};
     localStorage.removeItem(lsGradesKey);
     localStorage.removeItem(lsOverridesKey);
 
     if (isAppwriteConfigured && userId) {
       try {
-        const [gradesRes, overridesRes] = await Promise.all([
-          databases.listDocuments(databaseId, gradesCollectionId, [
-            Query.equal('user_id', userId),
-            Query.equal('program_id', programId),
-            Query.limit(150)
-          ]),
-          databases.listDocuments(databaseId, overridesCollectionId, [
-            Query.equal('user_id', userId),
-            Query.equal('program_id', programId),
-            Query.limit(100)
-          ])
+        const res = await databases.listDocuments(databaseId, userDataCollectionId, [
+          Query.equal('user_id', userId),
+          Query.equal('program_id', programId),
+          Query.limit(1)
         ]);
 
-        const deletePromises = [
-          ...gradesRes.documents.map(d => databases.deleteDocument(databaseId, gradesCollectionId, d.$id)),
-          ...overridesRes.documents.map(d => databases.deleteDocument(databaseId, overridesCollectionId, d.$id))
-        ];
-
-        await Promise.all(deletePromises);
+        if (res.documents.length > 0) {
+          await databases.deleteDocument(databaseId, userDataCollectionId, res.documents[0].$id);
+        }
       } catch (err) {
         console.error('Reset error:', err);
       }
