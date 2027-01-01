@@ -65,7 +65,7 @@ TEST_DATABASE_URL=postgres://localhost/iuc_test npm test
 
 Tablolar ilk istekte kendiliğinden oluşur. Değişkenleri ekledikten sonra projeyi yeniden deploy et.
 
-1. **Veritabanı:** Vercel projesi → Storage → Neon. `DATABASE_URL` otomatik eklenir. Neon boştayken uykuya geçer ama ilk istekte kendiliğinden uyanır; elle açmak gerekmez.
+1. **Veritabanı:** Vercel projesi → Storage → Neon. `DATABASE_URL` otomatik eklenir. Neon boştayken uykuya geçer ama ilk istekte kendiliğinden uyanır; elle açmak gerekmez. Ayrıca `api/maintenance.js` her gün bir kez çalışıp süresi geçmiş kayıtları temizler; böylece uzun tatillerde bile veritabanı hareketsiz kalmaz.
 2. **Oturum anahtarı:** `BETTER_AUTH_SECRET` = `openssl rand -base64 32` çıktısı.
 3. **Google ile giriş (isteğe bağlı):** `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`. Google Cloud'daki yönlendirme adresi: `https://www.iucgpa.com.tr/api/auth/callback/google`
 4. **Şifre sıfırlama e-postası (isteğe bağlı):** [Resend](https://resend.com) üzerinden `RESEND_API_KEY` ve `MAIL_FROM`.

@@ -148,6 +148,18 @@ describe('sunucu', { skip: !url && 'TEST_DATABASE_URL tanımlı değil' }, () =>
     assert.equal((await call('/sync', { cookie, body: {} })).status, 401);
   });
 
+  test('bakım yalnızca süresi geçmiş kayıtları siler', async () => {
+    const { runMaintenance } = await import('../server/maintenance.js');
+    const cookie = await signUp('bakim@example.com');
+    await call('/sync', { cookie, body: { docs: { [CE]: emptyDoc() } } });
+    await pool.query(`update "session" set "expiresAt" = now() - interval '1 day' where "userId" in (select id from "user" where email = 'a@example.com')`);
+    const docs = async () => (await pool.query('select count(*)::int n from program_doc')).rows[0].n;
+    const before = await docs();
+    assert.equal((await runMaintenance()).sessions, 1);
+    assert.equal(await docs(), before);
+    assert.equal((await call('/sync', { cookie, body: {} })).status, 200);
+  });
+
   test('Vercel yönlendirmesinden geçen yol geri kurulur', async () => {
     const res = await handleApi(new Request(`${ORIGIN}/api?__path=config`));
     assert.equal(res.status, 200);
