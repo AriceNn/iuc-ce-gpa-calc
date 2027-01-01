@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
 import { PROGRAM_IDS, PROGRAM_REGISTRY } from '../data/programRegistry';
 import { useGrades } from '../hooks/useGrades';
 import { useProgram } from '../hooks/useProgram';
@@ -20,10 +19,9 @@ import TranscriptView from './TranscriptView';
 const SYSTEM_KEY = 'gpa-calc-system';
 
 export default function Workspace() {
-  const auth = useAuth();
   const navigate = useNavigate();
-  const grades = useGrades(auth);
-  const { programId, setProgram, selections, overrides, status } = grades;
+  const grades = useGrades();
+  const { programId, setProgram, selections, overrides } = grades;
   const { program, failed } = useProgram(programId);
 
   const [semester, setSemester] = useState(1);
@@ -68,8 +66,6 @@ export default function Workspace() {
   };
 
   if (!programId) {
-    // Yeni cihazda giriş yapıldıysa bölüm tercihi sunucudan gelene kadar bekle
-    if (status === 'syncing') return <Loading text="Notların getiriliyor" />;
     return (
       <main className="first-run">
         <Mark size={44} />
@@ -100,8 +96,6 @@ export default function Workspace() {
   return (
     <div className="workspace">
       <Header
-        auth={auth}
-        status={status}
         programName={programName}
         onOpenPicker={() => setDialog('picker')}
         onOpenSettings={() => setDialog('settings')}
@@ -177,7 +171,7 @@ export default function Workspace() {
         </Dialog>
       )}
       {dialog === 'settings' && (
-        <SettingsDialog auth={auth} grades={grades} programName={programName} onClose={() => setDialog(null)} />
+        <SettingsDialog grades={grades} programName={programName} onClose={() => setDialog(null)} />
       )}
     </div>
   );

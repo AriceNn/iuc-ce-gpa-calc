@@ -1,18 +1,17 @@
 /* ══════════════════════════════════════════════════════
-   Cihazdaki kayıtlar. Uygulamanın asıl veri kaynağı burasıdır;
-   sunucu yalnızca bu kayıtların eşitlenen bir kopyasını tutar.
-   `ns`: girişsiz kullanımda "local", girişliyken kullanıcı id'si.
+   Cihazdaki kayıtlar. Uygulamanın tek veri kaynağı burasıdır;
+   hiçbir şey sunucuya gönderilmez.
    ══════════════════════════════════════════════════════ */
 
 import { fromLegacy, mergeDocs, restoreDoc, sanitizeDoc } from './doc.js';
 
-export const LOCAL_NS = 'local';
 const PREFIX = 'iuc';
 const LEGACY_DONE = `${PREFIX}:legacy-imported`;
-
-const docPrefix = (ns) => `${PREFIX}:doc:${ns}:`;
-const prefKey = (ns) => `${PREFIX}:program:${ns}`;
-const pendingKey = (ns) => `${PREFIX}:pending:${ns}`;
+const ACCOUNT_DONE = `${PREFIX}:account-imported`;
+const ACCOUNT_USER = `${PREFIX}:user`;
+// "local": hesaplı sürümden kalan ad, mevcut kayıtlar okunabilsin diye değişmedi
+const DOC_PREFIX = `${PREFIX}:doc:local:`;
+const PROGRAM_KEY = `${PREFIX}:program:local`;
 
 export function readJson(key, fallback = null) {
   try {
@@ -37,45 +36,49 @@ function keysWith(prefix) {
 }
 
 // ── Not belgeleri ──
-export const isDocKey = (key, ns, programId) => key === docPrefix(ns) + programId;
-export const readDoc = (ns, programId) => sanitizeDoc(readJson(docPrefix(ns) + programId));
-export const writeDoc = (ns, programId, doc) => writeJson(docPrefix(ns) + programId, doc);
+export const isDocKey = (key, programId) => key === DOC_PREFIX + programId;
+export const readDoc = (programId) => sanitizeDoc(readJson(DOC_PREFIX + programId));
+export const writeDoc = (programId, doc) => writeJson(DOC_PREFIX + programId, doc);
 
-export function readAllDocs(ns) {
-  const prefix = docPrefix(ns);
-  return Object.fromEntries(keysWith(prefix).map((k) => [k.slice(prefix.length), sanitizeDoc(readJson(k))]));
+function readAllDocs() {
+  return Object.fromEntries(
+    keysWith(DOC_PREFIX).map((k) => [k.slice(DOC_PREFIX.length), sanitizeDoc(readJson(k))]),
+  );
 }
 
 // ── Seçili bölüm: { id, t } ──
-export const readProgram = (ns) => readJson(prefKey(ns));
-export const writeProgram = (ns, pref) => writeJson(prefKey(ns), pref);
+export const readProgram = () => readJson(PROGRAM_KEY);
+export const writeProgram = (pref) => writeJson(PROGRAM_KEY, pref);
 
-// ── Sunucuya henüz ulaşmamış değişiklik işareti ──
-export const isPending = (ns) => localStorage.getItem(pendingKey(ns)) === '1';
-export function setPending(ns, value) {
-  if (value) writeJson(pendingKey(ns), 1);
-  else localStorage.removeItem(pendingKey(ns));
-}
+/**
+ * Hesaplı sürümde giriş yapılmış cihazdaki notları hesapsız kayda ekler.
+ * Açık oturum yoksa ve cihazı birden fazla hesap kullandıysa dokunmaz.
+ * Hesap kayıtları silinmez.
+ */
+export function importAccountData(programIds) {
+  if (localStorage.getItem(ACCOUNT_DONE)) return;
 
-/** Giriş yapılınca cihazdaki hesapsız kayıtları hesaba katar. */
-export function adoptLocalData(ns) {
-  const docs = readAllDocs(LOCAL_NS);
-  const pref = readProgram(LOCAL_NS);
-  for (const [programId, doc] of Object.entries(docs)) {
-    // r: 0 → hesapsızken yapılan bir sıfırlama, hesaptaki notları silmesin
-    if (writeDoc(ns, programId, mergeDocs(readDoc(ns, programId), { ...doc, r: 0 }))) {
-      localStorage.removeItem(docPrefix(LOCAL_NS) + programId);
-    }
+  const accounts = new Map();
+  for (const key of keysWith(`${PREFIX}:doc:`)) {
+    const programId = programIds.find((id) => key.endsWith(`:${id}`));
+    if (!programId || key.startsWith(DOC_PREFIX)) continue;
+    const owner = key.slice(`${PREFIX}:doc:`.length, -(programId.length + 1));
+    accounts.set(owner, { ...accounts.get(owner), [programId]: sanitizeDoc(readJson(key)) });
   }
-  if (pref && (readProgram(ns)?.t ?? 0) < pref.t) writeProgram(ns, pref);
-  localStorage.removeItem(prefKey(LOCAL_NS));
-  if (Object.keys(docs).length > 0 || pref) setPending(ns, true);
-}
 
-export function clearNamespace(ns) {
-  for (const key of keysWith(docPrefix(ns))) localStorage.removeItem(key);
-  localStorage.removeItem(prefKey(ns));
-  localStorage.removeItem(pendingKey(ns));
+  const signedIn = readJson(ACCOUNT_USER)?.id;
+  const owner = signedIn ?? (accounts.size === 1 ? [...accounts.keys()][0] : null);
+  let ok = true;
+  if (owner) {
+    for (const [programId, doc] of Object.entries(accounts.get(owner) ?? {})) {
+      // r: 0 → bir taraftaki eski sıfırlama diğer taraftaki notları silmesin
+      const merged = mergeDocs({ ...readDoc(programId), r: 0 }, { ...doc, r: 0 });
+      ok = writeDoc(programId, merged) && ok;
+    }
+    const pref = readJson(`${PREFIX}:program:${owner}`);
+    if (programIds.includes(pref?.id) && pref.t >= (readProgram()?.t ?? 0)) writeProgram(pref);
+  }
+  if (ok) writeJson(ACCOUNT_DONE, 1);
 }
 
 /**
@@ -100,34 +103,33 @@ export function importLegacy(programIds) {
   if (owners.size === 1) {
     const [[owner, docs]] = owners;
     for (const [programId, doc] of Object.entries(docs)) {
-      writeDoc(LOCAL_NS, programId, mergeDocs(readDoc(LOCAL_NS, programId), doc));
+      writeDoc(programId, mergeDocs(readDoc(programId), doc));
     }
     const active = localStorage.getItem(`pref-program-${owner}`);
     const id = programIds.includes(active) ? active : Object.keys(docs)[0];
-    if (!readProgram(LOCAL_NS)) writeProgram(LOCAL_NS, { id, t: 1 });
+    if (!readProgram()) writeProgram({ id, t: 1 });
   }
   writeJson(LEGACY_DONE, 1);
 }
 
 // ── Yedek dosyası ──
-export function exportBackup(ns) {
-  return { app: 'iuc-gpa', version: 1, program: readProgram(ns), docs: readAllDocs(ns) };
+export function exportBackup() {
+  return { app: 'iuc-gpa', version: 1, program: readProgram(), docs: readAllDocs() };
 }
 
 /** @returns {number} içe aktarılan bölüm sayısı */
-export function importBackup(ns, data, programIds) {
+export function importBackup(data, programIds) {
   if (data?.app !== 'iuc-gpa' || typeof data.docs !== 'object' || data.docs === null) {
     throw new Error('Bu dosya bir İÜC GPA yedeği değil.');
   }
   let count = 0;
   for (const [programId, raw] of Object.entries(data.docs)) {
     if (!programIds.includes(programId)) continue;
-    writeDoc(ns, programId, restoreDoc(readDoc(ns, programId), sanitizeDoc(raw)));
+    writeDoc(programId, restoreDoc(readDoc(programId), sanitizeDoc(raw)));
     count += 1;
   }
-  if (!readProgram(ns) && programIds.includes(data.program?.id)) {
-    writeProgram(ns, { id: data.program.id, t: Date.now() });
+  if (!readProgram() && programIds.includes(data.program?.id)) {
+    writeProgram({ id: data.program.id, t: Date.now() });
   }
-  setPending(ns, true);
   return count;
 }

@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Link, Navigate, useSearchParams } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
 import { FACULTIES } from '../data/programRegistry';
 import { computeStats, EMPTY_SELECTION, gpaLabel } from '../lib/gpa';
+import { readProgram } from '../lib/storage';
 import GradeBubbles from './GradeBubbles';
 import Mark from './Mark';
 import NumberGrid from './NumberGrid';
@@ -15,7 +15,6 @@ const SAMPLE = [
 ];
 
 export default function LandingPage() {
-  const { user, config } = useAuth();
   const [params] = useSearchParams();
   const [selections, setSelections] = useState({
     BIMU1059: { selected: true, grade: 'BB' },
@@ -23,8 +22,8 @@ export default function LandingPage() {
     BIMU1017: { selected: true, grade: 'AA' },
   });
 
-  // Girişli kullanıcı doğrudan notlarına gider; logoya basıp geldiyse ana sayfada kalır
-  if (user && !params.has('anasayfa')) return <Navigate to="/app" replace />;
+  // Bölümünü seçmiş kullanıcı doğrudan notlarına gider; logoya basıp geldiyse ana sayfada kalır
+  if (readProgram() && !params.has('anasayfa')) return <Navigate to="/app" replace />;
 
   const stats = computeStats(SAMPLE, selections, 'akts');
   const hasGrade = stats.graded > 0;
@@ -33,7 +32,6 @@ export default function LandingPage() {
     <div className="landing">
       <header className="landing-top">
         <span className="brand"><Mark /><span>İÜC GPA</span></span>
-        {!user && config.accounts && <Link className="btn btn-small" to="/login">Giriş yap</Link>}
       </header>
 
       <main>
@@ -76,8 +74,8 @@ export default function LandingPage() {
 
         <section className="facts" aria-label="Nasıl çalışır">
           <div>
-            <h2>Hesap açman gerekmiyor</h2>
-            <p>Notların kendi cihazında saklanır. Siteyi açar açmaz hesaplamaya başlarsın.</p>
+            <h2>Notların sende kalır</h2>
+            <p>Hesap yok, kayıt yok. Notların yalnızca kendi cihazında saklanır.</p>
           </div>
           <div>
             <h2>İnternet yokken de açılır</h2>

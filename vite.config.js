@@ -1,19 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { toNodeHandler } from 'better-auth/node';
 import react from '@vitejs/plugin-react';
-import { defineConfig, loadEnv } from 'vite';
-
-/** `npm run dev` ve `npm run preview` sırasında /api'yi de çalıştırır. */
-function localApi() {
-  const mount = (server) => {
-    server.middlewares.use(async (req, res, next) => {
-      if (!req.url.startsWith('/api/')) return next();
-      const { handleApi } = await import('./server/handler.js');
-      return toNodeHandler(handleApi)(req, res);
-    });
-  };
-  return { name: 'local-api', configureServer: mount, configurePreviewServer: mount };
-}
+import { defineConfig } from 'vite';
 
 /** Derlenen dosyaların listesini service worker'a gömer; site ilk açılıştan sonra çevrimdışı da çalışır. */
 function serviceWorker() {
@@ -37,7 +24,4 @@ function serviceWorker() {
   };
 }
 
-export default defineConfig(({ mode }) => {
-  Object.assign(process.env, { ...loadEnv(mode, process.cwd(), ''), ...process.env });
-  return { plugins: [react(), localApi(), serviceWorker()] };
-});
+export default defineConfig({ plugins: [react(), serviceWorker()] });

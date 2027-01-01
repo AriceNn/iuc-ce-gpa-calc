@@ -3,15 +3,7 @@ import { toggleTheme } from '../lib/theme';
 import Icon from './Icon';
 import Mark from './Mark';
 
-const STATUS = {
-  device: 'Bu cihazda kayıtlı',
-  syncing: 'Eşitleniyor',
-  synced: 'Eşitlendi',
-  waiting: 'Cihazda kayıtlı, sunucu bekleniyor',
-};
-
-export default function Header({ programName, onOpenPicker, onOpenSettings, auth, status, children }) {
-  const { user, config } = auth;
+export default function Header({ programName, onOpenPicker, onOpenSettings, children }) {
   return (
     <header className="topbar">
       <div className="topbar-inner">
@@ -25,12 +17,6 @@ export default function Header({ programName, onOpenPicker, onOpenSettings, auth
         </button>
         {children}
         <div className="topbar-end">
-          {status === 'expired' ? (
-            <Link className="btn btn-small" to="/login">Oturum bitti, tekrar gir</Link>
-          ) : (
-            <span className="status" data-status={status} role="status">{STATUS[status]}</span>
-          )}
-          {!user && config.accounts && <Link className="btn btn-small" to="/login">Giriş yap</Link>}
           <button type="button" className="icon-btn" onClick={toggleTheme} title="Temayı değiştir" aria-label="Temayı değiştir">
             <Icon name="theme" />
           </button>

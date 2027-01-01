@@ -28,5 +28,4 @@ scripts
 # Envs
 .env
 .env.*
-!.env.example
 *.local

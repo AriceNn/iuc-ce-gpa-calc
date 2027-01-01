@@ -4,8 +4,9 @@ import '@fontsource-variable/archivo/wdth.css';
 import './index.css';
 import App from './App';
 import { PROGRAM_IDS } from './data/programRegistry';
-import { importLegacy } from './lib/storage';
+import { importAccountData, importLegacy } from './lib/storage';
 
+importAccountData(PROGRAM_IDS);
 importLegacy(PROGRAM_IDS);
 
 createRoot(document.getElementById('root')).render(

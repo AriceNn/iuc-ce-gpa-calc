@@ -1,10 +1,9 @@
 /* ══════════════════════════════════════════════════════
    Not belgesi — bir bölüme ait tüm seçim ve taşımalar.
 
-   Hem tarayıcıda hem sunucuda kullanılır. Her kaydın kendi zaman
-   damgası (t) vardır; iki kopya birleştirilirken ders bazında en yeni
-   kayıt kazanır. Birleştirme sırası sonucu değiştirmez, bu yüzden
-   cihazlar çevrimdışı çalışıp sonradan güvenle eşitlenebilir.
+   Her kaydın kendi zaman damgası (t) vardır; iki kopya birleştirilirken
+   ders bazında en yeni kayıt kazanır. Böylece iki sekme ya da yüklenen
+   bir yedek birbirinin notunu ezmez.
 
    { r: sıfırlama zamanı,
      c: { [dersId]: { s: seçili mi, g: harf notu, t } },
@@ -23,7 +22,7 @@ const isTime = (v) => Number.isFinite(v) && v >= 0 && v <= MAX_TIME;
 const isSemester = (v) => Number.isInteger(v) && v >= 0 && v <= 20;
 const isId = (v) => v.length > 0 && v.length <= 64 && v !== '__proto__';
 
-/** Dışarıdan gelen veriyi (ağ, yedek dosyası, localStorage) güvenli hale getirir. */
+/** Dışarıdan gelen veriyi (yedek dosyası, localStorage) güvenli hale getirir. */
 export function sanitizeDoc(raw) {
   const doc = emptyDoc();
   if (!isObject(raw)) return doc;
@@ -46,8 +45,6 @@ export function sanitizeDoc(raw) {
   return doc;
 }
 
-const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-
 function newer(a, b) {
   if (!a) return b;
   if (!b) return a;
@@ -68,11 +65,6 @@ function mergeMap(a, b, resetAt) {
 export function mergeDocs(a, b) {
   const r = Math.max(a.r, b.r);
   return { r, c: mergeMap(a.c, b.c, r), m: mergeMap(a.m, b.m, r) };
-}
-
-/** `local` içinde `remote`'un henüz bilmediği bir değişiklik var mı? */
-export function hasNews(local, remote) {
-  return !same(mergeDocs(local, remote), mergeDocs(remote, remote));
 }
 
 /** Cihaz saati geride olsa bile yeni kayıt her zaman eskisini geçer. */

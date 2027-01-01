@@ -12,10 +12,6 @@
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^6.0.3",
-    "@vercel/functions": "^4.0.10",
-    "@vercel/schedules": "^0.1.0",
-    "better-auth": "^1.7.32",
-    "pg": "^8.23.1",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-router-dom": "^7.18.0"

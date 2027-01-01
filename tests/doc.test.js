@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
-  emptyDoc, fromLegacy, hasNews, mergeDocs, moveCourse, patchCourses, resetDoc, restoreDoc, sanitizeDoc, toOverrides, toSelections,
+  emptyDoc, fromLegacy, mergeDocs, moveCourse, patchCourses, resetDoc, restoreDoc, sanitizeDoc, toOverrides, toSelections,
 } from '../src/lib/doc.js';
 
 const grade = (doc, id, g, now) => patchCourses(doc, { [id]: { s: true, g } }, now);
@@ -46,14 +46,6 @@ test('taşıma geri alınınca diğer cihazda da geri alınır', () => {
   assert.deepEqual(toOverrides(moved), { A: { originalSemester: 3, targetSemester: 5 } });
   const undone = moveCourse(moved, 'A', 3, 3, 200);
   assert.deepEqual(toOverrides(mergeDocs(moved, undone)), {});
-});
-
-test('hasNews yalnızca karşı tarafın bilmediği değişiklikte doğru döner', () => {
-  const server = grade(emptyDoc(), 'B', 'AA', 50);
-  const local = grade(server, 'A', 'AA', 100);
-  assert.equal(hasNews(local, server), true);
-  assert.equal(hasNews(server, local), false);
-  assert.equal(hasNews(local, sanitizeDoc(JSON.parse(JSON.stringify(local)))), false);
 });
 
 test('yedek, sonradan sıfırlanmış olsa bile geri gelir', () => {
