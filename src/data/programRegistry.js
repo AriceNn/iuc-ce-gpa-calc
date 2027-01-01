@@ -92,6 +92,13 @@ export const PROGRAM_REGISTRY = Object.entries(jsonModules).map(([path, loader])
   };
 }).sort((a, b) => a.displayName.localeCompare(b.displayName, 'tr'));
 
+export const PROGRAM_IDS = PROGRAM_REGISTRY.map((p) => p.id);
+
+/** Fakülteye göre gruplanmış bölümler: [{ faculty, programs }] */
+export const FACULTIES = [...new Set(PROGRAM_REGISTRY.map((p) => p.faculty))]
+  .map((faculty) => ({ faculty, programs: PROGRAM_REGISTRY.filter((p) => p.faculty === faculty) }))
+  .sort((a, b) => a.faculty.localeCompare(b.faculty, 'tr'));
+
 /**
  * ID'ye göre bir programın loader'ını döndürür.
  */

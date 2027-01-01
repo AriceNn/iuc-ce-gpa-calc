@@ -1,106 +1,60 @@
-import { useState, useEffect } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
+import AuthLayout, { Field } from './AuthLayout';
 
 export default function ResetPasswordPage() {
-  const [searchParams] = useSearchParams();
-  const navigate = useNavigate();
   const { resetPassword } = useAuth();
-
-  const userId = searchParams.get('userId');
-  const secret = searchParams.get('secret');
+  const [params] = useSearchParams();
+  const token = params.get('token');
 
   const [password, setPassword] = useState('');
-  const [passwordConfirm, setPasswordConfirm] = useState('');
-  const [loading, setLoading] = useState(false);
+  const [again, setAgain] = useState('');
+  const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const [success, setSuccess] = useState(false);
+  const [done, setDone] = useState(false);
 
-  useEffect(() => {
-    if (!userId || !secret) {
-      setError('Geçersiz veya eksik sıfırlama bağlantısı.');
-    }
-    
-    document.body.classList.add('is-landing-page');
-    return () => {
-      document.body.classList.remove('is-landing-page');
-    };
-  }, [userId, secret]);
+  if (!token) {
+    return (
+      <AuthLayout title="Bağlantı geçersiz" text="Sıfırlama bağlantısı eksik veya süresi dolmuş. Giriş ekranından yeni bir bağlantı iste.">
+        <Link className="btn btn-primary" to="/login">Giriş ekranına git</Link>
+      </AuthLayout>
+    );
+  }
+  if (done) {
+    return (
+      <AuthLayout title="Şifren değişti" text="Yeni şifrenle giriş yapabilirsin.">
+        <Link className="btn btn-primary" to="/login">Giriş yap</Link>
+      </AuthLayout>
+    );
+  }
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (password !== passwordConfirm) {
-      return setError('Şifreler eşleşmiyor.');
+    if (password !== again) {
+      setError('Şifreler aynı değil.');
+      return;
     }
     setError('');
-    setLoading(true);
-
+    setBusy(true);
     try {
-      const { error } = await resetPassword(userId, secret, password);
-      if (error) throw error;
-      setSuccess(true);
-      setTimeout(() => navigate('/login'), 3000);
+      await resetPassword(token, password);
+      setDone(true);
     } catch (err) {
-      setError(err.message || 'Şifre sıfırlanamadı.');
+      setError(err.message);
     } finally {
-      setLoading(false);
+      setBusy(false);
     }
   };
 
   return (
-    <div className="login-page">
-      <div className="mesh-bg">
-        <div className="mesh-gradient mesh-1"></div>
-        <div className="mesh-gradient mesh-2"></div>
-        <div className="mesh-gradient mesh-3"></div>
-      </div>
-      
-      <div className="login-card glass-mockup">
-        <div className="login-header">
-          <h1 className="login-title">Şifre Sıfırlama</h1>
-          <p className="login-subtitle">Yeni şifrenizi belirleyin</p>
-        </div>
-
-        {success ? (
-          <div className="auth-success" style={{ textAlign: 'center' }}>
-            Şifreniz başarıyla güncellendi!<br />
-            Giriş sayfasına yönlendiriliyorsunuz...
-          </div>
-        ) : (
-          <form onSubmit={handleSubmit}>
-            <div className="form-group">
-              <label className="form-label" htmlFor="reset-password">Yeni Şifre</label>
-              <input
-                id="reset-password"
-                className="form-input"
-                type="password"
-                placeholder="••••••••"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                required
-                minLength={6}
-              />
-            </div>
-            <div className="form-group">
-              <label className="form-label" htmlFor="reset-password-confirm">Yeni Şifre (Tekrar)</label>
-              <input
-                id="reset-password-confirm"
-                className="form-input"
-                type="password"
-                placeholder="••••••••"
-                value={passwordConfirm}
-                onChange={(e) => setPasswordConfirm(e.target.value)}
-                required
-                minLength={6}
-              />
-            </div>
-            <button className="auth-btn" type="submit" disabled={loading || !userId || !secret}>
-              {loading ? 'Güncelleniyor...' : 'Şifreyi Güncelle'}
-            </button>
-            {error && <div className="auth-error" style={{ marginTop: '1rem' }}>{error}</div>}
-          </form>
-        )}
-      </div>
-    </div>
+    <AuthLayout title="Yeni şifre belirle">
+      <form onSubmit={handleSubmit}>
+        <Field label="Yeni şifre (en az 8 karakter)" type="password" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} autoComplete="new-password" />
+        <Field label="Yeni şifre, tekrar" type="password" value={again} onChange={(e) => setAgain(e.target.value)} required minLength={8} autoComplete="new-password" />
+        {error && <p className="notice notice-error" role="alert">{error}</p>}
+        <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? 'Bekle' : 'Şifreyi değiştir'}</button>
+      </form>
+    </AuthLayout>
   );
 }

@@ -25,7 +25,8 @@ dist-ssr
 /data
 scripts
 
-# Supabase and Envs
+# Envs
 .env
 .env.*
+!.env.example
 *.local

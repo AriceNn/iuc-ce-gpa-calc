@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
-    <loc>https://iucgpa.com.tr/</loc>
-    <lastmod>2026-07-03</lastmod>
+    <loc>https://www.iucgpa.com.tr/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- Login Page -->
   <url>
-    <loc>https://iucgpa.com.tr/login</loc>
-    <lastmod>2026-07-03</lastmod>
+    <loc>https://www.iucgpa.com.tr/login</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

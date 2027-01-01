@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /app
 Disallow: /reset-password
-Sitemap: https://iucgpa.com.tr/sitemap.xml
+Sitemap: https://www.iucgpa.com.tr/sitemap.xml

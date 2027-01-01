@@ -1,124 +1,115 @@
-import { useNavigate, Navigate } from 'react-router-dom';
+import { useState } from 'react';
+import { Link, Navigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-import { useEffect } from 'react';
+import { FACULTIES } from '../data/programRegistry';
+import { computeStats, EMPTY_SELECTION, gpaLabel } from '../lib/gpa';
+import GradeBubbles from './GradeBubbles';
+import Mark from './Mark';
+import NumberGrid from './NumberGrid';
+
+// Bilgisayar Mühendisliği 1. yarıyıldan gerçek dersler
+const SAMPLE = [
+  { id: 'BIMU1059', name: 'CALCULUS', TK: 5, AKTS: 6 },
+  { id: 'BIMU1900', name: 'FİZİK I', TK: 4, AKTS: 6 },
+  { id: 'BIMU1017', name: 'DISCRETE MATHEMATICS', TK: 3, AKTS: 5 },
+];
 
 export default function LandingPage() {
-  const navigate = useNavigate();
-  const { user } = useAuth();
+  const { user, config } = useAuth();
+  const [params] = useSearchParams();
+  const [selections, setSelections] = useState({
+    BIMU1059: { selected: true, grade: 'BB' },
+    BIMU1900: { selected: true, grade: 'BA' },
+    BIMU1017: { selected: true, grade: 'AA' },
+  });
 
-  useEffect(() => {
-    // Add specific class to body for landing page background effects
-    document.body.classList.add('is-landing-page');
-    return () => {
-      document.body.classList.remove('is-landing-page');
-    };
-  }, []);
+  // Girişli kullanıcı doğrudan notlarına gider; logoya basıp geldiyse ana sayfada kalır
+  if (user && !params.has('anasayfa')) return <Navigate to="/app" replace />;
 
-  if (user) {
-    return <Navigate to="/app" replace />;
-  }
+  const stats = computeStats(SAMPLE, selections, 'akts');
+  const hasGrade = stats.graded > 0;
 
   return (
-    <main className="landing-main">
-      <div className="mesh-bg">
-        <div className="mesh-gradient mesh-1"></div>
-        <div className="mesh-gradient mesh-2"></div>
-        <div className="mesh-gradient mesh-3"></div>
-      </div>
+    <div className="landing">
+      <header className="landing-top">
+        <span className="brand"><Mark /><span>İÜC GPA</span></span>
+        {!user && config.accounts && <Link className="btn btn-small" to="/login">Giriş yap</Link>}
+      </header>
 
-      <div className="landing-container centered">
-        {/* HERO SECTION */}
-        <div className="landing-hero">
-          <div className="landing-logo-wrapper centered-logo">
-            <img 
-              src="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" 
-              alt="İÜC Logo" 
-              className="landing-logo-large"
-            />
-            <span className="motto-tag">"To be The best"</span>
+      <main>
+        <section className="hero">
+          <div className="hero-copy">
+            <h1>Notunu işaretle, ortalaman çıksın.</h1>
+            <p>
+              İstanbul Üniversitesi-Cerrahpaşa'nın 24 bölümünün 2025-2026 müfredatı hazır. Dersinin yanındaki harfi
+              işaretle; dönem ortalaman ve AGNO'n anında hesaplansın.
+            </p>
+            <Link className="btn btn-primary btn-large" to="/app">Notlarını gir</Link>
           </div>
 
-          <h1 className="landing-title">
-            Notlarınızı <br/> <span className="text-gradient">Geleceğe</span> Taşıyın.
-          </h1>
-          
-          <p className="landing-subtitle">
-            İstanbul Üniversitesi-Cerrahpaşa öğrencileri için tasarlanmış modern, hızlı ve güvenli not ortalaması hesaplama platformu. 
-            Mühendislikten Tıpa tüm bölümlerin güncel müfredatı ile anında dönem ve genel ortalamanızı hesaplayın.
-          </p>
-
-          <div className="landing-actions centered-actions">
-            <button className="btn-hero-primary" onClick={() => navigate('/app')}>
-              <span>Hemen Başla</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </button>
-            <div className="action-note">✨ Google ile Hızlı Giriş &amp; Bulut Senkronizasyonu</div>
-          </div>
-          
-          <div className="landing-features-mini centered-features">
-            <div className="feat-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Anında Hesaplama
+          <div className="demo" aria-label="Deneme formu">
+            <div className="demo-rows">
+              {SAMPLE.map((course) => {
+                const { grade } = selections[course.id] ?? EMPTY_SELECTION;
+                return (
+                  <div key={course.id} className={grade ? 'demo-row is-graded' : 'demo-row'}>
+                    <p>{course.name} <span>{course.AKTS} AKTS</span></p>
+                    <GradeBubbles
+                      course={course}
+                      grade={grade}
+                      onChange={(g) => setSelections((s) => ({ ...s, [course.id]: { selected: true, grade: g } }))}
+                    />
+                  </div>
+                );
+              })}
             </div>
-            <div className="feat-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--iuc-gold)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-              Tüm Cihazlarda
-            </div>
-            <div className="feat-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#60a5fa" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-              Güncel Müfredat
-            </div>
-          </div>
-        </div>
-
-        {/* SHOWCASE SECTION */}
-        <div className="landing-visual showcase-centered">
-          <div className="glass-mockup wide-mockup">
-            <div className="mockup-header">
-              <div className="mockup-dots"><span></span><span></span><span></span></div>
-              <div className="mockup-title">Dönem Ortalaması</div>
-            </div>
-            <div className="mockup-body wide-body">
-              <div className="mockup-score-wrap">
-                <div className="mockup-score">3.45</div>
-                <div className="mockup-label">Başarılı</div>
+            <div className="demo-score">
+              <div>
+                <h2>Dönem ortalaması</h2>
+                <output className="score-value">{hasGrade ? stats.gpa.toFixed(2) : '–'}</output>
+                <p className="score-label">{hasGrade ? gpaLabel(stats.gpa) : 'Bir harf notu işaretle'}</p>
               </div>
-              
-              <div className="mockup-list horizontal-list">
-                <div className="mockup-item">
-                  <div className="mi-left">
-                    <div className="mi-code">BM301</div>
-                    <div className="mi-name">Algoritmalar</div>
-                  </div>
-                  <div className="mi-grade">BA</div>
-                </div>
-                <div className="mockup-item">
-                  <div className="mi-left">
-                    <div className="mi-code">BM303</div>
-                    <div className="mi-name">Veritabanı Sis.</div>
-                  </div>
-                  <div className="mi-grade">AA</div>
-                </div>
-                <div className="mockup-item">
-                  <div className="mi-left">
-                    <div className="mi-code">BM305</div>
-                    <div className="mi-name">Mikroişlemciler</div>
-                  </div>
-                  <div className="mi-grade">BB</div>
-                </div>
-              </div>
+              <NumberGrid value={hasGrade ? stats.gpa : null} />
             </div>
           </div>
-          <div className="floating-badge fb-1"><span>4.00</span> Hedefi</div>
-        </div>
-      </div>
+        </section>
 
-      <footer className="landing-footer-modern">
-        <p>Coded by AriceN &copy; {new Date().getFullYear()} — Tüm Hakları Saklıdır.</p>
+        <section className="facts" aria-label="Nasıl çalışır">
+          <div>
+            <h2>Hesap açman gerekmiyor</h2>
+            <p>Notların kendi cihazında saklanır. Siteyi açar açmaz hesaplamaya başlarsın.</p>
+          </div>
+          <div>
+            <h2>İnternet yokken de açılır</h2>
+            <p>Bir kez girdikten sonra sayfa ve tüm müfredatlar cihazında kalır.</p>
+          </div>
+          <div>
+            <h2>Dersi istediğin döneme taşı</h2>
+            <p>Alttan veya üstten aldığın dersi ara, aldığın döneme ekle. Not kartın PDF olarak hazır.</p>
+          </div>
+        </section>
+
+        <section className="programs" aria-label="Bölümler">
+          <h2>Bölümünle başla</h2>
+          <div className="programs-list">
+            {FACULTIES.map(({ faculty, programs }) => (
+              <div key={faculty}>
+                <h3>{faculty}</h3>
+                <ul>
+                  {programs.map((p) => (
+                    <li key={p.id}><Link to={`/app?bolum=${p.id}`}>{p.displayName}</Link></li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      </main>
+
+      <footer className="footer">
+        <p>“To be The best”</p>
+        <p>Coded by AriceN © {new Date().getFullYear()}. Tüm hakları saklıdır. Üniversitenin resmî uygulaması değildir.</p>
       </footer>
-    </main>
+    </div>
   );
 }

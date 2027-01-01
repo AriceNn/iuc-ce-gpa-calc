@@ -1,89 +1,43 @@
-import { useState, useEffect, useRef } from 'react';
+import { useEffect, useState } from 'react';
 import { getProgramLoader } from '../data/programRegistry';
+import { buildCurriculum } from '../lib/curriculum';
 
-// Memory cache — bir kez yüklenen bölüm tekrar yüklenmez
-const programCache = new Map();
+const cache = new Map();
 
 /**
- * Seçili bölümün müfredat verisini yükleyip cache'ler.
- * Hazırlık (yarıyıl_no === 0) otomatik filtrelenir.
- *
- * @param {string|null} programId - Seçili bölümün ID'si
- * @returns {{ programData, meta, semesters, loading, error }}
+ * Seçili bölümün müfredatını yükler (bir kez yüklenen bölüm bellekte kalır).
+ * @returns {{ program: { meta, curriculum, semesters } | null, failed: boolean }}
  */
 export function useProgram(programId) {
-  const [programData, setProgramData] = useState(null);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(null);
-  const abortRef = useRef(0);
+  const [state, setState] = useState({ id: null, program: null, failed: false });
 
   useEffect(() => {
-    if (!programId) {
-      setProgramData(null);
-      return;
-    }
-
-    // Cache hit
-    if (programCache.has(programId)) {
-      setProgramData(programCache.get(programId));
-      return;
-    }
-
-    const loadId = ++abortRef.current;
-    setLoading(true);
-    setError(null);
-
+    if (!programId) return undefined;
+    let active = true;
     const loader = getProgramLoader(programId);
-    if (!loader) {
-      setError(`Program bulunamadı: ${programId}`);
-      setLoading(false);
-      return;
-    }
+    const load = cache.has(programId)
+      ? Promise.resolve(cache.get(programId))
+      : loader().then((mod) => {
+          const raw = mod.default ?? mod;
+          const curriculum = buildCurriculum(raw);
+          const program = {
+            meta: raw.meta,
+            curriculum,
+            semesters: Object.keys(curriculum).map(Number).sort((a, b) => a - b),
+          };
+          cache.set(programId, program);
+          return program;
+        });
 
-    loader()
-      .then((mod) => {
-        if (abortRef.current !== loadId) return; // stale
-
-        const raw = mod.default || mod;
-        // Hazırlık (yarıyıl 0) filtreleme
-        const filtered = {
-          meta: raw.meta,
-          yariyillar: raw.yariyillar.filter((y) => y.yariyil_no !== 0),
-        };
-        programCache.set(programId, filtered);
-        setProgramData(filtered);
-      })
-      .catch((err) => {
-        if (abortRef.current !== loadId) return;
-        setError(err.message);
-      })
-      .finally(() => {
-        if (abortRef.current !== loadId) return;
-        setLoading(false);
-      });
+    load.then(
+      (program) => active && setState({ id: programId, program, failed: false }),
+      () => active && setState({ id: programId, program: null, failed: true }),
+    );
+    return () => {
+      active = false;
+    };
   }, [programId]);
 
-  // Derived helpers
-  const meta = programData?.meta ?? null;
-  const semesters = programData?.yariyillar ?? [];
-
-  // { semesterNo: [courses] } map for easy access
-  const curriculum = {};
-  semesters.forEach((sem) => {
-    curriculum[sem.yariyil_no] = sem.dersler.map((d) => ({
-      name: d.ders_adi,
-      code: d.ders_kodu,
-      type: d.tip,
-      category: d.ders_turu,
-      T: d.T,
-      U: d.U,
-      L: d.L,
-      TK: d.TK,
-      AKTS: d.AKTS,
-    }));
-  });
-
-  const semesterNumbers = semesters.map((s) => s.yariyil_no);
-
-  return { programData, meta, curriculum, semesterNumbers, loading, error };
+  // Bölüm değişirken eski müfredat bir an bile yeni notlarla eşleşmesin
+  return state.id === programId ? state : { program: null, failed: false };
 }

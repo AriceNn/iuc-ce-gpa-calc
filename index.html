@@ -3,7 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#13263d" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1b1e27" media="(prefers-color-scheme: dark)" />
+    <script>
+      // Tema, sayfa çizilmeden uygulanır: kayıtlı tercih yoksa sistem teması
+      (function () {
+        var t;
+        try { t = localStorage.getItem('gpa-calc-theme'); } catch (e) {}
+        if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
     
     <!-- SEO Meta Tags -->
     <title>İUC Ortalama Hesaplama | Tüm Bölümler</title>
@@ -13,29 +23,27 @@
     <meta name="robots" content="index, follow" />
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://iucgpa.com.tr/" />
+    <link rel="canonical" href="https://www.iucgpa.com.tr/" />
 
     <!-- Open Graph / Social Media (Facebook, LinkedIn, vs.) -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://iucgpa.com.tr/" />
+    <meta property="og:url" content="https://www.iucgpa.com.tr/" />
     <meta property="og:title" content="İUC Ortalama Hesaplama | Tüm Bölümler" />
     <meta property="og:description" content="İstanbul Üniversitesi-Cerrahpaşa (İÜC) öğrencileri için en güncel ve kolay GPA / AGNO hesaplama aracı. Tüm bölümlerle tam uyumlu." />
-    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" />
+    <meta property="og:image" content="https://www.iucgpa.com.tr/og.png" />
     <meta property="og:site_name" content="İÜC GPA Hesaplayıcı" />
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="İUC Ortalama Hesaplama | Tüm Bölümler" />
     <meta name="twitter:description" content="İstanbul Üniversitesi-Cerrahpaşa (İÜC) öğrencileri için en güncel ve kolay GPA / AGNO hesaplama aracı." />
-    <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/7/78/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa_logo.svg" />
+    <meta name="twitter:image" content="https://www.iucgpa.com.tr/og.png" />
 
-    <!-- Favicon & Fonts -->
+    <!-- Favicon & PWA -->
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
     
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -43,7 +51,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "İUC Ortalama Hesaplama",
-      "url": "https://iucgpa.com.tr/",
+      "url": "https://www.iucgpa.com.tr/",
       "description": "İstanbul Üniversitesi-Cerrahpaşa (İÜC) öğrencileri için güncel not ortalaması (AGNO/GPA) hesaplama web uygulaması. Tüm bölümlerle %100 uyumludur.",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "WebBrowser",

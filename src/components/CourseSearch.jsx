@@ -1,119 +1,78 @@
-import { useState, useMemo, useRef, useEffect } from 'react';
+import { useMemo, useState } from 'react';
+import { fold } from '../lib/text';
+import Icon from './Icon';
 
-/**
- * Header'a entegre ders arama bileşeni.
- * Sonuçlar: Sol → Ders Kodu — Ders Adı, Sağ → T/U/L/TK/A
- * Tıklama: Ders orijinal dönemden kalkıp aktif döneme taşınır.
- */
-export default function CourseSearch({ curriculum, courseOverrides, currentSemester, onMoveCourse }) {
+/** Başka dönemin dersini bulup açık olan döneme taşır. */
+export default function CourseSearch({ curriculum, effective, semester, onMove }) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
-  const wrapperRef = useRef(null);
 
-  // Tüm dersleri düz liste yap
-  const allCourses = useMemo(() => {
-    const list = [];
-    Object.entries(curriculum).forEach(([semStr, courses]) => {
-      const sem = Number(semStr);
-      courses.forEach((c) => {
-        list.push({ ...c, originalSemester: sem });
-      });
-    });
-    return list;
+  const index = useMemo(() => {
+    const seen = new Set();
+    return Object.entries(curriculum).flatMap(([sem, courses]) =>
+      courses
+        .filter((c) => !seen.has(c.id) && seen.add(c.id))
+        .map((c) => ({ ...c, from: Number(sem), text: fold(`${c.code} ${c.name}`) })),
+    );
   }, [curriculum]);
 
-  // Aktif dönemdeki dersler (override ile taşınmış olanlar dahil)
-  const activeCodes = useMemo(() => {
-    const codes = new Set();
-    // Orijinal olarak aktif dönemde olan dersler
-    (curriculum[currentSemester] || []).forEach((c) => {
-      if (!courseOverrides[c.code]) codes.add(c.code);
-    });
-    // Aktif döneme taşınmış dersler
-    Object.entries(courseOverrides).forEach(([code, ov]) => {
-      if (ov.targetSemester === currentSemester) codes.add(code);
-    });
-    return codes;
-  }, [curriculum, currentSemester, courseOverrides]);
-
-  // Arama sonuçları
+  const q = fold(query);
   const results = useMemo(() => {
-    if (!query.trim()) return [];
-    const q = query.toLowerCase().trim();
-    return allCourses
-      .filter((c) => {
-        // Zaten aktif dönemde olanları gösterme
-        if (activeCodes.has(c.code)) return false;
-        // Arama eşleştirme
-        return (
-          c.code.toLowerCase().includes(q) ||
-          c.name.toLowerCase().includes(q)
-        );
-      })
-      .slice(0, 15); // Max 15 sonuç
-  }, [query, allCourses, activeCodes]);
+    if (!q) return [];
+    const here = new Set((effective[semester] ?? []).map((c) => c.id));
+    return index.filter((c) => !here.has(c.id) && c.text.includes(q)).slice(0, 15);
+  }, [q, index, effective, semester]);
 
-  // Dışarı tıklayınca kapat
-  useEffect(() => {
-    function handleClickOutside(e) {
-      if (wrapperRef.current && !wrapperRef.current.contains(e.target)) {
-        setOpen(false);
-      }
-    }
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
-  }, []);
-
-  const handleSelect = (course) => {
-    onMoveCourse(course.code, course.originalSemester, currentSemester);
+  const close = () => {
     setQuery('');
     setOpen(false);
   };
 
   return (
-    <div className="course-search-wrapper" ref={wrapperRef}>
-      <div className="course-search-input-wrap">
-        <svg className="course-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
-        <input
-          type="text"
-          className="course-search-input"
-          placeholder="Ders ara (kod veya ad)..."
-          value={query}
-          onChange={(e) => { setQuery(e.target.value); setOpen(true); }}
-          onFocus={() => setOpen(true)}
-        />
-        {query && (
-          <button className="course-search-clear" onClick={() => { setQuery(''); setOpen(false); }} aria-label="Temizle">
-            ×
-          </button>
-        )}
-      </div>
-
-      {open && query.trim() && (
-        <div className="course-search-dropdown">
+    <div
+      className="search"
+      onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setOpen(false)}
+      onKeyDown={(e) => e.key === 'Escape' && close()}
+    >
+      <Icon name="search" size={16} />
+      <input
+        type="search"
+        value={query}
+        placeholder="Başka dönemden ders ekle"
+        aria-label="Ders kodu veya adıyla ara"
+        onChange={(e) => {
+          setQuery(e.target.value);
+          setOpen(true);
+        }}
+        onFocus={() => setOpen(true)}
+      />
+      {open && q && (
+        <div className="search-results">
           {results.length === 0 ? (
-            <div className="course-search-empty">Sonuç bulunamadı</div>
+            <p className="empty">Bu dönemde olmayan eşleşen ders bulunamadı.</p>
           ) : (
-            results.map((course) => (
-              <button
-                key={course.code}
-                className="course-search-result"
-                onClick={() => handleSelect(course)}
-              >
-                <div className="search-result-left">
-                  <span className="search-result-code">{course.code}</span>
-                  <span className="search-result-name">{course.name}</span>
-                </div>
-                <div className="search-result-right">
-                  <span className="search-result-meta">
-                    {course.T}/{course.U}/{course.L}/{course.TK}/{course.AKTS}
+            <>
+              <p className="search-hint">Seçtiğin ders {semester}. yarıyıla taşınır.</p>
+              {results.map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => {
+                    onMove(c.id, c.from, semester);
+                    close();
+                  }}
+                >
+                  <span className="search-name">{c.name}</span>
+                  <span className="search-info">
+                    <span>{c.code}</span>
+                    <span>{c.from}. yarıyıl</span>
+                    <span>T/U/L {c.T}/{c.U}/{c.L}</span>
+                    <span>{c.TK} kredi</span>
+                    <span>{c.AKTS} AKTS</span>
                   </span>
-                  <span className="search-result-format">T/U/L/TK/A</span>
-                </div>
-              </button>
-            ))
+                </button>
+              ))}
+            </>
           )}
         </div>
       )}

@@ -1,129 +1,110 @@
-import { createContext, useContext, useState, useEffect } from 'react';
-import { account, isAppwriteConfigured, ID } from '../lib/appwrite';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { api } from '../lib/api';
+import { adoptLocalData, clearNamespace, readJson, writeJson } from '../lib/storage';
 
-const AuthContext = createContext({});
+const AuthContext = createContext(null);
 
+const USER_KEY = 'iuc:user';
+const SIGN_OUT_KEY = 'iuc:sign-out-pending';
+const CONFIG_KEY = 'iuc:config';
+const NO_SERVER = { accounts: false, google: false, passwordReset: false };
+
+/**
+ * Oturum bilgisi cihazda saklanır, sunucu arka planda doğrular.
+ * Sunucu yanıt vermezse uygulama son bilinen kullanıcıyla çalışmaya devam eder.
+ */
 export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [user, setUserState] = useState(() => readJson(USER_KEY));
+  const [expired, setExpired] = useState(false);
+  const [config, setConfig] = useState(() => readJson(CONFIG_KEY, NO_SERVER));
 
-  // Oturumu yenilemek için yardımcı fonksiyon
-  const checkSession = async () => {
-    try {
-      const currentAccount = await account.get();
-      setUser(currentAccount);
-    } catch (err) {
-      setUser(null);
-    } finally {
-      setLoading(false);
+  const setUser = useCallback((next) => {
+    if (next) {
+      const { id, name, email } = next;
+      adoptLocalData(id);
+      writeJson(USER_KEY, { id, name, email });
+      setUserState((prev) =>
+        prev?.id === id && prev.name === name && prev.email === email ? prev : { id, name, email },
+      );
+    } else {
+      localStorage.removeItem(USER_KEY);
+      setUserState(null);
     }
-  };
-
-  useEffect(() => {
-    if (!isAppwriteConfigured) {
-      setLoading(false);
-      return;
-    }
-    checkSession();
+    setExpired(false);
   }, []);
 
-  const signUp = async (email, password, name = '') => {
-    try {
-      await account.create(ID.unique(), email, password, name);
-      // Appwrite'da kayıt olduktan sonra otomatik giriş yapılmaz, biz yapıyoruz
-      const session = await account.createEmailPasswordSession(email, password);
-      await checkSession();
-      return { data: session, error: null };
-    } catch (error) {
-      return { data: null, error };
-    }
-  };
+  const markExpired = useCallback(() => setExpired(true), []);
 
-  const signIn = async (email, password) => {
-    try {
-      const session = await account.createEmailPasswordSession(email, password);
-      await checkSession();
-      return { data: session, error: null };
-    } catch (error) {
-      return { data: null, error };
-    }
-  };
+  const refresh = useCallback(async () => {
+    const session = await api('/auth/get-session');
+    if (session?.user) setUser(session.user);
+    else if (readJson(USER_KEY)) setExpired(true); // notlar cihazda kalır, yeniden giriş istenir
+  }, [setUser]);
 
-  // Google OAuth
-  const signInWithGoogle = async () => {
-    try {
-      account.createOAuth2Session(
-        'google',
-        window.location.origin + '/app', // Success URL
-        window.location.origin + '/login' // Failure URL
-      );
-      // OAuth yönlendirme yaptığı için buradaki kod çalışmayabilir ama return ekliyoruz
-      return { data: true, error: null };
-    } catch (error) {
-      return { data: null, error };
-    }
-  };
+  useEffect(() => {
+    (async () => {
+      try {
+        const next = await api('/config');
+        writeJson(CONFIG_KEY, next);
+        setConfig(next);
+        if (!next.accounts) return;
+        if (readJson(SIGN_OUT_KEY)) {
+          await api('/auth/sign-out', { method: 'POST', body: {} });
+          localStorage.removeItem(SIGN_OUT_KEY);
+        }
+        await refresh();
+      } catch {
+        // Sunucu yok: cihazdaki verilerle devam
+      }
+    })();
+  }, [refresh]);
 
-  const sendPasswordReset = async (email) => {
-    try {
-      const url = window.location.origin + '/reset-password';
-      await account.createRecovery(email, url);
-      return { error: null };
-    } catch (error) {
-      return { error };
-    }
-  };
-
-  const resetPassword = async (userId, secret, password) => {
-    try {
-      await account.updateRecovery(userId, secret, password);
-      return { error: null };
-    } catch (error) {
-      return { error };
-    }
-  };
-
-  const deleteAccount = async () => {
-    try {
-      await account.updateStatus(); // Block user
-      await account.deleteSession('current');
-      setUser(null);
-      return { error: null };
-    } catch (error) {
-      return { error };
-    }
-  };
-
-  const signOut = async () => {
-    try {
-      await account.deleteSession('current');
-      setUser(null);
-      return { error: null };
-    } catch (error) {
-      return { error };
-    }
-  };
-
-  const value = {
-    user,
-    loading,
-    isConfigured: isAppwriteConfigured,
-    signUp,
-    signIn,
-    signInWithGoogle,
-    signOut,
-    sendPasswordReset,
-    resetPassword,
-    deleteAccount,
-  };
+  const value = useMemo(() => {
+    const enter = async (path, body) => {
+      const { user: next } = await api(path, { body });
+      localStorage.removeItem(SIGN_OUT_KEY);
+      setUser(next);
+    };
+    return {
+      user,
+      expired,
+      config,
+      markExpired,
+      signIn: (email, password) => enter('/auth/sign-in/email', { email, password }),
+      signUp: (email, password, name) => enter('/auth/sign-up/email', { email, password, name }),
+      signInWithGoogle: async () => {
+        const { url } = await api('/auth/sign-in/social', {
+          body: { provider: 'google', callbackURL: '/app', errorCallbackURL: '/login' },
+        });
+        localStorage.removeItem(SIGN_OUT_KEY);
+        window.location.assign(url);
+      },
+      sendPasswordReset: (email) =>
+        api('/auth/request-password-reset', { body: { email, redirectTo: '/reset-password' } }),
+      resetPassword: (token, newPassword) =>
+        api('/auth/reset-password', { body: { token, newPassword } }),
+      signOut: async () => {
+        setUser(null);
+        writeJson(SIGN_OUT_KEY, 1);
+        try {
+          await api('/auth/sign-out', { method: 'POST', body: {} });
+          localStorage.removeItem(SIGN_OUT_KEY);
+        } catch {
+          // Sunucu yanıt vermedi: bir sonraki açılışta tamamlanır
+        }
+      },
+      deleteAccount: async () => {
+        await api('/auth/delete-user', { body: {} });
+        clearNamespace(user.id);
+        setUser(null);
+      },
+    };
+  }, [user, expired, config, markExpired, setUser]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 
+// oxlint-disable-next-line react/only-export-components
 export function useAuth() {
-  const context = useContext(AuthContext);
-  if (!context) {
-    throw new Error('useAuth must be used within an AuthProvider');
-  }
-  return context;
+  return useContext(AuthContext);
 }
